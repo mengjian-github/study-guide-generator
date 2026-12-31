@@ -196,12 +196,44 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+// Kit modules (read-only, mounted before the site's own API): sign-in and the
+// relay. Loaded defensively so a missing export never breaks static pages.
+async function kitRoute(request, env, ctx) {
+  for (const specifier of ["./lib/shipsite-auth.mjs", "./lib/shipsite-relay.mjs"]) {
+    let mod;
+    try { mod = await import(specifier); } catch { continue; }
+    const handlers = Object.entries(mod || {})
+      .filter(([name, value]) => typeof value === "function" && /^(handle|route)/i.test(name))
+      .map(([, value]) => value);
+    for (const handler of handlers) {
+      try {
+        const out = await handler(request, env, ctx);
+        if (out instanceof Response) return out;
+      } catch { /* this module does not serve this path */ }
+    }
+  }
+  return null;
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    const { pathname } = new URL(request.url);
+    if (pathname.startsWith("/api/") || pathname.startsWith("/auth/") || pathname.startsWith("/oauth") || pathname.startsWith("/callback")) {
+      const kit = await kitRoute(request, env, ctx);
+      if (kit) return kit;
+      try {
+        const { handleApi } = await import("./backend/api.mjs");
+        const api = await handleApi(request, env);
+        if (api) return api;
+      } catch (error) {
+        try { console.warn("api_unavailable", String((error && error.message) || error).slice(0, 200)); } catch { /* noop */ }
+        return new Response(JSON.stringify({ error: "server_error" }), { status: 500, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+      }
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

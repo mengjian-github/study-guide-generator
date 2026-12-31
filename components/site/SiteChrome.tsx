@@ -4,7 +4,7 @@ import "./site.css";
 import { usePathname } from "next/navigation";
 import { SiteConfig } from "@/lib/site-config";
 import * as AccountMod from "@/components/AccountArea";
-import SiteEvents from "@/components/SiteEvents";
+import { SiteEvents } from "@/components/SiteEvents";
 
 const AccountArea = ((AccountMod as unknown as { AccountArea?: React.ComponentType<{ layout?: string }> }).AccountArea ||
   (AccountMod as unknown as { default?: React.ComponentType<{ layout?: string }> }).default) as React.ComponentType<{ layout?: string }>;
@@ -110,7 +110,7 @@ export function SiteFooter({ config }: { config: SiteConfig }) {
               cheat sheet. Free, in your browser.
             </p>
           </div>
-          {config.footerGroups.map((group) => (
+          {(config.footerGroups || []).map((group) => (
             <div key={group.title} className="sg-footer-col">
               <h3>{group.title}</h3>
               <ul>

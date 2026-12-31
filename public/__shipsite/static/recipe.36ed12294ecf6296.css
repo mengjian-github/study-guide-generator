@@ -1,0 +1,28 @@
+:root{--background:#F3D34E;--surface:#FFFFFF;--surface-alt:#FBF2C8;--text:#16180F;--accent:#B8162C;--accent-deep:#8E1020;--on-accent:#FFFFFF;--secondary:#2B3A55;--muted:#4A452C;--edge:#6F6A4C;--notready:#D4A0A8;--notready-ink:#5C1824;--radius:14px;--radius-control:9px}
+html{background:var(--background);color:var(--text)}
+body{background:var(--background);color:var(--text);font-family:"Golos Text",system-ui,sans-serif;font-size:17px;line-height:1.62;text-wrap:pretty}
+h1,h2,h3{font-family:"Reddit Sans",system-ui,sans-serif;letter-spacing:-0.01em;text-wrap:balance}
+.ss-hero{background:var(--background)}
+.ss-tool{background:var(--surface);border:2px solid var(--text);border-radius:var(--radius);padding:20px;color:var(--text)}
+.ss-tool-status{font-size:15px;line-height:1.5;color:var(--muted)}
+.ss-primary{min-height:52px;padding:0 24px;border:2px solid var(--accent);border-radius:var(--radius-control);background:var(--accent);color:var(--on-accent);font-family:"Reddit Sans",system-ui,sans-serif;font-weight:700;font-size:17px}
+.ss-primary:hover{background:var(--accent-deep);border-color:var(--accent-deep)}
+.ss-primary:active{background:#7A0D1B;border-color:#7A0D1B}
+.ss-primary[aria-disabled="true"]{background:var(--notready);border-color:var(--notready);color:var(--notready-ink)}
+.ss-secondary{min-height:44px;padding:0 16px;border:2px solid var(--text);border-radius:var(--radius-control);background:var(--surface);color:var(--text);font-weight:600;font-size:16px}
+.ss-secondary:hover{background:var(--text);color:var(--background)}
+.ss-tab{display:inline-flex;align-items:center;justify-content:center;min-height:24px;padding:2px 8px;border-radius:4px;background:var(--secondary);color:#FFFFFF;font-family:"Reddit Sans",system-ui,sans-serif;font-weight:700;font-size:13px;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ss-sheet{background:var(--surface-alt);border-radius:10px;padding:16px}
+.ss-sheet .ss-sec-title{font-family:"Reddit Sans",system-ui,sans-serif;font-size:20px;font-weight:700}
+.ss-wash{background:var(--surface-alt);border-radius:10px;padding:24px}
+.ss-closing{background:var(--text);color:#FFFFFF;border-radius:var(--radius);padding:28px}
+.ss-closing a{color:var(--background)}
+.ss-footer{background:var(--text);color:#F7F0DC}
+.ss-footer a{color:#F7F0DC;text-decoration:none}
+.ss-footer a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.ss-drop{border:2px dashed var(--text);border-radius:10px;background:var(--surface-alt);min-height:76px}
+.ss-drop:hover{background:#FFF7D6}
+.ss-field-control textarea{border:2px solid var(--edge);border-radius:var(--radius-control);background:var(--surface);color:var(--text);font:16px/1.55 "Golos Text",system-ui,sans-serif}
+.ss-field-control textarea:hover{border-color:var(--text)}
+.ss-field-control textarea:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+@media print{.ss-header,.ss-footer{display:none}body{background:#FFFFFF;color:#16180F}.ss-tool{border:0;padding:0}}

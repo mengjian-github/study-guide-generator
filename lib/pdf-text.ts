@@ -102,7 +102,7 @@ function pageOrder(objects: Map<number, PdfObject>): number[] {
       }
       return;
     }
-    const kidsMatch = /\/Kids\s*\[([^\]]*)\]/s.exec(obj.dict);
+    const kidsMatch = /\/Kids\s*\[([^\]]*)\]/.exec(obj.dict);
     if (kidsMatch) {
       for (const ref of refsIn(kidsMatch[1])) walk(objects.get(ref) ?? null, depth + 1);
     }
@@ -263,7 +263,7 @@ export async function extractPdfText(bytes: Uint8Array): Promise<PdfTextResult> 
     if (!pageObj) continue;
     let contentsText = "";
     const single = /\/Contents\s+(\d+)\s+\d+\s+R\b/.exec(pageObj.dict);
-    const arrayMatch = /\/Contents\s*\[([^\]]*)\]/s.exec(pageObj.dict);
+    const arrayMatch = /\/Contents\s*\[([^\]]*)\]/.exec(pageObj.dict);
     const contentRefs = arrayMatch ? refsIn(arrayMatch[1]) : single ? [Number(single[1])] : [];
     for (const ref of contentRefs) {
       const contentObj = objects.get(ref);

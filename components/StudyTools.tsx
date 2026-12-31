@@ -9,7 +9,7 @@ import {
   type KeyTerm,
   type StudyGuideResult,
 } from "@/lib/study-guide";
-import { extractPdfText, readFileBytes, type PdfExtractResult } from "@/lib/pdf-text";
+import { extractPdfText, readFileBytes, type PdfTextResult } from "@/lib/pdf-text";
 
 type UiStrings = Record<string, string | undefined>;
 
@@ -142,7 +142,7 @@ export default function StudyTools({
     try {
       const bytes = await readFileBytes(file);
       setProgress(35);
-      const result: PdfExtractResult = await extractPdfText(bytes);
+      const result: PdfTextResult = await extractPdfText(bytes);
       if (!result.ok) {
         setPages(null);
         setState("error");

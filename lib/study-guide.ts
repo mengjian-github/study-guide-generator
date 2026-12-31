@@ -263,7 +263,7 @@ export function buildStudyGuide(input: BuildInput): StudyGuideResult | ToolFail 
   if (!drafts.length) return { ok: false, error: "no_text" };
   const { sections, terms } = buildSections(drafts);
   const blankPages = pages.filter((p) => countWords(p.text) === 0).map((p) => p.page);
-  const checklist = sections.map((s) => ({
+  const checklist: { label: string; page?: number }[] = sections.map((s) => ({
     label: s.title,
     page: s.page,
   }));
