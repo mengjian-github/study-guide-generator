@@ -1,0 +1,2179 @@
+{
+  "title": "Study Guide Generator — Free, No Sign-Up, Printable",
+  "description": "Paste notes or drop a text-based PDF and get an editable study guide with key terms, source page numbers, practice questions and a checklist. Free.",
+  "brandName": "Study Guide Generator",
+  "domain": "studyguidegenerator.org",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Study Guide Generator — Free, No Sign-Up, Printable",
+    "description": "Paste notes or drop a text-based PDF and get an editable study guide with key terms, source page numbers, practice questions and a checklist. Free.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Study Guide Generator",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "dbd1001e4945bb6839c480199cb47057e884892ee5e3a0a2ef87bb51914ded22",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:dbf2d69444e49d41553f5c0570e934a697915eec51564078d13935d0d4d50a72",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-31"
+  },
+  {
+    "path": "/pdf-to-study-guide/",
+    "contentKey": "pdf-to-study-guide",
+    "title": "PDF to Study Guide — Keep Source Page Numbers, Free",
+    "description": "Turn a text-based PDF into a sectioned study guide with key concepts, term definitions, original page numbers, practice questions with answers and a checklist.",
+    "index": true,
+    "canonical": "/pdf-to-study-guide/",
+    "navLabel": "PDF to Study Guide",
+    "role": "tool",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pdf-to-study-guide/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "316ac104dca6043349560840f2ed93301ccbcdc14bd78521506655202db0a8a7",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:f4ca436c4dd913a3ec338294d4a659dbdfd3a6856135694f480c2ca7b34718b7",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-31"
+  },
+  {
+    "path": "/cheat-sheet-maker/",
+    "contentKey": "cheat-sheet-maker",
+    "title": "Cheat Sheet Maker — Turn Notes Into a One-Page Exam Sheet",
+    "description": "Paste notes or drop a PDF and build a dense one-page cheat sheet with key terms, formulas and page references you can edit, print or copy. Free, no sign-up.",
+    "index": true,
+    "canonical": "/cheat-sheet-maker/",
+    "navLabel": "Cheat Sheet Maker",
+    "role": "tool",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cheat-sheet-maker/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "111638586bc763c6feecf99358db58ca5be624ef84db692d373426386f479c8d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:fd3dd9dadb4b9478b582ce5d3342c7a6a9c597da7f21eee8a7047eafc63544c2",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-31"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Study Guide Generator Pricing — Free Tier and Pro Plans",
+    "description": "Try it free with one document, no sign-up. Pro is $9 a month for merging several documents, study plans counted back from your exam date, and a custom PDF export.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "c4b5f67778641f1dde0d917eb0b37ccf19e65097f80bb034c4e0dc586bbf13f2",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:ba0c81ec55c4f98a28afa2c4026df7e2d55433cbce291fd39aaf5a227d86db42",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-31"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact — Study Guide Generator",
+    "description": "Write to Study Guide Generator about a wrong result, a missing feature, a Pro billing question or a privacy request. Use the form on this page.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact — Study Guide Generator",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "45722bcef3bf4e0b1757582ebe4e322647021732914e51d4f1bd066ab1186737",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:37c6f6601b661dec30548c247853879da8ea9726db8c86a1ccf34e06b48df0b7",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-31"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy — Study Guide Generator",
+    "description": "How Study Guide Generator handles the notes and PDFs you give it, what stays in your browser, what is stored after sign-up, and how to delete it.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy Policy — Study Guide Generator",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "94d18d1063b32dc873d828de52076ac63bbe259f3c0fdff44ff6fd1e12739829",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:a9ba2c7ad47c698699d8c56f45c02daeff89c7d103ad6b5a37133e2d0a6f0c53",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-31"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Use — Study Guide Generator",
+    "description": "The terms for using Study Guide Generator: what the free tier includes, what a Pro plan covers, acceptable use and the limits of the service.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "Terms of Use — Study Guide Generator",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "f2ce383b02d077aec1f17277284d5957d5fe3491f68da432a9a34534ef3336f0",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:58465ebb59f9cc0ece71fe9396bfe80308438b7eb51d37da8299f9cf67379f5a",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-31"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Policy — Study Guide Generator",
+    "description": "Which cookies Study Guide Generator sets: the one that keeps you signed in, the billing cookies and the analytics cookies, and how to refuse them.",
+    "index": true,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Policy — Study Guide Generator",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "63eab6f9504a5fbfae183f4c0a63572e50e90295602ec7277b064142b7b39f76",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:f4cc8c116471d9c97f5ed0102ed347538c48ae9851ac06e77161e1a3911860b5",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-31"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refund and Cancellation Policy — Study Guide Generator",
+    "description": "How to cancel a Study Guide Generator Pro plan, what you keep after cancelling, and when a refund is given.",
+    "index": true,
+    "canonical": "/refund/",
+    "navLabel": "Refund and Cancellation Policy — Study Guide Generator",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "32d66f49a08dd3a649b9f12e401b0040819efadb37f49144e292773f222a5217",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:8927f4b1f06057423d6a45ef0b063b398a20e3e650ab9faa4fe4fdfe4fd58f6c",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-31"
+  }
+],
+  "nav": [
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [
+  {
+    "label": "Guides",
+    "items": [
+      {
+        "label": "Cheat Sheet Maker",
+        "href": "/cheat-sheet-maker/"
+      },
+      {
+        "label": "PDF to Study Guide",
+        "href": "/pdf-to-study-guide/"
+      }
+    ]
+  }
+],
+  "navMore": [],
+  "design": {
+  "background": "#f3d34e",
+  "surface": "#ffffff",
+  "text": "#16180f",
+  "accent": "#b8162c",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [
+    "tool",
+    "how-it-works",
+    "worked-example",
+    "guide-anatomy",
+    "recovery",
+    "free-vs-pro",
+    "faq"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    "",
+    ""
+  ],
+  "typeScale": 1.35,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 76,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#f3d34e",
+    "surface": "#ffffff",
+    "text": "#16180f",
+    "accent": "#b8162c",
+    "secondary": "#2b3a55",
+    "gradient": {
+      "angle": 150,
+      "from": "#ecbc4a",
+      "to": "#e19a44"
+    },
+    "font": "\"Golos Text\", system-ui, sans-serif",
+    "headingFont": "\"Reddit Sans\", system-ui, sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "",
+    "tool": "",
+    "cards": "",
+    "prose": "",
+    "steps": "",
+    "faq": "",
+    "table": "",
+    "input": "",
+    "upload": "",
+    "primary": "",
+    "secondary": "",
+    "notReady": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.1,
+      "section": 1.15
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1.05,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 1,
+      "distance": 1,
+      "ease": "cubic-bezier(0.2,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Every line points back to page 12.",
+    "lede": "Paste a lecture note or drop a text-based PDF and get an editable study guide with page numbers, questions and a checklist."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav",
+        "variant": "单行页眉：左侧 32px 索引签印记与字标，紧接约 28px 词距成组的四个链接（PDF to Study Guide、",
+        "label": "Primary header: mark and wordmark left, four links grouped at word spacing, acco"
+      },
+      {
+        "type": "group",
+        "variant": "HeroTool 首屏舞台：高亮黄平涂场从页眉下连续铺到短答段落底部，内部只有一行题名、整块白色工作台与其下方的短答",
+        "children": [
+          {
+            "type": "hero",
+            "variant": "一行紧凑 Reddit Sans 700 墨黑题名 Study Guide Generator，贴内容左缘（26–32p",
+            "label": "Study Guide Generator",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "一整块横贯内容宽的白色工作台（2px 墨边、14px 圆角、20px 内边距）：投放井在上、Class notes 粘贴",
+            "source": "tool",
+            "capability": "study-guide",
+            "motion": "生成中状态行逐阶段更新、一条进度条填满整段工作；结果纸面章节自下而上淡入 180ms、位移 8px，页码签随后轻落；re"
+          },
+          {
+            "type": "prose",
+            "variant": "短答段落与 opening 原文直接贴在工作台下方、仍在黄场里，行宽 ≤70 字符",
+            "source": "tool",
+            "emphasis": "normal"
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 5,
+            "sticky": true,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "节标题 22px 在上，导语一句在下，左缘与工作台对齐",
+                "source": "how-it-works"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "steps",
+                "variant": "八拍有序步骤：与正文同字号的普通阿拉伯数字（不补零、不加框），标题在上、说明在下，步骤间距大于行内间距",
+                "source": "how-it-works"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "节标题、导语与左对齐正文，行宽 ≤70 字符",
+                "source": "worked-example"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "steps",
+                "variant": "三拍实例：原文引句用 3px 红笔色左缘旗标标出，页码签 p. 12 紧随引句之后",
+                "source": "worked-example"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "variant": "手册构成条目：无框题文行，标题 18px 600 在上、一句说明在下，共享左缘；桌面两列、手机单列，不做描边卡片、不配图",
+        "source": "guide-anatomy"
+      },
+      {
+        "type": "cards",
+        "variant": "整组落在浅黄阶 #FBF2C8 平涂色带上（10px 圆角、24px 内边距）：症状与修法成对，标题点名症状、一句给修法",
+        "source": "recovery"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "节标题与导语在上，Pro 的两条增量作为正文主干，行宽 ≤62 字符",
+                "source": "free-vs-pro"
+              },
+              {
+                "type": "media",
+                "variant": "栏宽真实场景照片 /images/exam-week-desk.png，10px 圆角无描边，图下 14px 说明句只讲",
+                "source": "free-vs-pro"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "免费与 Pro 的条目行：先写感受得到的增量（多份材料合成一份、按考试日期倒排计划、定制 PDF 导出），规格在后；每行",
+                "source": "free-vs-pro"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "variant": "单列原生 details/summary：问在上、答在下，summary ≥48px、20px 600，无卡片框、无分割",
+        "source": "faq"
+      },
+      {
+        "type": "actions",
+        "variant": "全页唯一收尾带：墨黑 #16180F 平涂块（14px 圆角、28px 内边距）横贯内容宽，内放一句回到工具的话与唯一一",
+        "label": "Generate study guide"
+      },
+      {
+        "type": "footer",
+        "variant": "墨黑页脚：左列印记、字标与一条小字说明，右列三组链接（工具 / 方案 / 站点），全部平涂无分割线"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pdf-to-study-guide/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "与首页相同的单行页眉",
+          "label": "Primary header: mark and wordmark left, four links grouped, account action right"
+        },
+        {
+          "type": "group",
+          "variant": "HeroTool 首屏舞台：高亮黄场从页眉下连续铺到短答底部，只放一行题名、整块白色工作台与短答",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "一行紧凑题名 PDF to Study Guide，贴内容左缘；上方与工作台之间不放任何东西",
+              "label": "PDF to Study Guide",
+              "emphasis": "lead"
+            },
+            {
+              "type": "tool",
+              "variant": "白色工作台：投放井在最上并写着 Text-based PDF，其次一行安静的 Or paste the notes in",
+              "source": "tool",
+              "capability": "pdf-to-study-guide",
+              "motion": "读取文本层时状态行逐页更新（Reading page 3 of 12）、一条进度条；结果章节淡入"
+            },
+            {
+              "type": "prose",
+              "variant": "短答段落贴在黄场底部，行宽 ≤70 字符",
+              "source": "tool",
+              "emphasis": "normal"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "节标题与导语，左缘与工作台对齐",
+                  "source": "page-mapping"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "页码归属条目：无框题文行，一列或两列，p. N 样式的说明",
+                  "source": "page-mapping"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "节标题、导语与收尾正文",
+                  "source": "worked-example-pdf"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "普通数字步骤，标题在上说明在下；步骤后的条目行按原文排布",
+                  "source": "worked-example-pdf"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "variant": "整组落在浅黄阶平涂色带上：症状与修法成对，标题点名症状、一句给修法，两列",
+          "source": "scanned-and-encrypted-pdfs"
+        },
+        {
+          "type": "cards",
+          "variant": "两行对照：PDF 给 p. N，粘贴给 line N，无框题文行，两列",
+          "source": "pdf-vs-pasted-notes"
+        },
+        {
+          "type": "faq",
+          "variant": "该页 data-copy='faq' 的问答：单列原生 details/summary，问在上答在下，无框无分割线",
+          "label": "PDF conversion questions"
+        },
+        {
+          "type": "actions",
+          "variant": "墨黑收尾带，唯一一条带下划线的链接回本页 #tool，文字用工具自己的动词",
+          "label": "Generate study guide"
+        },
+        {
+          "type": "footer",
+          "variant": "与首页相同的墨黑页脚"
+        }
+      ]
+    }
+  },
+  "/cheat-sheet-maker/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "与首页相同的单行页眉",
+          "label": "Primary header: mark and wordmark left, four links grouped, account action right"
+        },
+        {
+          "type": "group",
+          "variant": "HeroTool 首屏舞台：高亮黄场里有题名与整块白色工作台",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "一行紧凑题名 Cheat Sheet Maker，贴内容左缘",
+              "label": "Cheat Sheet Maker",
+              "emphasis": "lead"
+            },
+            {
+              "type": "tool",
+              "variant": "白色工作台：投放井与 Class notes 粘贴框，唯一实心主按钮 Make the cheat sheet；结果落在",
+              "source": "tool",
+              "capability": "cheat-sheet",
+              "motion": "压缩时状态行报阶段与条目数；纸面淡入"
+            },
+            {
+              "type": "prose",
+              "variant": "短答段落贴在黄场底部",
+              "source": "tool",
+              "emphasis": "normal"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "variant": "一页纸实例：真表格，表头下 2px 墨线、偶行浅黄阶、数字 tabular-nums，caption 全宽左对齐；手机重",
+          "source": "one-page-example"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "节标题与导语",
+                  "source": "compression-rules"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "压缩规则条目：无框题文行，两列",
+                  "source": "compression-rules"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "variant": "两栏对照真表格，2px 墨线表头，偶行浅黄阶；手机转带标签行卡",
+          "source": "cheat-sheet-vs-study-guide"
+        },
+        {
+          "type": "table",
+          "variant": "外部对比真表格，保留原文的来源链接",
+          "source": "honest-comparison"
+        },
+        {
+          "type": "faq",
+          "variant": "单列原生 details/summary，问在上答在下，无框无分割线",
+          "source": "faq"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "普通数字与正文同字号，标题在上说明在下",
+                  "source": "sheet-vs-quality"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "考试当天用法的无框题文行",
+                  "source": "exam-day"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "variant": "整组落在浅黄阶平涂色带上，无框题文行两列",
+          "source": "what-it-leaves-out"
+        },
+        {
+          "type": "cards",
+          "variant": "三门科目的实例行：无框题文行，三列桌面、一列手机，共享左缘",
+          "source": "three-subjects"
+        },
+        {
+          "type": "cards",
+          "variant": "症状与修法成对，标题点名症状、一句给修法，两列",
+          "source": "common-mistakes"
+        },
+        {
+          "type": "actions",
+          "variant": "墨黑收尾带，唯一一条带下划线的链接回本页 #tool",
+          "label": "Make the cheat sheet"
+        },
+        {
+          "type": "footer",
+          "variant": "与首页相同的墨黑页脚"
+        }
+      ]
+    }
+  },
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "与首页相同的单行页眉",
+          "label": "Primary header: mark and wordmark left, four links grouped, account action right"
+        },
+        {
+          "type": "group",
+          "variant": "定价舞台：高亮黄场只铺到套餐卡上方一行题名处，其后转为白底与浅黄阶",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "一行紧凑题名 Study Guide Generator pricing，紧接导语一句；不放大图",
+              "label": "Study Guide Generator pricing",
+              "emphasis": "lead"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "variant": "套餐卡与月/年切换：切换打开在月付；Free 一张安静卡（$0，1 份材料，无需注册），Pro 一张高亮卡（唯一实心按钮",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "variant": "功能对照真表格：表头下 2px 墨线、Pro 列压浅黄阶、行按小标题分组；手机重排为带标签行卡",
+          "source": "comparison"
+        },
+        {
+          "type": "faq",
+          "variant": "单列原生 details/summary，折叠；含取消、退款与 /refund/ 直链",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "墨黑收尾带，唯一一条带下划线的链接回首页 / 的 #tool",
+          "label": "Make my study guide"
+        },
+        {
+          "type": "footer",
+          "variant": "与首页相同的墨黑页脚"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "与首页相同的单行页眉",
+          "label": "Primary header: mark and wordmark left, four links grouped, account action right"
+        },
+        {
+          "type": "hero",
+          "variant": "一行紧凑题名 Contact 贴内容左缘，其下一句说明发什么、多久回",
+          "label": "Contact",
+          "emphasis": "lead"
+        },
+        {
+          "type": "actions",
+          "variant": "平台联系表单（data-shipsite-contact）：姓名、邮箱、留言与一行活状态说明是否已送出；表单紧跟题名出现",
+          "label": "Send message"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "无框题文行，标题在上说明在下",
+                  "source": "what-to-write-about"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "整组落在浅黄阶平涂色带上的无框题文行",
+                  "source": "what-we-cannot-help-with"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "variant": "与首页相同的墨黑页脚"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "与首页相同的单行页眉",
+          "label": "Primary header"
+        },
+        {
+          "type": "hero",
+          "variant": "一行紧凑题名与一句导语",
+          "label": "Privacy Policy",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 4,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "首节作为常驻提要，行宽 ≤58 字符",
+                  "source": "what-stays-in-your-browser"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "正文各节，行宽 ≤76 字符，段间距 ≥0.8 行",
+                  "source": "what-is-stored"
+                },
+                {
+                  "type": "prose",
+                  "variant": "正文各节，含指向 /contact/ 的原文链接",
+                  "source": "your-choices"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "variant": "与首页相同的墨黑页脚"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "与首页相同的单行页眉",
+          "label": "Primary header"
+        },
+        {
+          "type": "hero",
+          "variant": "一行紧凑题名与一句导语",
+          "label": "Terms of Use",
+          "emphasis": "lead"
+        },
+        {
+          "type": "stack",
+          "variant": "法律正文：三节纵向，行宽 ≤76 字符，标题 22px，无卡片框",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "正文各节",
+              "source": "using-the-tool"
+            },
+            {
+              "type": "prose",
+              "variant": "正文各节",
+              "source": "plans-and-payment"
+            },
+            {
+              "type": "prose",
+              "variant": "正文各节，含指向 /refund/ 的原文链接",
+              "source": "the-fine-print"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "variant": "与首页相同的墨黑页脚"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "与首页相同的单行页眉",
+          "label": "Primary header"
+        },
+        {
+          "type": "hero",
+          "variant": "一行紧凑题名与一句导语",
+          "label": "Cookie Policy",
+          "emphasis": "lead"
+        },
+        {
+          "type": "stack",
+          "variant": "法律正文：两节纵向，行宽 ≤76 字符",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "正文各节",
+              "source": "cookies-we-use"
+            },
+            {
+              "type": "prose",
+              "variant": "正文各节",
+              "source": "your-control"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "variant": "与首页相同的墨黑页脚"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "与首页相同的单行页眉",
+          "label": "Primary header"
+        },
+        {
+          "type": "hero",
+          "variant": "一行紧凑题名与一句导语",
+          "label": "Refund and Cancellation Policy",
+          "emphasis": "lead"
+        },
+        {
+          "type": "stack",
+          "variant": "法律正文：两节纵向，行宽 ≤76 字符，含指向 /pricing/ 与 /contact/ 的原文链接",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "正文各节",
+              "source": "cancelling"
+            },
+            {
+              "type": "prose",
+              "variant": "正文各节",
+              "source": "refunds"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "variant": "与首页相同的墨黑页脚"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "单行页眉：左侧 32px 索引签印记与字标，紧接约 28px 词距成组的四个链接（PDF to Study Guide、",
+          "label": "Primary header: mark and wordmark left, four links grouped at word spacing, acco"
+        },
+        {
+          "type": "group",
+          "variant": "HeroTool 首屏舞台：高亮黄平涂场从页眉下连续铺到短答段落底部，内部只有一行题名、整块白色工作台与其下方的短答",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "一行紧凑 Reddit Sans 700 墨黑题名 Study Guide Generator，贴内容左缘（26–32p",
+              "label": "Study Guide Generator",
+              "emphasis": "lead"
+            },
+            {
+              "type": "tool",
+              "variant": "一整块横贯内容宽的白色工作台（2px 墨边、14px 圆角、20px 内边距）：投放井在上、Class notes 粘贴",
+              "source": "tool",
+              "capability": "study-guide",
+              "motion": "生成中状态行逐阶段更新、一条进度条填满整段工作；结果纸面章节自下而上淡入 180ms、位移 8px，页码签随后轻落；re"
+            },
+            {
+              "type": "prose",
+              "variant": "短答段落与 opening 原文直接贴在工作台下方、仍在黄场里，行宽 ≤70 字符",
+              "source": "tool",
+              "emphasis": "normal"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "节标题 22px 在上，导语一句在下，左缘与工作台对齐",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "八拍有序步骤：与正文同字号的普通阿拉伯数字（不补零、不加框），标题在上、说明在下，步骤间距大于行内间距",
+                  "source": "how-it-works"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "节标题、导语与左对齐正文，行宽 ≤70 字符",
+                  "source": "worked-example"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "三拍实例：原文引句用 3px 红笔色左缘旗标标出，页码签 p. 12 紧随引句之后",
+                  "source": "worked-example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "variant": "手册构成条目：无框题文行，标题 18px 600 在上、一句说明在下，共享左缘；桌面两列、手机单列，不做描边卡片、不配图",
+          "source": "guide-anatomy"
+        },
+        {
+          "type": "cards",
+          "variant": "整组落在浅黄阶 #FBF2C8 平涂色带上（10px 圆角、24px 内边距）：症状与修法成对，标题点名症状、一句给修法",
+          "source": "recovery"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "节标题与导语在上，Pro 的两条增量作为正文主干，行宽 ≤62 字符",
+                  "source": "free-vs-pro"
+                },
+                {
+                  "type": "media",
+                  "variant": "栏宽真实场景照片 /images/exam-week-desk.png，10px 圆角无描边，图下 14px 说明句只讲",
+                  "source": "free-vs-pro"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "免费与 Pro 的条目行：先写感受得到的增量（多份材料合成一份、按考试日期倒排计划、定制 PDF 导出），规格在后；每行",
+                  "source": "free-vs-pro"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "variant": "单列原生 details/summary：问在上、答在下，summary ≥48px、20px 600，无卡片框、无分割",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "全页唯一收尾带：墨黑 #16180F 平涂块（14px 圆角、28px 内边距）横贯内容宽，内放一句回到工具的话与唯一一",
+          "label": "Generate study guide"
+        },
+        {
+          "type": "footer",
+          "variant": "墨黑页脚：左列印记、字标与一条小字说明，右列三组链接（工具 / 方案 / 站点），全部平涂无分割线"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "study-guide",
+    "title": "Study Guide Generator",
+    "jtbd": "Turn a pasted lecture note or a text-based PDF into an editable, sectioned study guide with key terms, a source page number per section, practice questions with hidden answers and a review checklist.",
+    "inputs": [
+      {
+        "id": "notes",
+        "kind": "text",
+        "label": "Class notes",
+        "placeholder": "Paste one lecture page or a block of typed notes…",
+        "multiline": true,
+        "typical": {
+          "kind": "text",
+          "profile": "one to six pages of typed lecture notes, 600–6,000 characters, with numbered or unnumbered heading lines"
+        }
+      },
+      {
+        "id": "pdf",
+        "kind": "file",
+        "label": "Text-based PDF",
+        "required": true,
+        "typical": {
+          "kind": "document",
+          "profile": "a text-based lecture handout or slide export under 40 MB; scanned images with no text layer are refused with a recovery step"
+        }
+      }
+    ],
+    "output": {
+      "label": "Sectioned study guide",
+      "description": "An editable sheet built only from the supplied text; either input alone is enough (pasted notes, or one text-based PDF). Sections come from heading lines (a line of at most 8 words with no sentence-en"
+    },
+    "acceptance": [
+      {
+        "id": "two-sections",
+        "given": {
+          "notes": "1. Cell membranes\nThe phospholipid bilayer is two layers of phospholipids. Passive transport is movement of a substance down its gradient with no energy.\n2. Active transport\nActive transport is movement of a substance against its gradient using ATP."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Cell membranes"
+          },
+          {
+            "kind": "contains",
+            "value": "phospholipid bilayer — two layers of phospholipids"
+          },
+          {
+            "kind": "contains",
+            "value": "Active transport — movement of a substance against its gradient using ATP"
+          },
+          {
+            "kind": "contains",
+            "value": "line 3"
+          },
+          {
+            "kind": "contains",
+            "value": "Define Active transport."
+          },
+          {
+            "kind": "contains",
+            "value": "Review checklist"
+          }
+        ]
+      },
+      {
+        "id": "colon-terms-and-single-section",
+        "given": {
+          "notes": "Membrane transport\nPassive transport: movement down a gradient with no energy.\nActive transport: movement against a gradient, using ATP.\nATP is the energy currency of the cell."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Passive transport — movement down a gradient with no energy"
+          },
+          {
+            "kind": "contains",
+            "value": "ATP — the energy currency of the cell"
+          },
+          {
+            "kind": "contains",
+            "value": "line 1"
+          },
+          {
+            "kind": "contains",
+            "value": "line 4"
+          },
+          {
+            "kind": "contains",
+            "value": "Define Passive transport."
+          },
+          {
+            "kind": "contains",
+            "value": "Review checklist"
+          }
+        ]
+      },
+      {
+        "id": "unreadable-file-names-recovery",
+        "given": {
+          "notes": "   "
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "not a text-based PDF"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Review checklist"
+          }
+        ],
+        "files": {
+          "pdf": {
+            "name": "scan.pdf",
+            "mimeType": "application/pdf",
+            "base64": "bm90IGEgcGRm"
+          }
+        },
+        "expectedState": "error"
+      },
+      {
+        "id": "no-source",
+        "given": {
+          "notes": "   "
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Add notes or a text-based PDF"
+          },
+          {
+            "kind": "not-contains",
+            "value": "phospholipid bilayer"
+          }
+        ],
+        "expectedState": "error"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Both the text layer read and the guide build run in the browser tab; nothing is uploaded and nothing is kept after the page closes."
+  },
+  {
+    "id": "pdf-to-study-guide",
+    "title": "PDF to Study Guide",
+    "jtbd": "Read the text layer of a text-based PDF in the browser and return a sectioned study guide where every section and every term carries the original PDF page number it came from.",
+    "inputs": [
+      {
+        "id": "pdf",
+        "kind": "file",
+        "label": "Text-based PDF",
+        "required": true,
+        "typical": {
+          "kind": "document",
+          "profile": "a text-based lecture handout or slide export, 2–60 pages, under 40 MB"
+        }
+      },
+      {
+        "id": "notes",
+        "kind": "text",
+        "label": "Or paste the notes instead",
+        "placeholder": "Paste the notes when the file has no text layer…",
+        "multiline": true,
+        "typical": {
+          "kind": "text",
+          "profile": "the typed notes of a scanned or photographed handout, 600–6,000 characters"
+        }
+      }
+    ],
+    "output": {
+      "label": "PDF study guide with page numbers",
+      "description": "The same sectioned guide as the generator, built from the PDF text layer read page by page in the browser: every section heading and every term row ends with a small page tab reading 'p. N' for the 1-"
+    },
+    "acceptance": [
+      {
+        "id": "paste-notes-cite-lines",
+        "given": {
+          "notes": "1. Membrane transport\nPassive transport is movement of a substance down its gradient with no energy."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Passive transport — movement of a substance down its gradient with no energy"
+          },
+          {
+            "kind": "contains",
+            "value": "line 1"
+          },
+          {
+            "kind": "contains",
+            "value": "line 2"
+          },
+          {
+            "kind": "contains",
+            "value": "Review checklist"
+          }
+        ]
+      },
+      {
+        "id": "unreadable-file-names-recovery",
+        "given": {
+          "notes": "   "
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "not a text-based PDF"
+          },
+          {
+            "kind": "not-contains",
+            "value": "p. 1"
+          }
+        ],
+        "files": {
+          "pdf": {
+            "name": "scan.pdf",
+            "mimeType": "application/pdf",
+            "base64": "bm90IGEgcGRm"
+          }
+        },
+        "expectedState": "error"
+      },
+      {
+        "id": "no-source",
+        "given": {
+          "notes": "   "
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Add a text-based PDF or paste the notes"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Review checklist"
+          }
+        ],
+        "expectedState": "error"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The PDF never leaves the device: its text layer is read in the tab, and a file with no text layer, a damaged file or a non-PDF is refused with a named recovery step."
+  },
+  {
+    "id": "cheat-sheet",
+    "title": "Cheat Sheet Maker",
+    "jtbd": "Compress pasted notes or a text-based PDF into an editable one-page cheat sheet of key terms, formulas and page references that prints on a single page.",
+    "inputs": [
+      {
+        "id": "notes",
+        "kind": "text",
+        "label": "Class notes",
+        "placeholder": "Paste the notes to compress onto one page…",
+        "multiline": true,
+        "typical": {
+          "kind": "text",
+          "profile": "one to three pages of typed notes, 500–4,000 characters"
+        }
+      },
+      {
+        "id": "pdf",
+        "kind": "file",
+        "label": "Text-based PDF",
+        "required": true,
+        "typical": {
+          "kind": "document",
+          "profile": "a text-based handout under 40 MB"
+        }
+      }
+    ],
+    "output": {
+      "label": "One-page cheat sheet",
+      "description": "A single sheet compressed from the material; either input alone is enough (pasted notes, or one text-based PDF): section headings in source order, then per section the key terms as 'term — first claus"
+    },
+    "acceptance": [
+      {
+        "id": "terms-and-formula",
+        "given": {
+          "notes": "1. Psych statistics\nz-score = (x − mean) ÷ standard deviation. The z-score is how far a score sits from the mean in standard deviations.\nStandard error is the standard deviation of a sampling distribution."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "z-score = (x − mean) ÷ standard deviation"
+          },
+          {
+            "kind": "contains",
+            "value": "Standard error — the standard deviation of a sampling distribution"
+          },
+          {
+            "kind": "contains",
+            "value": "line 3"
+          },
+          {
+            "kind": "contains",
+            "value": "line 1"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Review checklist"
+          }
+        ]
+      },
+      {
+        "id": "unreadable-file-names-recovery",
+        "given": {
+          "notes": "   "
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "not a text-based PDF"
+          },
+          {
+            "kind": "not-contains",
+            "value": "z-score"
+          }
+        ],
+        "files": {
+          "pdf": {
+            "name": "scan.pdf",
+            "mimeType": "application/pdf",
+            "base64": "bm90IGEgcGRm"
+          }
+        },
+        "expectedState": "error"
+      },
+      {
+        "id": "no-source",
+        "given": {
+          "notes": "   "
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Add notes or a text-based PDF"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Review checklist"
+          }
+        ],
+        "expectedState": "error"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Everything is compressed in the browser tab; nothing is uploaded and nothing is stored after the page closes."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Turn a pasted lecture note or a text-based PDF into an editable, sectioned study guide with key terms, a source page number per section, practice questions with hidden answers and a review checklist.","Read the text layer of a text-based PDF in the browser and return a sectioned study guide where every section and every term carries the original PDF page number it came from.","Compress pasted notes or a text-based PDF into an editable one-page cheat sheet of key terms, formulas and page references that prints on a single page."],"requiresAuth":true,"requiresBilling":true},
+  "publicSalesAllowed": true,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "4bd9ccaa7c090753449f79675b643d771bad5df9258aea4de101a40d62548912",
+  "assetPlan": [
+  {
+    "path": "/images/exam-week-desk.png",
+    "subject": "The visitor's exam-week desk at night: an open laptop, a stack of printed lecture handouts with page corners flagged, a highlighter resting on the top sheet.",
+    "purpose": "",
+    "alt": "A student's desk at night with an open laptop, a stack of printed lecture handouts with flagged page corners and a highlighter resting on the top sheet.",
+    "source": "https://images.pexels.com/photos/9489804/pexels-photo-9489804.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/photo-of-a-pencil-on-top-of-a-book-9489804/",
+    "license": "pexels-license",
+    "attribution": "Yaroslav Shuraev via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "free-vs-pro",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Set at column width in the left column of the free-vs-pro row, 10px corners, no border and no shadow; the caption sits under it at 14px on the same left edge; n",
+    "shape": "Landscape 4:3 rectangle with 10px rounded corners, no crop marks.",
+    "caption": "Five handouts, one exam date: the week the Pro boundary is written for."
+  },
+  {
+    "path": "/images/entities/cheat-example-01.svg",
+    "subject": "z-score: (x − mean) ÷ standard deviation. Use it to compare scores from two different tests on one scale.",
+    "purpose": "",
+    "alt": "z-score: (x − mean) ÷ standard deviation. Use it to compare scores from two different tests on one scale.",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cheat-example-01",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cheat-example-02.svg",
+    "subject": "Null hypothesis: assumes no effect; you reject it only when the data would be very unlikely if it were true.",
+    "purpose": "",
+    "alt": "Null hypothesis: assumes no effect; you reject it only when the data would be very unlikely if it were true.",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cheat-example-02",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cheat-example-03.svg",
+    "subject": "p-value: chance of data this extreme if the null is true. It is not the probability the hypothesis is correct.",
+    "purpose": "",
+    "alt": "p-value: chance of data this extreme if the null is true. It is not the probability the hypothesis is correct.",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cheat-example-03",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cheat-example-04.svg",
+    "subject": "Type I error: reject a true null. Type II error: keep a false null. Alpha is the risk you accept of Type I.",
+    "purpose": "",
+    "alt": "Type I error: reject a true null. Type II error: keep a false null. Alpha is the risk you accept of Type I.",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cheat-example-04",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cheat-example-05.svg",
+    "subject": "Confidence interval: estimate ± margin of error. A 95% interval is wider than a 90% interval on the same sample.",
+    "purpose": "",
+    "alt": "Confidence interval: estimate ± margin of error. A 95% interval is wider than a 90% interval on the same sample.",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cheat-example-05",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cheat-example-06.svg",
+    "subject": "Degrees of freedom: n − 1 for a one-sample t-test; n − k for k groups.",
+    "purpose": "",
+    "alt": "Degrees of freedom: n − 1 for a one-sample t-test; n − k for k groups.",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cheat-example-06",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cheat-example-07.svg",
+    "subject": "Paired t-test: compare the same people twice. Independent t-test: compare two separate groups.",
+    "purpose": "",
+    "alt": "Paired t-test: compare the same people twice. Independent t-test: compare two separate groups.",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cheat-example-07",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cheat-example-08.svg",
+    "subject": "Cohen's d: (mean difference) ÷ standard deviation. Around 0.2 is small, 0.5 medium, 0.8 large.",
+    "purpose": "",
+    "alt": "Cohen's d: (mean difference) ÷ standard deviation. Around 0.2 is small, 0.5 medium, 0.8 large.",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cheat-example-08",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/compare-length.svg",
+    "subject": "Length",
+    "purpose": "",
+    "alt": "Length",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "compare-length",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/compare-job.svg",
+    "subject": "Job",
+    "purpose": "",
+    "alt": "Job",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "compare-job",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/compare-contains.svg",
+    "subject": "Contains",
+    "purpose": "",
+    "alt": "Contains",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "compare-contains",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/compare-work.svg",
+    "subject": "Workload left",
+    "purpose": "",
+    "alt": "Workload left",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "compare-work",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/compare-use.svg",
+    "subject": "Use when",
+    "purpose": "",
+    "alt": "Use when",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "compare-use",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rival-chatgpt.svg",
+    "subject": "ChatGPT",
+    "purpose": "",
+    "alt": "ChatGPT",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rival-chatgpt",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rival-solvely.svg",
+    "subject": "Solvely",
+    "purpose": "",
+    "alt": "Solvely",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rival-solvely",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rival-slidespeak.svg",
+    "subject": "Slidespeak",
+    "purpose": "",
+    "alt": "Slidespeak",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rival-slidespeak",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rival-studyfetch.svg",
+    "subject": "StudyFetch",
+    "purpose": "",
+    "alt": "StudyFetch",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rival-studyfetch",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rival-editor.svg",
+    "subject": "Cheat sheet editor",
+    "purpose": "",
+    "alt": "Cheat sheet editor",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rival-editor",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rival-squeezenotes.svg",
+    "subject": "SqueezeNotes",
+    "purpose": "",
+    "alt": "SqueezeNotes",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rival-squeezenotes",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rival-handwriting.svg",
+    "subject": "Realistic Handwriting",
+    "purpose": "",
+    "alt": "Realistic Handwriting",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rival-handwriting",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rival-mylens.svg",
+    "subject": "Mylens",
+    "purpose": "",
+    "alt": "Mylens",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rival-mylens",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/documents-per-guide.svg",
+    "subject": "Documents per guide",
+    "purpose": "",
+    "alt": "Documents per guide",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Documents per guide",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pages-per-document.svg",
+    "subject": "Pages per document",
+    "purpose": "",
+    "alt": "Pages per document",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Pages per document",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/merged-guides-per-month.svg",
+    "subject": "Merged guides per month",
+    "purpose": "",
+    "alt": "Merged guides per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Merged guides per month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/study-plans-counted-back-from-the-exam-date.svg",
+    "subject": "Study plans counted back from the exam date",
+    "purpose": "",
+    "alt": "Study plans counted back from the exam date",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Study plans counted back from the exam date",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/custom-pdf-export.svg",
+    "subject": "Custom PDF export",
+    "purpose": "",
+    "alt": "Custom PDF export",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Custom PDF export",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/session.svg",
+    "subject": "Session",
+    "purpose": "",
+    "alt": "Session",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Session",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/billing.svg",
+    "subject": "Billing",
+    "purpose": "",
+    "alt": "Billing",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Billing",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/analytics.svg",
+    "subject": "Analytics",
+    "purpose": "",
+    "alt": "Analytics",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Analytics",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#F3D34E;--surface:#FFFFFF;--surface-alt:#FBF2C8;--text:#16180F;--accent:#B8162C;--accent-deep:#8E1020;--on-accent:#FFFFFF;--secondary:#2B3A55;--muted:#4A452C;--edge:#6F6A4C;--notready:#D4A0A8;--notready-ink:#5C1824;--radius:14px;--radius-control:9px}\nhtml{background:var(--background);color:var(--text)}\nbody{background:var(--background);color:var(--text);font-family:\"Golos Text\",system-ui,sans-serif;font-size:17px;line-height:1.62;text-wrap:pretty}\nh1,h2,h3{font-family:\"Reddit Sans\",system-ui,sans-serif;letter-spacing:-0.01em;text-wrap:balance}\n.ss-hero{background:var(--background)}\n.ss-tool{background:var(--surface);border:2px solid var(--text);border-radius:var(--radius);padding:20px;color:var(--text)}\n.ss-tool-status{font-size:15px;line-height:1.5;color:var(--muted)}\n.ss-primary{min-height:52px;padding:0 24px;border:2px solid var(--accent);border-radius:var(--radius-control);background:var(--accent);color:var(--on-accent);font-family:\"Reddit Sans\",system-ui,sans-serif;font-weight:700;font-size:17px}\n.ss-primary:hover{background:var(--accent-deep);border-color:var(--accent-deep)}\n.ss-primary:active{background:#7A0D1B;border-color:#7A0D1B}\n.ss-primary[aria-disabled=\"true\"]{background:var(--notready);border-color:var(--notready);color:var(--notready-ink)}\n.ss-secondary{min-height:44px;padding:0 16px;border:2px solid var(--text);border-radius:var(--radius-control);background:var(--surface);color:var(--text);font-weight:600;font-size:16px}\n.ss-secondary:hover{background:var(--text);color:var(--background)}\n.ss-tab{display:inline-flex;align-items:center;justify-content:center;min-height:24px;padding:2px 8px;border-radius:4px;background:var(--secondary);color:#FFFFFF;font-family:\"Reddit Sans\",system-ui,sans-serif;font-weight:700;font-size:13px;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}\n.ss-sheet{background:var(--surface-alt);border-radius:10px;padding:16px}\n.ss-sheet .ss-sec-title{font-family:\"Reddit Sans\",system-ui,sans-serif;font-size:20px;font-weight:700}\n.ss-wash{background:var(--surface-alt);border-radius:10px;padding:24px}\n.ss-closing{background:var(--text);color:#FFFFFF;border-radius:var(--radius);padding:28px}\n.ss-closing a{color:var(--background)}\n.ss-footer{background:var(--text);color:#F7F0DC}\n.ss-footer a{color:#F7F0DC;text-decoration:none}\n.ss-footer a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}\n.ss-drop{border:2px dashed var(--text);border-radius:10px;background:var(--surface-alt);min-height:76px}\n.ss-drop:hover{background:#FFF7D6}\n.ss-field-control textarea{border:2px solid var(--edge);border-radius:var(--radius-control);background:var(--surface);color:var(--text);font:16px/1.55 \"Golos Text\",system-ui,sans-serif}\n.ss-field-control textarea:hover{border-color:var(--text)}\n.ss-field-control textarea:focus-visible{outline:3px solid var(--accent);outline-offset:1px}\n@media print{.ss-header,.ss-footer{display:none}body{background:#FFFFFF;color:#16180F}.ss-tool{border:0;padding:0}}",
+  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "study-guide",
+    "pdf-to-study-guide",
+    "cheat-sheet"
+  ],
+  "authE2E": true,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Reddit+Sans:wght@400;700&display=swap"],
+  "ogImage": "/images/exam-week-desk.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Tools",
+    "links": [
+      {
+        "label": "Study Guide Generator",
+        "href": "/"
+      },
+      {
+        "label": "PDF to Study Guide",
+        "href": "/pdf-to-study-guide/"
+      },
+      {
+        "label": "Cheat Sheet Maker",
+        "href": "/cheat-sheet-maker/"
+      }
+    ]
+  },
+  {
+    "title": "Plans",
+    "links": [
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "Refund and Cancellation Policy",
+        "href": "/refund/"
+      }
+    ]
+  },
+  {
+    "title": "Site",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Study Guide Generator is an independent site run by its owner and is not affiliated with any university, exam board or study platform. Guides are built only from the material you supply, in your browser; Pro is $9 a month or $90 a year and can be cancelled at any time."
+}

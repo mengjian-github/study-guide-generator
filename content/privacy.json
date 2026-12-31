@@ -1,0 +1,89 @@
+{
+  "title": "Privacy Policy — Study Guide Generator",
+  "description": "How Study Guide Generator handles the notes and PDFs you give it, what stays in your browser, what is stored after sign-up, and how to delete it.",
+  "h1": "Privacy policy",
+  "heroText": "Your lecture notes and textbook chapters are yours. Here is what this site does with them.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-stays-in-your-browser",
+      "title": "What stays in your browser",
+      "body": "The free study guide and cheat sheet are built on your own device from the text you paste or the text layer of a text-based PDF.",
+      "items": [
+        {
+          "title": "No upload for the free tier",
+          "body": "The file is read in your browser tab. Nothing from the page is sent to a server to build the guide."
+        },
+        {
+          "title": "History you keep",
+          "body": "Your recent guides stay in this browser's local storage until you clear them."
+        }
+      ]
+    },
+    {
+      "id": "what-is-stored",
+      "title": "What is stored after you sign in",
+      "body": "A Pro account is the only reason this site holds anything about you.",
+      "items": [
+        {
+          "title": "Account details",
+          "body": "Your email address, and your sign-in identity from the provider you chose."
+        },
+        {
+          "title": "Paid plans",
+          "body": "A subscription record so Pro applies to your account. Card details are handled by the payment provider, never seen by us."
+        },
+        {
+          "title": "Guides you save",
+          "body": "The guide text you choose to keep so you can reopen it on another device."
+        }
+      ]
+    },
+    {
+      "id": "your-choices",
+      "title": "Your choices",
+      "body": "You can ask for a copy or deletion, and you can clear the browser copy yourself.",
+      "items": [
+        {
+          "title": "Deletion",
+          "body": "Ask through the form on the [contact page](/contact/) and we will delete the account and its saved guides."
+        },
+        {
+          "title": "No sale of data",
+          "body": "We do not sell your material or share it with advertisers."
+        }
+      ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are my PDFs used to train anything?",
+      "answer": "No. The text of your document is used only to build your guide. It is not kept as training material or sold."
+    },
+    {
+      "question": "What cookies does this site set?",
+      "answer": "Only the session cookie needed to keep you signed in, the billing cookies, and analytics cookies if you accept them. The full list is on the [cookie policy](/cookies/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy — Study Guide Generator",
+    "url": "https://studyguidegenerator.org/privacy/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Study Guide Generator"
+    }
+  }
+}

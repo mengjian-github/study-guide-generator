@@ -1,0 +1,286 @@
+{
+  "title": "PDF to Study Guide — Keep Source Page Numbers, Free",
+  "description": "Turn a text-based PDF into a sectioned study guide with key concepts, term definitions, original page numbers, practice questions with answers and a checklist.",
+  "h1": "PDF to Study Guide",
+  "heroText": "Drop a text-based PDF into the panel above and get back a sectioned study guide built from the pages you already have for the exam. This pdf-to-study-guide run is one you can check: every section, every key term definition and every practice question prints the original page number it came from, so a definition you do not recognize can be traced back to the handout in seconds. The file is read in your browser, no account is required, and the guide stays editable, copyable and printable.",
+  "ctas": [
+    {
+      "label": "Generate my study guide",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "What the guide contains",
+      "body": "This page does one job for you: read the text layer of a text-based PDF and write back a guide you can revise from the night before a midterm -- a PDF to study guide run that keeps the page order of the file you brought. Point it at the handout you are reading for and work forward; the section you created last sits at the end of the PDF.",
+      "items": [
+        {
+          "title": "What the guide contains",
+          "body": "For each part of the handout you get a heading taken from the document, a short explanation of the ideas covered, a list of key concepts with the definition the page supports, practice questions whose answers stay hidden until you open them, and one review checklist you can tick off."
+        },
+        {
+          "title": "What to bring to it",
+          "body": "A course handout exported from Word or LaTeX, a reading posted as a PDF, a slide export with speaker notes, or an exam review sheet a teaching assistant wrote. Anything whose words can be selected in your PDF reader is text you can turn into a guide on this page."
+        }
+      ]
+    },
+    {
+      "id": "page-mapping",
+      "title": "Page numbers that hold up",
+      "body": "The point of this page over any other guide is traceability. A citation here is the page the paragraph sat on, not the page the section began on: a term defined half a page later still points at the page where the definition appears.",
+      "items": [
+        {
+          "title": "How the number is chosen",
+          "body": "The tool reads the text layer of each page in order and remembers which page each run of text came from. When a section is written, the number printed beside it is the page of its first paragraph; the number beside a term is the page where that term's definition was found."
+        },
+        {
+          "title": "Verify one in ten seconds",
+          "body": "Open the PDF, type the printed number into your reader's page box, and read the line you land on. If the quote is there, the citation is correct. A citation that lands a page or two off usually means a page was half empty and two blocks of text were read as one."
+        },
+        {
+          "title": "Front matter and page labels",
+          "body": "If the handout has a cover, a contents page and a table of figures, the reader's page box and the printed page number can disagree by a constant. Compare two citations against your reader's page box to find the offset; the number the guide prints always follows the file's own page order, so your reader's box is the reference to trust."
+        },
+        {
+          "title": "Why the citation is worth the space",
+          "body": "Most PDF to study guide tools hand back a list of definitions with no page numbers, which asks you to take their word for it. Citing the page is what makes the guide falsifiable: you can open the handout, run to the citation and see whether the key concept was really defined there, and a wrong definition you never check is the one that costs marks."
+        },
+        {
+          "title": "What a quote is and is not",
+          "body": "A line in quotation marks is the sentence the term was drawn from, as it appears in the PDF. Where the page runs a sentence across a column break or a footnote reference, the quote is stitched together and the grammar may read oddly; that is still the source line the citation points to."
+        },
+        {
+          "title": "When two PDFs share a page number",
+          "body": "Keeping one guide per handout is what stops page 4 of the lecture being read against page 4 of the reading. If the exam covers both, merge them into one guide on the paid plan so each citation stays with the file it came from."
+        },
+        {
+          "title": "A section with no number",
+          "body": "A heading that sits alone on a page with no paragraph under it gets no citation, because there is nothing to point at yet. The section that follows carries the page of the first real paragraph, which is the line worth checking."
+        },
+        {
+          "title": "How often to spot-check",
+          "body": "Check the first citation and the last one in every guide. Front matter and trailing appendices are where an offset shows up first; if both ends land where the page says, the pages between them follow the same numbering."
+        },
+        {
+          "title": "What the citation does not cover",
+          "body": "A citation tells you the page, not the column or the paragraph, so your eye may have to travel a line or two to find the quote. The sentence quoted is the shortest way to locate it; the page number is what gets you there."
+        }
+      ]
+    },
+    {
+      "id": "worked-example-pdf",
+      "title": "A six-page handout, mapped",
+      "body": "Here is what a real conversion looks like on a six-page lecture handout on photosynthesis, the kind you would bring to an exam-prep session. The steps below are the ones to follow when you check your own result.",
+      "items": [
+        {
+          "title": "The output in the plainest form",
+          "body": "Three sections, eleven key terms, five practice questions with hidden answers, one checklist line per section. Read the terms section by section and you can tell inside a minute whether the guide is going to be short of useful detail for the exam or enough."
+        },
+        {
+          "title": "What goes on the printed page",
+          "body": "Printing the guide keeps the page numbers beside each section, so the printed copy can be read with the PDF open on the laptop next to it. Copying it to a notes app keeps the text editable, page numbers included."
+        },
+        {
+          "title": "The one thing to change first",
+          "body": "Replace the heading of a section you know well with the phrase your lecturer repeats in class. Sections in a revision guide are yours to name, and a heading you recognise is one you will actually turn to."
+        },
+        {
+          "title": "Where the guide stops being enough",
+          "body": "A handout that only lists bullet points and no explanations gives a thin guide: terms without definitions, questions with little to quote for an answer. In that case paste your own lecture notes alongside the handout and build the guide from both."
+        },
+        {
+          "title": "A second pass on the same handout",
+          "body": "A guide is a snapshot of the handout, not a running log. Upload the revised handout later and you get a fresh guide with the same page order, so a citation checked on the first pass still holds if the pages have not moved."
+        },
+        {
+          "title": "Turning the guide into a one-page sheet",
+          "body": "Once the long guide is right, condense it for the last night with [the Cheat Sheet Maker](/cheat-sheet-maker/) and keep the short list of key terms and formulas in front of you while the full guide stays open on another tab."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Step 1: feed the handout",
+          "body": "Open the PDF as it was handed out -- the handout with a title page, four pages of body text and a page of summary bullet points. The title page yields no section of its own; the guide begins at the first heading with body text under it."
+        },
+        {
+          "title": "Step 2: read the section map",
+          "body": "The guide came back with three sections. Section one covers pages 1-2 and names key concepts such as light-dependent reactions, each printed beside the page it was found on. Section two runs pages 3-4 and treats the Calvin cycle; section three closes the handout on page 5."
+        },
+        {
+          "title": "Step 3: check a citation against the file",
+          "body": "Pick the term list entry for ATP. The guide prints page 1 beside it, so type 1 into your reader's page box. The line defining ATP sits in the second paragraph, exactly as quoted. Repeat once per section; if every spot check lands, the citations are sound."
+        },
+        {
+          "title": "Step 4: answer the practice questions with the answers hidden",
+          "body": "Each section ends with practice questions. Read the question, answer it aloud, then open the hidden answer and check what detail you missed. A question that asks which stage makes ATP names page 2 in its answer, which is the page the explanation was on."
+        },
+        {
+          "title": "Step 5: work the review checklist",
+          "body": "The checklist at the bottom is one line per section. Tick a line only when you can explain the point without the handout open. Anything unticked goes back to the page number written beside it, so your revision time goes to the pages you are actually weak on."
+        },
+        {
+          "title": "Step 6: edit before you study",
+          "body": "Rename the sections to the names your course uses, and add the two terms the lecturer said would come up. Send the guide through one pass of plain editing before you print it, and the page numbers you have checked stay correct."
+        }
+      ]
+    },
+    {
+      "id": "scanned-and-encrypted-pdfs",
+      "title": "When the PDF has no text",
+      "body": "Some files cannot be turned into a guide, and the tool tells you so in one line instead of handing back a made-up result. Here is what you will see and what to try next.",
+      "items": [
+        {
+          "title": "A scan with no text layer",
+          "body": "A photograph of a page is the usual reason a PDF to study guide attempt fails: the file carries an image, not words. The tool says so in one line and offers the paste box instead. Recovery: retype or paste the notes you need, or find a copy of the handout exported from the original document rather than photographed."
+        },
+        {
+          "title": "A locked or encrypted file",
+          "body": "A file that opens with a password cannot be read. Open it in your PDF reader with the password, print or export a fresh copy, and drop that copy in -- the text layer survives the export and now opens without a password."
+        },
+        {
+          "title": "A file that is not a PDF",
+          "body": "A Word document, a slide export, an image or a damaged PDF gives the same recovery path rather than a half-written guide. Save the material as a text-based PDF, or copy the text and paste it into the notes box; a reply that says why the upload was rejected is the only honest result."
+        },
+        {
+          "title": "A PDF mixed with pictures",
+          "body": "A handout where the text sits in normal paragraphs but the diagrams are images still converts; the text becomes the guide, the diagrams are left alone. If you need the diagram described, add a line to the section yourself after the guide comes back."
+        },
+        {
+          "title": "A file that opens but stays blank",
+          "body": "A PDF exported with the wrong fonts can show as a page of empty squares. Type one line of it into your reader's search box: if nothing is found, treat it as a scan and fall back to pasting the text."
+        },
+        {
+          "title": "Copies made on a phone",
+          "body": "A phone camera scan saved as a PDF is always an image, whatever the document looked like on paper. For lecture material, prefer the file the course posted over the one you photographed from a screen."
+        },
+        {
+          "title": "A file that reads but is only half there",
+          "body": "If the guide comes back with a section that has a heading and no content, the page under that heading was mostly a figure. Look at the page, and if there is text you want, paste it in as notes so the section gets filled."
+        },
+        {
+          "title": "How to get a scanned handout fixed",
+          "body": "If the only copy of the handout is a scan, ask the course for the exported file, or check the library's course-reserve listing for the reading. Failing both, type the key terms into the paste box -- a short guide you trust beats a long one with citations you cannot check."
+        }
+      ]
+    },
+    {
+      "id": "pdf-vs-pasted-notes",
+      "title": "PDF or pasted notes",
+      "body": "Both entry points produce the same kind of guide; they differ only in what they can cite. A PDF has its own page numbers, so the guide can print the page each point came from. Pasted text has no pages, so it gets numbered by line or heading instead.",
+      "items": [
+        {
+          "title": "Choose the PDF route",
+          "body": "Use this page when your material is a handout, a reading, a slide export with a text layer and you want a page number to jump back to. The page number is the reason this PDF to study guide route exists."
+        },
+        {
+          "title": "Choose pasted notes",
+          "body": "Use the [notes box on the home page](/) when the material is your own typed class notes, a lecture summary you wrote or a block of text copied from a course page. Anything you can select and copy becomes a sectioned guide, and it keeps the headings you typed."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the tool read a scanned PDF or a picture of a page?",
+      "answer": "No. A scan is a picture, and there are no words in the file to read. The tool says so in one line and offers the paste box instead. Your next step is to type or paste the part you need, or to track down a copy exported from the original document rather than photographed."
+    },
+    {
+      "question": "What happens to my PDF after the guide is made?",
+      "answer": "Nothing. The file is read in your browser, so it is not uploaded to a server to be stored. There is no account and nothing stays behind for later. You can edit, copy, download or print the guide, close the tab, and the handout is still on your machine."
+    },
+    {
+      "question": "Why does a citation land a page off from my reader?",
+      "answer": "Because the reader's page box counts from the file's first page while the handout's printed numbers often start after a cover. Check two citations, work out the constant difference, and trust your reader's page box as the reference. The guide prints the file's own page order."
+    },
+    {
+      "question": "Can I change a definition or add my own question?",
+      "answer": "Yes. The guide is an editable document, so rewrite a definition in your lecturer's wording, add a term she stressed twice, drop a section you already know, or type in a question you expect. The page numbers are ordinary text too, so you can correct one you have checked."
+    },
+    {
+      "question": "Is there a limit on how long the PDF can be?",
+      "answer": "Free use covers one document at a time. The paid plan allows up to 300 pages per document and 10 documents inside a single guide, along with merged guides and study plans. A longer file can be split at a chapter boundary and each part converted on its own."
+    },
+    {
+      "question": "Do I have to sign up to convert a PDF?",
+      "answer": "No. On several other study sites a sign-in sits in front of the conversion; here the PDF panel is the first thing on the page and the guide comes back without an account. An account only matters once you want the paid extras, which include multiple documents and a study plan."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://studyguidegenerator.org/pdf-to-study-guide/#article",
+        "headline": "PDF to Study Guide",
+        "description": "Turn a text-based PDF into a sectioned study guide with key concepts, term definitions, original page numbers, practice questions with answers and a checklist.",
+        "author": {
+          "@type": "Organization",
+          "name": "Study Guide Generator",
+          "url": "https://studyguidegenerator.org/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Study Guide Generator",
+          "url": "https://studyguidegenerator.org/"
+        },
+        "mainEntityOfPage": "https://studyguidegenerator.org/pdf-to-study-guide/"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://studyguidegenerator.org/pdf-to-study-guide/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does the tool read a scanned PDF or a picture of a page?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A scan is a picture, and there are no words in the file to read. The tool says so in one line and offers the paste box instead. Your next step is to type or paste the part you need, or to track down a copy exported from the original document rather than photographed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my PDF after the guide is made?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nothing. The file is read in your browser, so it is not uploaded to a server to be stored. There is no account and nothing stays behind for later. You can edit, copy, download or print the guide, close the tab, and the handout is still on your machine."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a citation land a page off from my reader?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because the reader's page box counts from the file's first page while the handout's printed numbers often start after a cover. Check two citations, work out the constant difference, and trust your reader's page box as the reference. The guide prints the file's own page order."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I change a definition or add my own question?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The guide is an editable document, so rewrite a definition in your lecturer's wording, add a term she stressed twice, drop a section you already know, or type in a question you expect. The page numbers are ordinary text too, so you can correct one you have checked."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a limit on how long the PDF can be?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free use covers one document at a time. The paid plan allows up to 300 pages per document and 10 documents inside a single guide, along with merged guides and study plans. A longer file can be split at a chapter boundary and each part converted on its own."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I have to sign up to convert a PDF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. On several other study sites a sign-in sits in front of the conversion; here the PDF panel is the first thing on the page and the guide comes back without an account. An account only matters once you want the paid extras, which include multiple documents and a study plan."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
