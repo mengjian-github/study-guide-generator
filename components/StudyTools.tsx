@@ -252,7 +252,7 @@ export default function StudyTools({
     <section
       className="sg-tool"
       data-tool-root
-      data-capability={variant === "guide" && !startWithPdf ? "study-guide" : undefined}
+      data-capability={variant === "sheet" ? "cheat-sheet" : startWithPdf ? "pdf-to-study-guide" : "study-guide"}
       data-tool={variant === "sheet" ? "cheat-sheet" : startWithPdf ? "pdf-to-study-guide" : "study-guide"}
       data-state={state}
     >
