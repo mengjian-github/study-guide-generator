@@ -251,10 +251,10 @@
   .sgp-closing-inner {
     flex-direction: column;
     align-items: flex-start;
-    padding: 22px 20px;
-    /* Bleed the card to the page gutter on a phone so its text sits on the
-       same content edge as every section above it. */
-    margin-inline: -20px;
+    /* On a phone the closing sits straight on the page ground at the same
+       content edge as every section above it (no inset card). */
+    padding: 18px 0;
+    background: transparent;
     border-radius: 0;
   }
 }
