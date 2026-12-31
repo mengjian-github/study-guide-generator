@@ -27,6 +27,15 @@ export default function PdfToStudyGuidePage({ route, content, config }: NativeRo
 
       <FaqList faq={content.faq} />
 
+      <section className="sgp-section" id="how-generators-work">
+        <div className="sgp-wrap">
+          <p className="sgp-lead">
+            <a href="/how-study-guide-generators-work/">How study guide generators work</a> — the
+            material-to-guide path, guide anatomy and where the process can go wrong.
+          </p>
+        </div>
+      </section>
+
       <div className="sgp-wrap">
         <section className="sgp-closing" id="tool-bottom">
           <div className="sgp-closing-inner">

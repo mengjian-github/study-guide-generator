@@ -1,0 +1,190 @@
+{
+  "title": "How Study Guide Generators Work — From Notes to a Guide",
+  "description": "See how a study guide generator turns text-based PDFs or class notes into an editable guide with key terms, page numbers, practice questions and answers.",
+  "h1": "How Study Guide Generators Work",
+  "heroText": "Study guide generators turn material you already have — a text-based PDF or pasted class notes — into a sectioned guide you can study from. They read the text, identify key concepts and key terms, and organize the result into sections with explanations, citations, practice questions and a review checklist. On Study Guide Generator, the single-document path runs in your browser, and the output stays editable, copyable and printable. This page explains how study guide generators work, what a finished guide contains, where the process can go wrong, and how to use the result in a study session. When you are ready, open the generator and bring your own notes.",
+  "ctas": [
+    {
+      "label": "Open the study guide generator",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See PDF-specific handling",
+      "href": "/pdf-to-study-guide/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "input-path",
+      "title": "The input path: from source material to sections",
+      "body": "The short answer to how study guide generators work is a pipeline with three stages: read, extract and organize. You supply a text-based PDF or paste class notes into the input. The generator reads the words inside the material, finds the key concepts and key terms, and arranges them into a sectioned guide. On this site the single-document path runs in the browser, so the first draft comes from the material you brought rather than from a bank of sample guides. The quality of the result depends on how much usable text the source contains and how clearly that text is organized.",
+      "items": [
+        {
+          "title": "What counts as usable input",
+          "body": "Open the file in your PDF reader and try to select a line of text. If the highlight follows the words, the file has a text layer the generator can read. If the selection lands on an image instead, the page is still a picture and the words have to be recovered before they can become a guide."
+        },
+        {
+          "title": "How key concepts are found",
+          "body": "The generator reads the text in order and looks for the ideas the material returns to: headings that introduce a topic, terms defined in the body, vocabulary repeated across pages. Those signals become section headings and key concept lists. Headings are taken from your document where possible, so the guide follows the shape of the material you are studying rather than a generic template."
+        },
+        {
+          "title": "How key terms are handled",
+          "body": "A key term is kept with the explanation the source gives for it, not a dictionary definition pulled from elsewhere. That matters when your lecturer uses a term in a specific way for the course. If the source defines the term across two paragraphs, the explanation stays close to the term so you can read the two together."
+        },
+        {
+          "title": "Why the guide is sectioned",
+          "body": "Sections make the output usable as a study document instead of a wall of text. Each section covers a slice of the source in the same order as the source, so a topic that appears early in the handout appears early in the guide. That order is what lets you move between the guide and the original without hunting."
+        },
+        {
+          "title": "What pasted notes change",
+          "body": "Pasted class notes have no page numbers, so there is no page citation to print beside a term or section. The guide still keeps the order of your notes and the section headings. When the input has pages, citations are there to check; when it does not, the section order is the reference point."
+        }
+      ]
+    },
+    {
+      "id": "what-the-guide-contains",
+      "title": "What the finished guide contains",
+      "body": "Once you know how study guide generators work at the input stage, the next question is what the finished guide looks like. The output is not a single summary paragraph. It is a sectioned document built to be revised from: each section carries its own key concepts, term explanations, citations to the source, practice questions with answers held back, and a checklist you can work through.",
+      "items": [
+        {
+          "title": "Key concepts",
+          "body": "Each section opens with the ideas it covers, named in the guide's own words but tied to the source. This is the part to read first when you are deciding whether a section is worth your time tonight."
+        },
+        {
+          "title": "Explanations of key terms",
+          "body": "The terms that matter in the section are listed with the explanation the material supports. The wording is a revision layer over your source, so you can read the term and its meaning in one place without flipping back for every line."
+        },
+        {
+          "title": "Source page numbers",
+          "body": "A page number sits beside the section and beside the relevant terms. The section number points to where its first paragraph sits; the term number points to the page where that term's definition was found. That is what makes the guide traceable back to the file you uploaded."
+        },
+        {
+          "title": "Practice questions and answer key",
+          "body": "The guide writes practice questions from the section material and keeps the answers closed until you open them. You can attempt an answer first and then reveal the key, which is the difference between recognising a term and being able to produce it."
+        },
+        {
+          "title": "Review checklist",
+          "body": "The checklist gives you a simple way to mark which sections are done. It is part of the guide rather than a separate tracker, so you can tick a section off while the explanation and questions are still in front of you."
+        },
+        {
+          "title": "What the guide does not contain",
+          "body": "It does not add material the source never covered, and it does not promise to replace the handout. Treat it as a revision layer: the guide organizes and tests the content, while the original remains the authority for anything you need to quote in an exam answer."
+        }
+      ]
+    },
+    {
+      "id": "editable-output",
+      "title": "Why the guide stays editable",
+      "body": "The third part of how study guide generators work is the output file, and this is where many tools make a choice that matters later. Some return a locked document or a chat transcript you have to copy by hand. On this site the guide is an editable browser document, so you can change it, copy it and print it. The single-document path is free and needs no sign-in.",
+      "items": [
+        {
+          "title": "Edit",
+          "body": "You can change a heading, tighten an explanation or add a line your lecturer emphasized in class. The guide is yours to revise because it is a working document, not a finished PDF that only the original tool can change."
+        },
+        {
+          "title": "Copy",
+          "body": "Copying text into a notes app keeps the content editable, citations included. That lets you move a term list into your own revision notes without retyping it."
+        },
+        {
+          "title": "Print",
+          "body": "Printing keeps the page numbers beside the sections, so the printed guide can sit next to the original file on your laptop. The printed copy and the screen copy are the same guide, not two versions."
+        },
+        {
+          "title": "Why editable beats locked",
+          "body": "A locked file asks you to accept its structure. An editable document lets you correct a heading that did not land well, add a definition from lecture, or remove a question that is outside the exam scope before you print it."
+        },
+        {
+          "title": "Local versus cloud",
+          "body": "The single-document path runs locally in your browser. Paid features that combine multiple documents or plan around an exam date use cloud processing; the single-document path does not depend on that step."
+        }
+      ]
+    },
+    {
+      "id": "when-input-fails",
+      "title": "When the input cannot be read",
+      "body": "Knowing how study guide generators work includes knowing when they stop. The honest answer is that a generator can only work from usable text. If the input has no usable text, is damaged, or arrives in a format the tool cannot read, you should get a recovery path rather than a fake guide. On this site the tool does not replace your material with a sample when a read fails; it tells you what to fix and asks you to try again with the corrected input. For the PDF-specific handling of page labels, text layers and offsets, see [PDF to Study Guide](/pdf-to-study-guide/).",
+      "items": [
+        {
+          "title": "A PDF with no usable text",
+          "body": "A scanned handout or a slide export made of images may look like a PDF but contain no selectable words. The recovery is to run OCR in your PDF reader or scanner, or paste the text into the notes box. The PDF-specific page covers this path in detail."
+        },
+        {
+          "title": "A damaged PDF",
+          "body": "If the file will not open or the text layer is garbled, re-export it from the original app, download it again from the course site, or open and save a fresh copy. If the fresh copy still fails, paste the notes instead so you can keep working."
+        },
+        {
+          "title": "An unsupported format",
+          "body": "If the file is not a PDF and you cannot paste its text, convert it to a text-based PDF or copy the words into the notes box. The tool needs words it can read, not a preview image of the page."
+        },
+        {
+          "title": "No sample substitution",
+          "body": "You will not get a guide built from someone else's handout when your file fails. A sample substitution would look like progress while giving you material that has nothing to do with your exam, so the better outcome is a clear error and a next step."
+        },
+        {
+          "title": "Check before you retry",
+          "body": "Try to select one line of text in the file. If the selection works, the text layer is probably usable. If it does not, recover the text first, then run the guide again."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example: one handout, checked",
+      "body": "Here is a worked example you can check against your own output. The input is a six-page lecture handout on photosynthesis: a title page, four pages of body text and a page of summary bullets. The guide came back with three sections, eleven key terms, five practice questions with hidden answers, and one checklist line per section. That is the output at a glance; the details below are what to verify.",
+      "items": [
+        {
+          "title": "A citation check that passed",
+          "body": "Pick the key term ATP. The guide prints page 1 beside it, so type 1 into the PDF reader's page box. The line defining ATP sits in the second paragraph of that page. When the term and the page line up, the citation is doing its job."
+        },
+        {
+          "title": "Troubleshooting an offset citation",
+          "body": "If a citation lands a page or two off, a page was probably half empty and two blocks of text were read as one. Compare two citations against the reader's page box to find any constant offset from a cover or contents page."
+        },
+        {
+          "title": "The first edit worth making",
+          "body": "Replace the heading of a section you know well with the phrase your lecturer repeats in class. A heading you recognise is one you will turn to under time pressure."
+        },
+        {
+          "title": "What the example does not prove",
+          "body": "A text-heavy handout like this one exercises the extractor well. A slide deck of short bullets may produce a thinner guide, so check the section count and term count against what you expected before you trust the result."
+        },
+        {
+          "title": "A second pass on the same handout",
+          "body": "A guide is a snapshot of the handout, not a running log. If the lecturer posts a revised file, run it again and compare the citations; when the pages have not moved, the old checks still hold."
+        }
+      ]
+    },
+    {
+      "id": "study-session",
+      "title": "Turn the guide into a study session",
+      "body": "The practical side of how study guide generators work is what you do after the guide appears. A generated guide is not a finished revision session; it is a worksheet with your own material inside it. The sequence below keeps the guide tied to the source and stops the answer key from doing the thinking for you.",
+      "items": [
+        {
+          "title": "Check the citations against the original",
+          "body": "Before you memorise anything, run the citation check from the worked example against the file you uploaded. A definition you cannot find on the page the guide names is a definition you should not trust yet."
+        },
+        {
+          "title": "Answer before revealing the key",
+          "body": "Read a practice question, write or say your answer, and only then open the answer key. This is slower than reading the key first, and it is the part that tells you whether you actually know the term."
+        },
+        {
+          "title": "Mark sections on the checklist",
+          "body": "Use the review checklist to mark a section done only after you have checked its citations and answered its questions. The checklist is a record of what you have tested, not a count of pages you have glanced at."
+        },
+        {
+          "title": "Follow a wrong answer back",
+          "body": "When an answer is wrong, go back to the term and its page citation in the guide, then to the original page if the explanation is still unclear. Edit the guide if the source says something different; that correction is the reason the output is editable."
+        },
+        {
+          "title": "Work section by section",
+          "body": "A section is the natural unit of a study session: read the key concepts, cover the explanations, answer the questions, tick the checklist. Moving section by section gives you a stopping point and a clear record of what is done."
+        }
+      ]
+    },
+    {
+      "id": "next-steps",
+      "title": "Try it with your own material",
+      "body": "You have seen how study guide generators work from input to output, and what to check before you trust a guide. To run the process on your own material, open [Study Guide Generator](/) and bring the PDF or notes you already have for the exam. If your input is a PDF, [PDF to Study Guide](/pdf-to-study-guide/) covers page labels, text layers and the PDF-specific recovery steps. If you are checking paid-plan terms, the [refund and cancellation policy](/refund/) sets out refunds and cancellation; using the single-document path does not depend on those terms."
+    }
+  ]
+}

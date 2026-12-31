@@ -9,6 +9,14 @@ export default function RefundPage({ route, content, config }: NativeRouteProps)
       <PageHead h1={content.h1} lead={content.heroText} />
       <Sections sections={content.sections as never} />
       <FaqList faq={content.faq} />
+      <section className="sgp-section" id="how-generators-work">
+        <div className="sgp-wrap">
+          <p className="sgp-lead">
+            <a href="/how-study-guide-generators-work/">How study guide generators work</a> — what
+            the tool does with your document, so you know what you are paying for.
+          </p>
+        </div>
+      </section>
     </SiteChrome>
   );
 }

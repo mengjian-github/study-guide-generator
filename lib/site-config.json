@@ -263,6 +263,17 @@
       "copyContractRef": "copy:8927f4b1f06057423d6a45ef0b063b398a20e3e650ab9faa4fe4fdfe4fd58f6c",
       "verdict": "not_applicable",
       "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/how-study-guide-generators-work/",
+      "contentKey": "how-study-guide-generators-work",
+      "role": "guide",
+      "title": "How Study Guide Generators Work — From Notes to a Guide",
+      "description": "See how a study guide generator turns text-based PDFs or class notes into an editable guide with key terms, page numbers, practice questions and answers.",
+      "index": true,
+      "navLabel": "How generators work",
+      "lastModified": "2026-12-31",
+      "canonical": "/how-study-guide-generators-work/"
     }
   ],
   "nav": [
@@ -282,6 +293,10 @@
         {
           "label": "PDF to Study Guide",
           "href": "/pdf-to-study-guide/"
+        },
+        {
+          "label": "How generators work",
+          "href": "/how-study-guide-generators-work/"
         }
       ]
     }
@@ -2156,6 +2171,10 @@
         {
           "label": "Cheat Sheet Maker",
           "href": "/cheat-sheet-maker/"
+        },
+        {
+          "label": "How generators work",
+          "href": "/how-study-guide-generators-work/"
         }
       ]
     },

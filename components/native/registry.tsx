@@ -5,6 +5,7 @@ import type { Route, SiteConfig } from "../../lib/site-config";
 import type { PageContent } from "../../lib/content";
 
 import HomePage from "./HomePage";
+import HowStudyGuideGeneratorsWorkPage from "./HowStudyGuideGeneratorsWorkPage";
 import CheatSheetMakerPage from "./CheatSheetMakerPage";
 import ContactPage from "./ContactPage";
 import CookiesPage from "./CookiesPage";
@@ -29,6 +30,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/cheat-sheet-maker/": CheatSheetMakerPage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
+  "/how-study-guide-generators-work/": HowStudyGuideGeneratorsWorkPage,
   "/pdf-to-study-guide/": PdfToStudyGuidePage,
   "/pricing/": PricingPage,
   "/privacy/": PrivacyPage,
