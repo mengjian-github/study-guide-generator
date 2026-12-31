@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31T06:38:44.576Z",
+  "assets": {
+    "/images/exam-week-desk.png": {
+      "path": "/images/exam-week-desk.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Close-up of an open textbook with printed text on a wooden surface, with a blue highlighter, a yellow sticky note block, and a wooden pencil resting on the pages.",
+      "subjectTags": [
+        "study",
+        "textbook",
+        "highlighter",
+        "pencil",
+        "desk",
+        "close-up"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-31T06:38:44.576Z",
+      "sourceEtag": "d5798a6c6db6f8c316be4b45913a6462"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-31T06:38:44.576Z"
+  }
+}

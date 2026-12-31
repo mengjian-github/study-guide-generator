@@ -1,0 +1,267 @@
+/* Page-level composition for Study Guide Generator (the look is the site's own:
+   yellow ledger field, white sheets, ink rules, crimson accent). */
+@import "./fixes.css";
+
+.sgp-wrap {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sgp-pagehead {
+  padding: 34px 0 22px;
+}
+.sgp-pagehead h1 {
+  font-family: var(--sg-font-display, "Iowan Old Style", Palatino, Georgia, serif);
+  font-size: clamp(2rem, 4.4vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  margin: 0 0 10px;
+  color: var(--sg-ink, #16180f);
+  text-wrap: balance;
+}
+.sgp-pagelead {
+  max-width: 68ch;
+  font-size: 1.075rem;
+  line-height: 1.55;
+  margin: 0;
+  color: var(--sg-muted, #4a452c);
+}
+
+.sgp-section {
+  padding: 22px 0;
+}
+.sgp-section h2 {
+  font-family: var(--sg-font-display, "Iowan Old Style", Palatino, Georgia, serif);
+  font-size: clamp(1.4rem, 2.6vw, 1.85rem);
+  line-height: 1.18;
+  margin: 0 0 10px;
+  color: var(--sg-ink, #16180f);
+  text-wrap: balance;
+}
+.sgp-section h3 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  margin: 0 0 4px;
+  color: var(--sg-ink, #16180f);
+}
+.sgp-section p {
+  margin: 0 0 10px;
+  line-height: 1.6;
+  max-width: 80ch;
+}
+.sgp-section p:last-child {
+  margin-bottom: 0;
+}
+.sgp-lead {
+  max-width: 78ch;
+  font-size: 1.03rem;
+  color: var(--sg-muted, #4a452c);
+}
+.sgp-section a {
+  color: var(--sg-accent-deep, #8e1020);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.sgp-section a:hover {
+  color: var(--sg-accent-deep, #8e1020);
+}
+
+.sgp-steps,
+.sgp-list {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.sgp-steps {
+  counter-reset: sgpstep;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.sgp-steps > li {
+  position: relative;
+  background: var(--sg-surface, #fff);
+  border-radius: 14px;
+  padding: 16px 18px 16px 52px;
+  box-shadow: 0 0 0 1px rgba(22, 24, 15, 0.1);
+}
+.sgp-steps > li::before {
+  counter-increment: sgpstep;
+  content: counter(sgpstep);
+  position: absolute;
+  left: 16px;
+  top: 15px;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: var(--sg-accent, #b8162c);
+  color: #fff;
+  font-size: 0.86rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+.sgp-list > li {
+  background: var(--sg-surface, #fff);
+  border-radius: 14px;
+  padding: 14px 18px;
+  box-shadow: 0 0 0 1px rgba(22, 24, 15, 0.1);
+}
+.sgp-list p {
+  color: var(--sg-muted, #4a452c);
+  font-size: 0.97rem;
+}
+
+.sgp-table-box {
+  margin-top: 14px;
+  overflow-x: auto;
+  background: var(--sg-surface, #fff);
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px rgba(22, 24, 15, 0.12);
+}
+.sgp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.97rem;
+}
+.sgp-table caption {
+  text-align: left;
+  padding: 12px 16px 0;
+  font-weight: 700;
+  color: var(--sg-ink, #16180f);
+}
+.sgp-table th,
+.sgp-table td {
+  text-align: left;
+  padding: 11px 16px;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(22, 24, 15, 0.1);
+}
+.sgp-table thead th {
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--sg-muted, #4a452c);
+}
+.sgp-table tbody th {
+  font-weight: 700;
+}
+.sgp-table tr:last-child th,
+.sgp-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.sgp-figure {
+  margin: 16px 0 0;
+}
+.sgp-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  display: block;
+}
+.sgp-figure figcaption {
+  margin-top: 8px;
+  font-size: 0.88rem;
+  color: var(--sg-muted, #4a452c);
+}
+
+.sgp-faq-list {
+  display: grid;
+  gap: 10px;
+  max-width: 78ch;
+}
+.sgp-faq-list details {
+  background: var(--sg-surface, #fff);
+  border-radius: 12px;
+  padding: 0 16px;
+  box-shadow: 0 0 0 1px rgba(22, 24, 15, 0.1);
+}
+.sgp-faq-list summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 14px 26px 14px 0;
+  font-weight: 700;
+  position: relative;
+  min-height: 24px;
+}
+.sgp-faq-list summary::-webkit-details-marker {
+  display: none;
+}
+.sgp-faq-list summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--sg-accent, #b8162c);
+}
+.sgp-faq-list details[open] summary::after {
+  content: "\2212";
+}
+.sgp-faq-list details p {
+  margin: 0 0 14px;
+  line-height: 1.6;
+  color: var(--sg-muted, #4a452c);
+}
+.sgp-faq-list details p a {
+  color: var(--sg-accent-deep, #8e1020);
+  text-decoration: underline;
+}
+
+.sgp-closing {
+  padding: 40px 0;
+}
+.sgp-closing-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 28px 32px;
+  background: var(--sg-surface, #fff);
+  border-radius: var(--sg-radius, 14px);
+}
+.sgp-closing h2 {
+  font-family: var(--sg-font-display, "Iowan Old Style", Palatino, Georgia, serif);
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  margin: 0;
+  max-width: 22ch;
+  line-height: 1.15;
+}
+.sgp-closing p {
+  margin: 6px 0 0;
+  max-width: 52ch;
+  color: var(--sg-muted, #4a452c);
+  line-height: 1.55;
+}
+
+@media (max-width: 640px) {
+  .sgp-pagehead {
+    padding: 24px 0 16px;
+  }
+  .sgp-steps,
+  .sgp-list {
+    grid-template-columns: 1fr;
+  }
+  /* On a phone the closing wrapper's box sits on the same content edge as
+     every section's text (gutter 16px + this page's 20px inset), not 20px left. */
+  .sgp-closing > .sgp-wrap {
+    width: auto;
+    margin-inline: 20px;
+    padding-inline: 0;
+  }
+  .sgp-closing-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    /* On a phone the closing sits straight on the page ground at the same
+       content edge as every section above it (no inset card). */
+    padding: 18px 0;
+    background: transparent;
+    border-radius: 0;
+  }
+}

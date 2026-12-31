@@ -1,0 +1,82 @@
+{
+  "title": "Terms of Use — Study Guide Generator",
+  "description": "The terms for using Study Guide Generator: what the free tier includes, what a Pro plan covers, acceptable use and the limits of the service.",
+  "h1": "Terms of use",
+  "heroText": "These terms cover your use of Study Guide Generator, including the free tool and any Pro plan you buy.",
+  "ctas": [
+    {
+      "label": "Read the terms",
+      "href": "/terms/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "using-the-tool",
+      "title": "Using the tool",
+      "body": "The site is an independent study aid, and the guide is a starting point rather than a replacement for your course material.",
+      "items": [
+        {
+          "title": "Your material",
+          "body": "You keep the rights to what you paste or upload. You confirm you may use that material for study."
+        },
+        {
+          "title": "What we promise",
+          "body": "We will keep the tool working and your paid access on while your plan is active. We cannot promise a particular grade, score or result."
+        },
+        {
+          "title": "What you may not do",
+          "body": "Do not use the tool to build guides from material you have no right to use, or to break the law or another person's rights."
+        }
+      ]
+    },
+    {
+      "id": "plans-and-payment",
+      "title": "Plans and payment",
+      "body": "The free tier and the Pro plan are described on the [pricing page](/pricing/).",
+      "items": [
+        {
+          "title": "Price",
+          "body": "Pro is $9 a month or $90 a year, with a $2 first month for new monthly customers. The yearly plan is billed once and covers a year of access."
+        },
+        {
+          "title": "Renewal",
+          "body": "A paid plan renews until you cancel. Cancel from your account settings and access runs to the end of the paid period; the [refund and cancellation policy](/refund/) has the details."
+        },
+        {
+          "title": "Changes",
+          "body": "We may change a plan or a limit, and will tell you in advance where the change affects a plan you are paying for."
+        }
+      ]
+    },
+    {
+      "id": "the-fine-print",
+      "title": "The fine print",
+      "body": "The parts that protect both sides.",
+      "items": [
+        {
+          "title": "Service as offered",
+          "body": "The service is provided as it stands. To the extent the law allows, we are not liable for indirect loss or for a result that came from using the guide."
+        },
+        {
+          "title": "Independent site",
+          "body": "Study Guide Generator is an independent site. It is not affiliated with, endorsed by or sponsored by any school, publisher, exam board or other tool or brand it may name."
+        },
+        {
+          "title": "Governing terms",
+          "body": "If a term here cannot be enforced, the rest still applies. Questions about these terms go through the form on the [contact page](/contact/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Use — Study Guide Generator",
+    "url": "https://studyguidegenerator.org/terms/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Study Guide Generator"
+    }
+  }
+}

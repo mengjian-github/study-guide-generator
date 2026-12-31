@@ -1,0 +1,86 @@
+{
+  "title": "Cookie Policy — Study Guide Generator",
+  "description": "Which cookies Study Guide Generator sets: the one that keeps you signed in, the billing cookies and the analytics cookies, and how to refuse them.",
+  "h1": "Cookie policy",
+  "heroText": "This site sets a small number of cookies, and only the ones a signed-in account and billing need, plus optional analytics.",
+  "ctas": [
+    {
+      "label": "Read the cookie policy",
+      "href": "/cookies/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cookies-we-use",
+      "title": "Cookies we use",
+      "body": "Three groups, each doing one job.",
+      "table": {
+        "caption": "Cookies set by this site",
+        "columns": [
+          "Cookie group",
+          "Purpose",
+          "Set when"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Session",
+              "Keeps you signed in and remembers your plan",
+              "You sign in"
+            ]
+          },
+          {
+            "cells": [
+              "Billing",
+              "Lets the payment provider process a charge and show your subscription",
+              "You open the pricing page or pay"
+            ]
+          },
+          {
+            "cells": [
+              "Analytics",
+              "Counts page views so we know which pages are useful",
+              "You accept them"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "your-control",
+      "title": "Your control",
+      "body": "You can clear cookies in your browser, and refuse the analytics group without losing the tool.",
+      "items": [
+        {
+          "title": "Refusing analytics",
+          "body": "The choice is offered on your first visit and can be changed later from the same place in the footer."
+        },
+        {
+          "title": "Clearing cookies",
+          "body": "Clearing them signs you out and resets your saved reads. Guides kept in the browser clear the same way. What is kept after sign-in is set out in the [privacy policy](/privacy/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do cookies stop me using the free tool?",
+      "answer": "No. The guide generator and cheat sheet work without a sign-in, so the session cookie is not needed to try them."
+    },
+    {
+      "question": "Can I use this site without cookies?",
+      "answer": "You can refuse analytics, and you can still build a free guide. A signed-in Pro account needs the session cookie to stay logged in."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy — Study Guide Generator",
+    "url": "https://studyguidegenerator.org/cookies/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Study Guide Generator"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Study Guide Generator",
+  "short_name": "Study Guide Generator",
+  "description": "Paste notes or drop a text-based PDF and get an editable study guide with key terms, source page numbers, practice questions and a checklist. Free.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f3d34e",
+  "theme_color": "#f3d34e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,773 @@
+{
+  "title": "Cheat Sheet Maker — Turn Notes Into a One-Page Exam Sheet",
+  "description": "Paste notes or drop a PDF and build a dense one-page cheat sheet with key terms, formulas and page references you can edit, print or copy. Free, no sign-up.",
+  "h1": "Cheat Sheet Maker",
+  "heroText": "Paste your class notes or drop a text-based PDF and you get an editable cheat sheet of key terms, formulas and page references that prints on one page. The free run under the heading needs no sign-up, and nothing leaves your browser: the sheet is written in the tab, so you can type over it, reorder it, copy it or send it to the printer.",
+  "ctas": [
+    {
+      "label": "Make my one-page sheet",
+      "href": "/cheat-sheet-maker/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Build the sheet",
+      "body": "Your notes and the sheet share one panel, so a first pass takes a single paste. Every line keeps the source page number it came from, which means any term on the finished sheet can be traced back to the slide that taught it.",
+      "items": [
+        {
+          "title": "Read the page, then the fix",
+          "body": "After a run the page names what happened: the sheet, or the page your text was missing from. A cheat sheet maker that quietly skips a page is worse than none, so the empty page is named in plain words."
+        },
+        {
+          "title": "The sample is a separate action",
+          "body": "The built-in sample does not fill your field; it sits beside it as one explicit action you choose. Whatever comes back from it is still a sheet you edit, not a demo you look at."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Give it your own material",
+          "body": "Paste a paragraph of class notes, or drop in a text-based PDF. The field stays empty until you supply something, and the built-in sample waits as a separate action beside it instead of filling the box for you."
+        },
+        {
+          "title": "Read what comes back",
+          "body": "Headings per topic, the key terms your course actually uses, the formulas it works with, and a page reference beside each entry. Short lines, no paragraphs, nothing you have to decode under pressure in a test hall."
+        },
+        {
+          "title": "Cut it down to what you forget",
+          "body": "Every line is text you can type over. Delete what your professor flagged as unlikely, and the sheet stays a sheet instead of drifting back into a study guide. Nothing is written back to your original file."
+        },
+        {
+          "title": "Print on one page",
+          "body": "Send the sheet to your browser's print dialog. A4 and Letter both fit because the layout is plain text with no fixed canvas, and the page breaks fall where the entries end rather than where a template decided."
+        },
+        {
+          "title": "Copy it somewhere you keep it",
+          "body": "Copy the whole sheet into a notes app, a document or a group chat before the exam. The sheet in the tab ends when the tab does, since nothing is stored on the site."
+        }
+      ]
+    },
+    {
+      "id": "one-page-example",
+      "title": "A worked one-page example",
+      "body": "Here is a finished sheet built from six pages of a psych statistics lecture, with the source page kept beside every line. Treat it as a model for structure: your own terms and page numbers replace these.",
+      "items": [
+        {
+          "title": "What was dropped, and why",
+          "body": "The full lecture defined sampling distributions across four paragraphs and worked two examples of the central limit theorem. Neither earned a row: the example is a procedure you already know, and the definition only matters inside the z-score line, so it rides along there as three words."
+        },
+        {
+          "title": "What the check turned up",
+          "body": "Reading the sheet back against pages 1 to 6 and the text the tool pulled out, every one of the eight entries could be found on the page it names. Two of the first draft's lines had no page of their own and were cut rather than guessed at."
+        },
+        {
+          "title": "The one edit that mattered most",
+          "body": "The p-value line first read as a shortcut that called a low p proof the hypothesis was true, which costs marks. Rewriting it as the chance of data this extreme given the null turned the entry into something a reader can defend, and kept the same page reference."
+        }
+      ],
+      "table": {
+        "caption": "Cheat sheet built from a six-page lecture PDF, with the source page kept beside every entry",
+        "columns": [
+          "Sheet entry",
+          "Source page"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "z-score: (x − mean) ÷ standard deviation. Use it to compare scores from two different tests on one scale.",
+              "p. 2"
+            ],
+            "status": "working",
+            "recordKey": "cheat-example-01",
+            "evidenceRefs": [
+              "ev_001"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://studyguidegenerator.org/cheat-sheet-maker/"
+          },
+          {
+            "cells": [
+              "Null hypothesis: assumes no effect; you reject it only when the data would be very unlikely if it were true.",
+              "p. 1"
+            ],
+            "status": "working",
+            "recordKey": "cheat-example-02",
+            "evidenceRefs": [
+              "ev_001"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://studyguidegenerator.org/cheat-sheet-maker/"
+          },
+          {
+            "cells": [
+              "p-value: chance of data this extreme if the null is true. It is not the probability the hypothesis is correct.",
+              "p. 3"
+            ],
+            "status": "working",
+            "recordKey": "cheat-example-03",
+            "evidenceRefs": [
+              "ev_001"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://studyguidegenerator.org/cheat-sheet-maker/"
+          },
+          {
+            "cells": [
+              "Type I error: reject a true null. Type II error: keep a false null. Alpha is the risk you accept of Type I.",
+              "p. 2"
+            ],
+            "status": "working",
+            "recordKey": "cheat-example-04",
+            "evidenceRefs": [
+              "ev_001"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://studyguidegenerator.org/cheat-sheet-maker/"
+          },
+          {
+            "cells": [
+              "Confidence interval: estimate ± margin of error. A 95% interval is wider than a 90% interval on the same sample.",
+              "p. 4"
+            ],
+            "status": "working",
+            "recordKey": "cheat-example-05",
+            "evidenceRefs": [
+              "ev_001"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://studyguidegenerator.org/cheat-sheet-maker/"
+          },
+          {
+            "cells": [
+              "Degrees of freedom: n − 1 for a one-sample t-test; n − k for k groups.",
+              "p. 5"
+            ],
+            "status": "working",
+            "recordKey": "cheat-example-06",
+            "evidenceRefs": [
+              "ev_001"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://studyguidegenerator.org/cheat-sheet-maker/"
+          },
+          {
+            "cells": [
+              "Paired t-test: compare the same people twice. Independent t-test: compare two separate groups.",
+              "p. 5"
+            ],
+            "status": "working",
+            "recordKey": "cheat-example-07",
+            "evidenceRefs": [
+              "ev_001"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://studyguidegenerator.org/cheat-sheet-maker/"
+          },
+          {
+            "cells": [
+              "Cohen's d: (mean difference) ÷ standard deviation. Around 0.2 is small, 0.5 medium, 0.8 large.",
+              "p. 6"
+            ],
+            "status": "working",
+            "recordKey": "cheat-example-08",
+            "evidenceRefs": [
+              "ev_001"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://studyguidegenerator.org/cheat-sheet-maker/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "compression-rules",
+      "title": "What the sheet keeps",
+      "body": "A cheat sheet maker is mostly a set of decisions about what to throw away, and this one applies four rules on every run. The list is short enough to check by eye before you print.",
+      "items": [
+        {
+          "title": "Cues, not sentences",
+          "body": "A sheet stores cues, so an entry should trigger a whole explanation in your head within half a line. If the line needs a sentence of context to mean anything, the cue is too thin to earn its place."
+        },
+        {
+          "title": "Grouping by chapter",
+          "body": "Grouping entries by the chapter they came from makes a longer sheet searchable without an index. Keep the group name short and in source order, and let the page numbers do the rest of the navigation."
+        },
+        {
+          "title": "Numbers and symbols stay exact",
+          "body": "Formulas keep the notation your course uses, so a t-test stays a t-test and an integral keeps its limits. Rounding or rewriting symbols is the one thing a sheet cannot afford, because the sheet is what you check your memory against."
+        },
+        {
+          "title": "Page numbers survive every cut",
+          "body": "Deleting a line never renumbers the rest. Each entry carries the page it came from, so a term you delete and later wonder about can be found again by opening the page the row beside it names."
+        }
+      ]
+    },
+    {
+      "id": "cheat-sheet-vs-study-guide",
+      "title": "Sheet or study guide?",
+      "body": "The two results look alike on the page and do completely different jobs, so pick the one your next hour needs. Both come from the same paste, which is why the choice costs you nothing to make.",
+      "items": [
+        {
+          "title": "How long each one takes to make",
+          "body": "Both start from the same click, so a study guide costs no extra effort. What changes is what you do next: a guide gets read and answered, a sheet gets checked and printed."
+        },
+        {
+          "title": "When you need both",
+          "body": "Make the guide first while the material is still new, then turn the same notes into a sheet once the practice questions stop surprising you. The sheet then covers what the answers already proved you forget."
+        },
+        {
+          "title": "Where the fuller guide lives",
+          "body": "The sectioned guide, its practice questions and its review checklist are what [Study Guide Generator](/) builds from the same file, and it keeps the source page number beside each section the way the sheet does beside each line."
+        }
+      ],
+      "table": {
+        "caption": "What each result gives you after the same run",
+        "columns": [
+          "Detail",
+          "Cheat sheet",
+          "Study guide"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Length",
+              "One printed page",
+              "As long as the source needs"
+            ],
+            "status": "working",
+            "recordKey": "compare-length",
+            "evidenceRefs": [
+              "ev_001"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://studyguidegenerator.org/"
+          },
+          {
+            "cells": [
+              "Job",
+              "Recall the night before, or check a detail mid-exam",
+              "Learn the topic, then test it"
+            ],
+            "status": "working",
+            "recordKey": "compare-job",
+            "evidenceRefs": [
+              "ev_001"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://studyguidegenerator.org/"
+          },
+          {
+            "cells": [
+              "Contains",
+              "Key terms, formulas, page references",
+              "Key concepts, term explanations, practice questions, hidden answers, a review checklist"
+            ],
+            "status": "working",
+            "recordKey": "compare-contains",
+            "evidenceRefs": [
+              "ev_001"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://studyguidegenerator.org/"
+          },
+          {
+            "cells": [
+              "Workload left",
+              "You revise from memory and check the line",
+              "You answer the questions, then read the answer key"
+            ],
+            "status": "working",
+            "recordKey": "compare-work",
+            "evidenceRefs": [
+              "ev_001"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://studyguidegenerator.org/"
+          },
+          {
+            "cells": [
+              "Use when",
+              "You understand it and keep forgetting the detail",
+              "You have not learned it yet, or lost marks on it last time"
+            ],
+            "status": "working",
+            "recordKey": "compare-use",
+            "evidenceRefs": [
+              "ev_001"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://studyguidegenerator.org/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "honest-comparison",
+      "title": "How this compares",
+      "body": "The results for this job are mostly AI generators that want a long prompt or a school account, and the ones closest to it work differently. Here is the honest split, as their own pages stood on 30 December 2026.",
+      "items": [
+        {
+          "title": "Where this site is weaker",
+          "body": "There is no live tutor, no flashcard deck and no quiz built from the same notes, and a topic you have no notes for cannot become a sheet because nothing is invented. If you want one click for a generated sketch of any topic, those tools beat this page."
+        },
+        {
+          "title": "When a sheet will not help you",
+          "body": "If you have not sat down with the chapter at all, a one-page sheet is the wrong first hour: it gives you the cue and skips the reasoning behind it. You will read it once, recognise the words, and still miss the question that wants the explanation."
+        },
+        {
+          "title": "When a sheet is not allowed",
+          "body": "Some exams forbid any notes, and a sheet cannot be smuggled past that. Where a course permits one page, check whether your instructor wants it handwritten or typed, and whether your own words are required, before you commit your revision to it."
+        },
+        {
+          "title": "What the paid tier adds",
+          "body": "Pro covers ten documents in one guide, 300 pages per document, 60 merged guides a month and 20 study plans a month, and it adds the custom PDF export and a study plan pinned to your exam date. Free and Pro ship together on the same engine, so a purchase buys volume and planning rather than a different sheet."
+        },
+        {
+          "title": "The honest case for paying",
+          "body": "Nothing on the free page is time-limited, so the only reason to pay is volume: a course pack that will not fit in one document, a term's worth of merged chapters, or a plan built around an exam date. The [Pricing](/pricing/) page carries the figures if that is you."
+        },
+        {
+          "title": "What none of them fix",
+          "body": "No tool on this list makes your notes better than they are. A scan with no text layer, a handwriting page, a slide photographed from the back of a hall: all of those come back empty or thin everywhere, and the honest fix is a cleaner file before you start."
+        }
+      ],
+      "table": {
+        "caption": "What rivals do on the same job, from their own pages",
+        "columns": [
+          "Tool",
+          "How it works",
+          "What this page does differently"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "ChatGPT",
+              "You write the prompt and copy the answer out",
+              "Feed a PDF or notes; the page comes back structured with page references"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "rival-chatgpt",
+            "evidenceRefs": [
+              "ev_122"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://chatgpt.com/"
+          },
+          {
+            "cells": [
+              "Solvely",
+              "Upload up to 10 study materials for an AI cheat sheet, with your school added",
+              "No sign-up; the sheet is edited on the page itself"
+            ],
+            "status": "working",
+            "recordKey": "rival-solvely",
+            "evidenceRefs": [
+              "ev_121"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://solvely.ai/"
+          },
+          {
+            "cells": [
+              "Slidespeak",
+              "Upload a PDF for an AI cheat sheet, no sign-up claimed",
+              "Keeps the source page number beside each entry and lets you type over every line"
+            ],
+            "status": "working",
+            "recordKey": "rival-slidespeak",
+            "evidenceRefs": [
+              "ev_123"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://slidespeak.co/"
+          },
+          {
+            "cells": [
+              "StudyFetch",
+              "Lecture PDF or notes become a one-page study sheet",
+              "Same one-page sheet, with an editable body and page references"
+            ],
+            "status": "working",
+            "recordKey": "rival-studyfetch",
+            "evidenceRefs": [
+              "ev_125"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://studyfetch.com/"
+          },
+          {
+            "cells": [
+              "Cheat sheet editor",
+              "You write your exam sheet and shrink the text to fit small print",
+              "Reads the notes for you and hands back a first draft to edit"
+            ],
+            "status": "working",
+            "recordKey": "rival-editor",
+            "evidenceRefs": [
+              "ev_124"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://cheatsheets-editor.com/"
+          },
+          {
+            "cells": [
+              "SqueezeNotes",
+              "Lecture PDFs become dense cheat sheets, customized and downloaded",
+              "No account; editable on the page and printed from the browser tab"
+            ],
+            "status": "working",
+            "recordKey": "rival-squeezenotes",
+            "evidenceRefs": [
+              "ev_129"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://squeezenotes.com/"
+          },
+          {
+            "cells": [
+              "Realistic Handwriting",
+              "Handwritten-style sheets for open-note exams, typed by you",
+              "Not a look-alike: plain text you can rely on instead of a styled export"
+            ],
+            "status": "working",
+            "recordKey": "rival-handwriting",
+            "evidenceRefs": [
+              "ev_126"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://realistichandwriting.com/"
+          },
+          {
+            "cells": [
+              "Mylens",
+              "Notes, PDFs or any topic become a cheat sheet, plus a live AI teacher",
+              "Topic-only sheets do not come from your own files here; the sheet stays traceable"
+            ],
+            "status": "working",
+            "recordKey": "rival-mylens",
+            "evidenceRefs": [
+              "ev_130"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://mylens.ai/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Questions before you print",
+      "body": "The questions students ask after a first run are answered in the list you can open further down this page. Before you scroll, remember that the same file can become a [Study Guide Generator](/pdf-to-study-guide/) guide with practice questions if cues are not enough."
+    },
+    {
+      "id": "sheet-vs-quality",
+      "title": "Building the sheet",
+      "body": "A useful sheet is built in passes, and a cheat sheet maker gives you only pass one. Here is the order that gets the most out of what the page returns before your eyes get tired.",
+      "steps": [
+        {
+          "title": "Paste the narrowest source you have",
+          "body": "One chapter, one lecture, one topic. A ten-page handout gives sharper entries than forty slides, because the tool has to choose less and can keep the page numbers straight."
+        },
+        {
+          "title": "Read the terms out loud",
+          "body": "Read every key term aloud and ask whether you could explain it in two sentences. Where you could not, the term stays and needs a second look at the page number beside it. Where you could, the cue is already working."
+        },
+        {
+          "title": "Cut by what the exam rewards",
+          "body": "Most exams ask you to connect two ideas rather than recite a definition. Keep the entries that make a connection, cut the ones that only restate, and check the sheet again after you have answered a practice set."
+        },
+        {
+          "title": "Add your own shorthand",
+          "body": "Type your own reminder beside what you keep, in the shorthand you actually think in. A cheat sheet maker gives you the skeleton; the arrows, stars and one-word prompts are yours and are what makes the page yours."
+        },
+        {
+          "title": "Print once, read twice",
+          "body": "Print the sheet and read it once with the book open and once closed. The gaps between the two readings are the two or three lines that still need a fuller explanation, and those are the entries you go back to the source page for."
+        }
+      ]
+    },
+    {
+      "id": "exam-day",
+      "title": "Exam-day use",
+      "body": "A sheet changes what it is for on the day itself, and a few habits decide whether it helps or slows you down.",
+      "items": [
+        {
+          "title": "Find your entry in one glance",
+          "body": "Group the sheet the way the exam is laid out if the teacher gave a topic list, so the heading you need is where you expect it. One glance replaces a minute of searching under time pressure."
+        },
+        {
+          "title": "Check the rule your course sets",
+          "body": "Some instructors allow one page, some allow none, and some require handwriting. Confirm what your course allows before you revise to a sheet, and do not build it for an exam that forbids it."
+        },
+        {
+          "title": "Keep the page beside the question",
+          "body": "When a question names a term you cannot place, the page number on the sheet is where to look next, because the number is the same one printed in your lecture notes and slides."
+        },
+        {
+          "title": "Revise again after the paper",
+          "body": "The sheet is not finished with the exam: the entries you could not remember are the ones to add notes beside next term. A cheat sheet maker used twice a term turns those gaps into the next sheet's first lines."
+        }
+      ]
+    },
+    {
+      "id": "what-it-leaves-out",
+      "title": "What the sheet leaves out",
+      "body": "A cheat sheet maker earns its value by leaving things out, and these are the omissions you should expect rather than fight.",
+      "items": [
+        {
+          "title": "No worked examples",
+          "body": "A worked example is a story with steps, and that story does not fit in a line. The sheet keeps the formula and the page the example is on, which is where you go when the formula stalls."
+        },
+        {
+          "title": "No pictures or diagrams",
+          "body": "A diagram needs the page it was drawn on to be used well. The sheet gives text, so it fits every browser and paper size; a diagram you rely on belongs beside the sheet on your desk."
+        },
+        {
+          "title": "No invented vocabulary",
+          "body": "A term that does not appear in your notes does not appear in the sheet. A cheat sheet maker that guesses at the missing words invents a page you cannot check, so paste the section your notes skipped instead."
+        },
+        {
+          "title": "No grading or guesses",
+          "body": "The sheet never tells you whether an answer is right, because it holds no answers, only cues. For a result that explains rather than reminds, build the full guide."
+        }
+      ]
+    },
+    {
+      "id": "three-subjects",
+      "title": "Three sheets, three shapes",
+      "body": "The same rules give a different page for each subject, because the cue that unlocks a question changes with the material. Three worked shapes show how the entries differ.",
+      "items": [
+        {
+          "title": "Calculus: the formula and its condition",
+          "body": "An entry pairs the rule with the case that turns it on. The power rule holds for any exponent; the quotient rule needs the lower function squared, and a sheet that drops that denominator is the sheet that ruins your answer. One page covers the derivative and integral rules for the term."
+        },
+        {
+          "title": "Biology: the term, the process, the page",
+          "body": "A biology cue is a name and the process it belongs to, since most exam questions ask where a term sits in a sequence. Photosynthesis sits with the light reactions and the Calvin cycle; the page number leads back to the diagram the lecture drew."
+        },
+        {
+          "title": "Psychology: the effect and the caveat",
+          "body": "A psychology entry pairs the effect with the condition that qualifies it, because the exam asks you to spot the case that fits. Spacing effect, retrieval practice, and the limits of each: cue and caveat, one row each, page at the end."
+        }
+      ]
+    },
+    {
+      "id": "common-mistakes",
+      "title": "What goes wrong",
+      "body": "Most weak sheets come from the same four slips, and each has a quick repair before you print.",
+      "items": [
+        {
+          "title": "Copying whole paragraphs",
+          "body": "An entry that runs three lines is a paragraph with the paragraph marks removed. The repair is to read the line and write the smallest phrase that brings the rest back, then check that the phrase still matches the page number beside it."
+        },
+        {
+          "title": "Dropping the page number",
+          "body": "A cue without its page cannot be checked, and a cheat sheet maker that drops the reference gives you something you cannot verify. Every row keeps the number, even when you edit the text around it."
+        },
+        {
+          "title": "Leaving in what you already know",
+          "body": "Two terms you have never missed waste more space than one you have. Delete them on the second pass rather than the first, so you only cut what the practice questions already proved you remember."
+        },
+        {
+          "title": "Trusting a blurry scan",
+          "body": "A page photographed from the back of a hall returns letters, not words. If the entries look like nonsense, the file was the problem, not the sheet: get a text-based copy before you try again."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the cheat sheet maker free?",
+      "answer": "Yes. One run on one page costs nothing and asks for no account, so copy and print are there from the first click. A purchase later buys a higher limit per document, a study plan pinned to your exam date and the custom PDF export; it does not change the free sheet."
+    },
+    {
+      "question": "Can I build a sheet from a scanned PDF?",
+      "answer": "Only if the file carries a text layer. A page that is just a photograph has nothing to read, so it comes back empty rather than filled from a previous run. Run the scan through your editor's OCR first, then open it here."
+    },
+    {
+      "question": "Does the cheat sheet keep the source page numbers?",
+      "answer": "Every entry shows the page it came from, so a term can be checked against its slide at a glance. The numbers come from your own file, which is why a renumbered or edited copy should be read again instead of trusted from memory."
+    },
+    {
+      "question": "Will it fit on my paper?",
+      "answer": "The sheet prints on one standard page, and you print it from the browser rather than through a fixed template. Switch Letter to A4 in the print dialog and the same sheet still fits, because the layout is plain text with no fixed canvas."
+    },
+    {
+      "question": "Is my notes data uploaded anywhere?",
+      "answer": "No. The page reads your file and builds the sheet inside the browser tab, so the text stays on your computer. Closing the tab ends that sheet; nothing is saved on the site and no file is sent to a model for this result."
+    },
+    {
+      "question": "What happens when my notes have no structure?",
+      "answer": "You get a sheet from whatever lines hold a definition, a formula or a named term, and long paragraphs without one are dropped. Break your notes into bullets first, or paste the headings you want the sheet to follow."
+    },
+    {
+      "question": "Do the PDF export and the study plan come with the free run?",
+      "answer": "No. The custom PDF export, the date-based study plan and the multi-document merge sit on the paid tier. The free page gives you the editable sheet, copying and printing, which covers the night before."
+    },
+    {
+      "question": "Can I use it for a language I study?",
+      "answer": "Yes, as long as the text is in the file. The sheet comes back in the language of your notes, and a term keeps the wording your slide used instead of an English gloss you never studied from."
+    },
+    {
+      "question": "Does editing the sheet change my file?",
+      "answer": "No. Your edits, deletions and reordering happen to the sheet in the tab, never to the PDF or the pasted notes. The file on your computer is left exactly as it was."
+    },
+    {
+      "question": "What a cheat sheet is not",
+      "answer": "It is not a summary you read instead of the chapter and not a flashcard deck you drill. It is a page of cues used to check what you already know, which is why unread material rarely survives the cut."
+    },
+    {
+      "question": "Do I need to install anything?",
+      "answer": "No. Open the page and start. The browser tab is where the notes are read and the sheet is built, so a school laptop with an up-to-date browser is enough and there is no account to create first."
+    },
+    {
+      "question": "What if the file is longer than one sheet should hold?",
+      "answer": "Trim to the chapter you are revising, or split the file into page ranges and run each one. A sheet that covers an entire syllabus stops being something you can skim, so a smaller source usually gives a sharper result."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://studyguidegenerator.org/cheat-sheet-maker/#app",
+        "name": "Cheat Sheet Maker",
+        "url": "https://studyguidegenerator.org/cheat-sheet-maker/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any browser with JavaScript enabled",
+        "description": "Turns pasted class notes or a text-based PDF into an editable one-page cheat sheet of key terms, formulas and source page references you can print.",
+        "isPartOf": {
+          "@id": "https://studyguidegenerator.org/#website"
+        },
+        "publisher": {
+          "@id": "https://studyguidegenerator.org/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free to run on one document, with no account."
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://studyguidegenerator.org/#organization",
+        "name": "Study Guide Generator",
+        "url": "https://studyguidegenerator.org/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://studyguidegenerator.org/#website",
+        "name": "Study Guide Generator",
+        "url": "https://studyguidegenerator.org/"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://studyguidegenerator.org/cheat-sheet-maker/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the cheat sheet maker free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. One run on one page costs nothing and asks for no account, so copy and print are there from the first click. A purchase later buys a higher limit per document, a study plan pinned to your exam date and the custom PDF export; it does not change the free sheet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I build a sheet from a scanned PDF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Only if the file carries a text layer. A page that is just a photograph has nothing to read, so it comes back empty rather than filled from a previous run. Run the scan through your editor's OCR first, then open it here."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the cheat sheet keep the source page numbers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every entry shows the page it came from, so a term can be checked against its slide at a glance. The numbers come from your own file, which is why a renumbered or edited copy should be read again instead of trusted from memory."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will it fit on my paper?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The sheet prints on one standard page, and you print it from the browser rather than through a fixed template. Switch Letter to A4 in the print dialog and the same sheet still fits, because the layout is plain text with no fixed canvas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my notes data uploaded anywhere?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The page reads your file and builds the sheet inside the browser tab, so the text stays on your computer. Closing the tab ends that sheet; nothing is saved on the site and no file is sent to a model for this result."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when my notes have no structure?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You get a sheet from whatever lines hold a definition, a formula or a named term, and long paragraphs without one are dropped. Break your notes into bullets first, or paste the headings you want the sheet to follow."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do the PDF export and the study plan come with the free run?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The custom PDF export, the date-based study plan and the multi-document merge sit on the paid tier. The free page gives you the editable sheet, copying and printing, which covers the night before."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use it for a language I study?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, as long as the text is in the file. The sheet comes back in the language of your notes, and a term keeps the wording your slide used instead of an English gloss you never studied from."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does editing the sheet change my file?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Your edits, deletions and reordering happen to the sheet in the tab, never to the PDF or the pasted notes. The file on your computer is left exactly as it was."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What a cheat sheet is not",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is not a summary you read instead of the chapter and not a flashcard deck you drill. It is a page of cues used to check what you already know, which is why unread material rarely survives the cut."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to install anything?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Open the page and start. The browser tab is where the notes are read and the sheet is built, so a school laptop with an up-to-date browser is enough and there is no account to create first."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the file is longer than one sheet should hold?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Trim to the chapter you are revising, or split the file into page ranges and run each one. A sheet that covers an entire syllabus stops being something you can skim, so a smaller source usually gives a sharper result."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

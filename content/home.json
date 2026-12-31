@@ -1,0 +1,319 @@
+{
+  "title": "Study Guide Generator — Free, No Sign-Up, Printable",
+  "description": "Paste notes or drop a text-based PDF and get an editable study guide with key terms, source page numbers, practice questions and a checklist. Free.",
+  "h1": "Study Guide Generator",
+  "heroText": "Paste your class notes or drop a text-based PDF and this study guide generator returns a finished, editable guide: sections in your material's order, the key concepts and key terms explained, the page each one came from, practice questions with an answer key you unfold one at a time, and a review checklist. The whole job runs in your browser on your device, so it is free and needs no sign-up — nothing is uploaded, and the finished guide edits, copies and prints.",
+  "ctas": [
+    {
+      "label": "Make my study guide",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Build the guide",
+      "body": "Drop a text-based PDF or paste your class notes below. A sample lecture is one click away if you want to see the finished shape first. This study guide generator adds nothing you did not bring: no sign-up, no account and no sample standing in for your own file."
+    },
+    {
+      "id": "how-it-works",
+      "title": "How it builds the guide",
+      "body": "Two steps run in your browser: the text layer is read, then the material is sectioned, term by term.",
+      "steps": [
+        {
+          "title": "Read the text layer, page by page",
+          "body": "A text-based PDF keeps its words as real text, so each block is read with the page it sits on. That record is what keeps the page numbers honest further down."
+        },
+        {
+          "title": "Find the structure that an exam uses",
+          "body": "Headings, numbered lists and lectured cues split the file or the paste into sections in the order they appear. Text with no headings is cut at topic shifts rather than at a fixed length, which is the decision that separates a useful study guide generator from a text splitter."
+        },
+        {
+          "title": "Pull the key terms and explain each one",
+          "body": "A term is kept when the author defines it or repeats it, and its explanation is taken from the surrounding sentences with that same page number beside it."
+        },
+        {
+          "title": "Separate the load-bearing words from the filler",
+          "body": "A lecture page carries cue words that never get tested on their own: date stamps, file names, slide numbers, “we will come back to this”. Those are dropped here, while a term the author returns to later goes up in weight because returning to it is what an exam repeats."
+        },
+        {
+          "title": "Write one practice question per key concept, with its answer",
+          "body": "Questions are written from the material's own sentences and grouped with the section they test, holding back the answer until Reveal is tapped. The answer key stays on the page, not in a download."
+        },
+        {
+          "title": "Compile the review checklist",
+          "body": "The checklist restates the guide's headings in order, so a section can be ticked once the questions for it are answered without looking back. A review checklist is the part that makes the guide do work the night before, when rereading feels productive and is not."
+        },
+        {
+          "title": "Handle what the notes do not say plainly",
+          "body": "A line that is half a sentence, a formula with no worked numbers, or a caption cut off by the slide edge is carried across as written rather than completed. A caption reading “Figure 4.6” with the figure gone becomes a prompt in the checklist to look at the original slide. Deciding between two readings of a garbled line is the reader's job, and the guide flags where it leaves one."
+        },
+        {
+          "title": "What the guide leaves out",
+          "body": "It writes nothing your material does not say: no outside examples, no invented dates, no claims between the lines, and no tidy summary of a sentence that never appeared. If a heading covers a term the notes only mention once, that term is dropped rather than guessed at. Every line that comes back can be traced to a sentence in the file or the paste, and a line that cannot is not written. Nothing is stored after the page closes either, so a guide you want next week is a guide you save or print today."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example, end to end",
+      "body": "Below is one lecture page, the section it becomes, and the edit a student made before printing. A study guide generator earns its keep in the details: what a guide holds is the wording an exam asks for, not the page reread.",
+      "steps": [
+        {
+          "title": "What you paste",
+          "body": "“Cell membranes. The phospholipid bilayer is two layers of phospholipids. Hydrophilic heads face the fluid and the hydrophobic tails face each other. Cholesterol sits between the tails. Passive transport moves a substance down its concentration gradient and needs no energy. Active transport moves a substance against its gradient and burns ATP. Active transport. Facilitated diffusion uses a channel protein and still moves down the gradient.” (one lecture page, p. 12)"
+        },
+        {
+          "title": "What comes back",
+          "body": "Section: Cell membranes (p. 12). Key concepts: the bilayer is two layers with hydrophilic heads outward and hydrophobic tails inward. Key terms: bilayer, passive transport, active transport, facilitated diffusion. Practice question: which transport process works against a concentration gradient? Answer, hidden until Reveal: active transport, and here is why it costs energy."
+        },
+        {
+          "title": "The edit",
+          "body": "The student added “matches lecture example” beside facilitators and deleted a lower-value line about cholesterol. Every line, heading and term in the guide stays editable, and the checklist ticks as the edit lands."
+        },
+        {
+          "title": "Step 1: name the section by what the exam asks",
+          "body": "Retitle the section “Cell membranes” to “Cell membranes — transport across the bilayer”. A heading that names the question turns the section into something you can skip or open deliberately in the last hour, and the page number 12 stays beside the new title because the words did not move."
+        },
+        {
+          "title": "Step 2: turn a definition into a self-test",
+          "body": "“Active transport moves a substance against its gradient and burns ATP” is rewritten as the question it implies: which form of transport moves a substance against its gradient, and what does it burn? The answer line already holds both halves; the student only swapped the order on screen."
+        },
+        {
+          "title": "Step 3: add the half a classmate asked about",
+          "body": "Monday's study group asked whether facilitated diffusion costs energy. The student typed “still down the gradient, so no ATP” under the term, with “ask TA” beside it. Nothing is marked final until the page is closed, so an open question can sit in the guide without being answered by the tool."
+        },
+        {
+          "title": "Step 4: set an exam-prep order",
+          "body": "The student dragged the transport terms to the top and left the cholesterol line last, because the exam sheet from last year asked three transport questions and none about cholesterol. A study guide generator gives the material in source order; deciding what comes first in the final week is the edit screen's job."
+        },
+        {
+          "title": "The check before printing",
+          "body": "Two answers were looked up by page 12 of the source and matched the same page as the term. That random re-check is the test: three random answers should name pages that hold them. Print gives a clean copy, and the study guide stays on screen for a second pass."
+        },
+        {
+          "title": "The same notes as a one-page sheet",
+          "body": "The identical material, dropped into the [cheat sheet maker](/cheat-sheet-maker/), returns a single page of terms, the ATP line and the page numbers they sit on, with no questions. The two outputs suit different weeks: the full guide for the first pass through a unit, the sheet for the walk to the exam room, and both can be printed from the same browser."
+        }
+      ]
+    },
+    {
+      "id": "guide-anatomy",
+      "title": "What a finished guide holds",
+      "body": "Seven things a finished study guide makes exam use of. Each one is what a top result from this search would otherwise sell back as a worksheet.",
+      "items": [
+        {
+          "title": "Sections in the order you will be tested in",
+          "body": "Sections follow your material's own headings and numbering. You read them in order and you study them in order, and nothing is rearranged."
+        },
+        {
+          "title": "Key concepts on one line each",
+          "body": "Each section's main claims are pulled into a line or two you can read in a glance. The sentence is quoted or paraphrased, never illustrated."
+        },
+        {
+          "title": "Key terms with a plain definition",
+          "body": "Every term is defined from the words around it in the source, not from a dictionary. Terms carry the page they came from beside the definition. A study guide generator that invents a definition from general knowledge gives you a line your exam will not accept."
+        },
+        {
+          "title": "The page number it came from",
+          "body": "A pasted note has no page; a PDF has one for every paragraph. The number stays beside the section and beside the term, so a re-read is a re-read of that page. When a PDF section holds several pages, the range is shown as numbers rather than a span, because that is what the cursor and the slide printout agree on."
+        },
+        {
+          "title": "Practice questions with a hidden answer",
+          "body": "Questions ask what the material states and grouped under the section that states it. Answers start collapsed; you recall, then unfold. Breaking a unit into questions with an answer key is the second step, not an extra: retrieval practice works best when the test question is close to the lecture's own wording — [University of Iowa, Learning at Iowa](https://learning.uiowa.edu/sites/learning.uiowa.edu/files/2026-03/Easy-Ways-To-Incorporate-Retrieval-Practice-web.pdf)."
+        },
+        {
+          "title": "A review checklist you can tick",
+          "body": "The last thing in the guide is a list of its own headings. Ticking one is a record of a pass, and the list follows edits you make."
+        },
+        {
+          "title": "Editable, copyable, printable",
+          "body": "Edit any line, copy the whole guide into a document, or print it as a clean sheet. There is no account to keep and no credit counter. Prints straight from the browser, so a study guide generator that never asks you to sign in still gives you something to carry."
+        },
+        {
+          "title": "Kept beside the source page",
+          "body": "A guide is only as good as the page it sends you back to. Swap the guide for your slides on one monitor and the PDF on the other: the numbers line up because the number beside a term is the number printed under the paragraph it came from. A page picked out on screen can be found again in ten seconds, which is the difference between a summary and a study guide."
+        },
+        {
+          "title": "Honest about its own uncertainty",
+          "body": "Where the source is vague — “see the handout”, “as shown in class”, “we did this earlier” — the guide keeps the pointer and says the answer is not in the material. A useful guide tells you when your notes are incomplete; the same gaps are what an exam asks you to have covered twice."
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "title": "When the file will not read",
+      "body": "Scans, encrypted files and formats the reader cannot open are the failures that stop a guide from beginning. Each one has its own repair instead of a sample.",
+      "items": [
+        {
+          "title": "A scan with no text layer",
+          "body": "If the PDF is a pile of page photographs, the reader finds no words to read and says so. Open your copy in a reader and drag the cursor across a paragraph: if nothing highlights, it is a scan. Take the searchable copy from your course portal or library, or run the file through your scanner's text-recognition setting, then drop it here again rather than a sample."
+        },
+        {
+          "title": "A file locked with a password",
+          "body": "An encrypted PDF asks for a password before its text can be read. If you know the password, unlock the file in your PDF reader and save a copy without protection. If your instructor sent a protected handout, ask for the unprotected copy; a lock you cannot open is not something this page can work around."
+        },
+        {
+          "title": "A file the reader cannot open",
+          "body": "Drop a .docx, or a slides file saved in its editing format, and the tool will tell you it needs PDF. Export the document or deck to PDF from the program that made it, keeping the text selectable, then try again in this visit."
+        },
+        {
+          "title": "A paste that came back empty or garbled",
+          "body": "If the box returns nothing, the paste was probably a screenshot description or a line of copied images with no words in it. Paste the text itself — select the paragraph in your notes and copy, rather than copying a picture of it — and try once more. A file that is a scan plus a short typed caption still needs the scan fixed first."
+        },
+        {
+          "title": "A PDF that is only partially text",
+          "body": "Some handouts mix scanned pages with typed ones, and a study guide generator can only see the typed half. The guide says which pages returned nothing, so you know to reread those from the original slides instead of trusting a missing section."
+        }
+      ]
+    },
+    {
+      "id": "free-vs-pro",
+      "title": "Free, and what Pro adds",
+      "body": "Free finishes one document completely: a sectioned, editable guide and its checklist, at no cost and no account. Pro is for the week the unit has five files and an exam date.",
+      "items": [
+        {
+          "title": "Free covers one document, in full",
+          "body": "Your text-based PDF or note paste becomes one complete guide you edit, copy and print. No watermark, no fee and no account step. The [cheat sheet maker](/cheat-sheet-maker/) is free too."
+        },
+        {
+          "title": "Pro: one handbook for the whole unit",
+          "body": "The same browser code as Free, with extra features. Pro takes up to 10 documents per guide of up to 300 pages each, and up to 60 merged guides a month, keeping page numbers for every source."
+        },
+        {
+          "title": "Pro: a plan counted back from the exam date",
+          "body": "The Pro guide adds a day-by-day study plan that assigns sections, key terms and checklist items to each day, working backwards from the date you enter — up to 20 plans a month."
+        },
+        {
+          "title": "Pro: a styled PDF export",
+          "body": "Export the guide and plan as a styled PDF ready to print and carry. Pro runs $9 a month, $90 a year, and a first month is $2 for new customers; the [pricing page](/pricing/) lists both plans in full."
+        },
+        {
+          "title": "What stays free either way",
+          "body": "Nothing in the free single-document guide is held back to make Pro look better: the page numbers, the hidden answers, the checklist and printing are all in the free result. Pro only adds the jobs that need more than one file or a date. Billing questions, cancelling and refunds are answered on the [pricing page](/pricing/)."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions students ask",
+      "body": "Answers below come from the questions this page hears most. If yours is about a file that will not read, the repair steps above cover it; if it is about a result that looks wrong, [write to us](/contact/) with the input and what you expected."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does my material leave my computer?",
+      "answer": "No. The reading, grouping, term extraction and question writing all run in your browser on your device. Nothing is uploaded, which is also why no sign-up is needed and why the job is free: there is no account to create and no credit counter to watch."
+    },
+    {
+      "question": "Do the page numbers really match my PDF?",
+      "answer": "They are read from the text layer of that file, so a paragraph printed on page 12 is labelled page 12. The quickest check is to pick three answers, name the page each one gives you, and open your PDF at that page. The words should be there."
+    },
+    {
+      "question": "What if my PDF is a scan with no text in it?",
+      "answer": "The reader finds no text layer and says so. Every blocked route shows what to do instead: a scan needs a searchable copy, an encrypted file needs unlocking, and a slide deck exports to PDF. See [the steps for getting it to read](/pdf-to-study-guide/)."
+    },
+    {
+      "question": "Can I make a one-page cheat sheet instead?",
+      "answer": "Yes. The same material can be compressed into a single printed page of key terms, formulas and page references. That is the [cheat sheet maker](/cheat-sheet-maker/), and it costs the same as the guide: nothing."
+    },
+    {
+      "question": "What counts as one document, and when do I need Pro?",
+      "answer": "One PDF or one paste is one document on Free. A section is a heading inside it, however many there are. Pro is the step for several files at once, a study plan counted back from an exam date, and a styled PDF export; the [plans](/pricing/) list the limits."
+    },
+    {
+      "question": "Do I have to write in English?",
+      "answer": "No. The guide comes back in the language of your material — the sentences are yours, so the sections, terms and questions come out in the same words."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://studyguidegenerator.org/#website",
+        "url": "https://studyguidegenerator.org/",
+        "name": "Study Guide Generator",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://studyguidegenerator.org/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://studyguidegenerator.org/#organization",
+        "name": "Study Guide Generator",
+        "url": "https://studyguidegenerator.org/"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://studyguidegenerator.org/#webpage",
+        "url": "https://studyguidegenerator.org/",
+        "name": "Study Guide Generator — Free, No Sign-Up, Printable",
+        "isPartOf": {
+          "@id": "https://studyguidegenerator.org/#website"
+        },
+        "inLanguage": "en",
+        "description": "Paste notes or drop a text-based PDF and get an editable study guide with key terms, source page numbers, practice questions and a checklist. Free.",
+        "mainEntity": {
+          "@id": "https://studyguidegenerator.org/#faq"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://studyguidegenerator.org/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does my material leave my computer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The reading, grouping, term extraction and question writing all run in your browser on your device. Nothing is uploaded, which is also why no sign-up is needed and why the job is free: there is no account to create and no credit counter to watch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do the page numbers really match my PDF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They are read from the text layer of that file, so a paragraph printed on page 12 is labelled page 12. The quickest check is to pick three answers, name the page each one gives you, and open your PDF at that page. The words should be there."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if my PDF is a scan with no text in it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The reader finds no text layer and says so. Every blocked route shows what to do instead: a scan needs a searchable copy, an encrypted file needs unlocking, and a slide deck exports to PDF."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I make a one-page cheat sheet instead?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The same material can be compressed into a single printed page of key terms, formulas and page references. That is the cheat sheet maker, and it costs the same as the guide: nothing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What counts as one document, and when do I need Pro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "One PDF or one paste is one document on Free. A section is a heading inside it, however many there are. Pro is the step for several files at once, a study plan counted back from an exam date, and a styled PDF export."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I have to write in English?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The guide comes back in the language of your material — the sentences are yours, so the sections, terms and questions come out in the same words."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
