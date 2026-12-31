@@ -608,6 +608,19 @@ export async function handleApi(request, env) {
     if (path === "/api/_site/contact" && method === "POST") return await handleContact(request, env);
     if (path === "/api/_site/events" && method === "POST") return await handleEvents(request, env);
     if (path === "/api/_site/events" && method === "OPTIONS") return new Response(null, { status: 204 });
+    if (path === "/api/auth/config" && method === "GET") {
+      const headers = { "Cache-Control": "no-store" };
+      return json({ sign_in_ready: false, unified_broker: true }, 200, headers);
+    }
+    if ((path === "/api/auth/google/start" && method === "GET") || (path === "/api/auth/google/callback" && method === "GET")) {
+      // No direct provider is configured on this site without the broker pair.
+      if (isNavigation(request)) {
+        const url = new URL(request.url);
+        const headers = new Headers({ "Cache-Control": "no-store", Location: `${url.origin}/?signin=unavailable` });
+        return new Response(null, { status: 303, headers });
+      }
+      return json({ error: "sign_in_unavailable", message: "Sign-in is not available on this site yet." }, 409);
+    }
     if (path === "/api/auth/me" && method === "GET") {
       const user = await readSession(request, env);
       if (!user) return json({ signedIn: false }, 401);
