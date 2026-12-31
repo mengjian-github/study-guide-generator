@@ -37,8 +37,8 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
       </section>
       <Sections sections={content.sections as never} />
       <FaqList faq={content.faq} />
-      <section className="sgp-closing">
-        <div className="sgp-wrap">
+      <div className="sgp-wrap">
+        <section className="sgp-closing">
           <div className="sgp-closing-inner">
             <div>
               <h2>Try the study guide builder</h2>
@@ -48,8 +48,8 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
               <InlineText text="Build a study guide" />
             </a>
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
     </SiteChrome>
   );
 }

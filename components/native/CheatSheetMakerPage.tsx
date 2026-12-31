@@ -25,8 +25,8 @@ export default function CheatSheetMakerPage({ route, content, config }: NativeRo
 
       <Sections sections={content.sections as never} />
 
-      <section className="sgp-closing" id="tool-bottom">
-        <div className="sgp-wrap">
+      <div className="sgp-wrap">
+        <section className="sgp-closing" id="tool-bottom">
           <div className="sgp-closing-inner">
             <div>
               <h2>Make your one-page sheet</h2>
@@ -36,8 +36,8 @@ export default function CheatSheetMakerPage({ route, content, config }: NativeRo
               Build a cheat sheet
             </a>
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
 
       <FaqList faq={content.faq} />
     </SiteChrome>

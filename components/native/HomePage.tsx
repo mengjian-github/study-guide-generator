@@ -25,8 +25,8 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
 
       <Sections sections={content.sections as never} />
 
-      <section className="sgp-closing" id="tool-bottom">
-        <div className="sgp-wrap">
+      <div className="sgp-wrap">
+        <section className="sgp-closing" id="tool-bottom">
           <div className="sgp-closing-inner">
             <div>
               <h2>Make your next guide</h2>
@@ -36,8 +36,8 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
               Build a study guide
             </a>
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
 
       <FaqList faq={content.faq} />
     </SiteChrome>

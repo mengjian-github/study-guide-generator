@@ -215,7 +215,6 @@
 
 .sgp-closing {
   padding: 40px 0;
-  background: var(--sg-surface, #fff);
 }
 .sgp-closing-inner {
   display: flex;
@@ -223,6 +222,9 @@
   align-items: center;
   justify-content: space-between;
   gap: 16px;
+  padding: 28px 32px;
+  background: var(--sg-surface, #fff);
+  border-radius: var(--sg-radius, 14px);
 }
 .sgp-closing h2 {
   font-family: var(--sg-font-display, "Iowan Old Style", Palatino, Georgia, serif);
@@ -249,5 +251,6 @@
   .sgp-closing-inner {
     flex-direction: column;
     align-items: flex-start;
+    padding: 22px 20px;
   }
 }

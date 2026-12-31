@@ -25,8 +25,8 @@ export default function PdfToStudyGuidePage({ route, content, config }: NativeRo
 
       <Sections sections={content.sections as never} />
 
-      <section className="sgp-closing" id="tool-bottom">
-        <div className="sgp-wrap">
+      <div className="sgp-wrap">
+        <section className="sgp-closing" id="tool-bottom">
           <div className="sgp-closing-inner">
             <div>
               <h2>Turn your PDF into a guide</h2>
@@ -36,8 +36,8 @@ export default function PdfToStudyGuidePage({ route, content, config }: NativeRo
               Make a guide from a PDF
             </a>
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
 
       <FaqList faq={content.faq} />
     </SiteChrome>

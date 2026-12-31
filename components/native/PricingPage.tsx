@@ -27,8 +27,8 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
       ) : null}
       <Sections sections={rest as never} />
       <FaqList faq={content.faq} heading="Billing questions" />
-      <section className="sgp-closing">
-        <div className="sgp-wrap">
+      <div className="sgp-wrap">
+        <section className="sgp-closing">
           <div className="sgp-closing-inner">
             <div>
               <h2>Start free, upgrade when exam week hits</h2>
@@ -38,8 +38,8 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
               <InlineText text="Build a study guide" />
             </a>
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
     </SiteChrome>
   );
 }
