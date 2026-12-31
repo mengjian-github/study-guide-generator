@@ -100,7 +100,9 @@ body {
   font-size: 16px;
 }
 .sg-brand-name {
-  overflow-wrap: anywhere;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
 }
 .sg-nav {
   display: none;

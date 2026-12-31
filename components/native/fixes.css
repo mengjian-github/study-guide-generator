@@ -1,0 +1,97 @@
+/* Layout, contrast and heading fixes measured by the build check. */
+
+/* The tool page headline: one compact display line above the tool, with room above it. */
+.sg-hero {
+  padding: 28px 0 0;
+}
+.sg-hero-head {
+  margin: 0 0 20px;
+  max-width: 760px;
+}
+.sg-hero-head h1 {
+  font-family: var(--sg-font-display, inherit);
+  font-size: clamp(30px, 3.2vw, 44px);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  margin: 0 0 8px;
+  color: var(--sg-ink, #1b1c17);
+  text-wrap: balance;
+}
+.sg-hero-lede {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--sg-ink-soft, #3c3d36);
+  max-width: 68ch;
+  text-wrap: pretty;
+}
+@media (min-width: 900px) {
+  .sg-hero-head {
+    margin-inline: auto;
+    text-align: center;
+  }
+  .sg-hero-lede {
+    margin-inline: auto;
+  }
+}
+
+/* Links on painted grounds stay legible; buttons keep their own ink. */
+.sgp-section a,
+.sgp-closing a {
+  color: var(--sg-accent-deep, #8e1020);
+}
+.sgp-section a.sg-btn,
+.sgp-closing a.sg-btn,
+.sg-main a.sg-btn {
+  color: var(--sg-ink, #1b1c17);
+  text-decoration: none;
+}
+.sgp-section a.sg-btn-primary,
+.sgp-closing a.sg-btn-primary,
+.sg-main a.sg-btn-primary,
+.sgp-section a.sg-btn-primary:hover,
+.sgp-section a.sg-btn-primary:focus-visible,
+.sgp-closing a.sg-btn-primary:hover,
+.sg-main a.sg-btn-primary:hover,
+.sg-main a.sg-btn-primary:focus-visible,
+body a.sg-btn.sg-btn-primary,
+body a.sg-btn.sg-btn-primary:visited,
+body a.sg-btn.sg-btn-primary:hover,
+body a.sg-btn.sg-btn-primary:focus-visible,
+body a.sg-btn.sg-btn-primary:active {
+  color: #fff;
+}
+body a.sg-btn {
+  text-decoration: none;
+}
+
+/* Header on narrow screens: the brand keeps its words whole and the menu takes over. */
+@media (max-width: 899px) {
+  .sg-header-inner {
+    gap: 10px;
+  }
+  .sg-brand {
+    max-width: none;
+    min-width: 0;
+    flex: 1 1 auto;
+  }
+  .sg-brand-name {
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+  }
+}
+
+/* The tool headline keeps display size wherever the kit's reset lands. */
+main#main .sg-hero-head h1,
+.sg-main .sg-hero-head h1,
+.sg-hero-head h1 {
+  font-family: var(--sg-font-display, inherit);
+  font-size: clamp(30px, 3.2vw, 44px);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  margin: 0 0 8px;
+  color: var(--sg-ink, #1b1c17);
+  text-wrap: balance;
+}

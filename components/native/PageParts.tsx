@@ -40,7 +40,11 @@ export function Sections({ sections }: { sections?: SectionData[] }) {
   return (
     <>
       {list.map((s, i) => (
-        <section key={s.id || s.title || i} id={s.id} className="sgp-section">
+        <section
+          key={s.id || s.title || i}
+          id={s.id === "tool" ? "guide-tool" : s.id}
+          className="sgp-section"
+        >
           <div className="sgp-wrap">
             <h2>{s.title}</h2>
             {s.body ? (

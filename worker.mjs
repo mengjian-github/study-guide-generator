@@ -225,6 +225,17 @@ export default {
     if (pathname.startsWith("/api/") || pathname.startsWith("/auth/") || pathname.startsWith("/oauth") || pathname.startsWith("/callback")) {
       const kit = await kitRoute(request, env, ctx);
       if (kit) return kit;
+      // Account area probes these on every page load; answer them honestly when the
+      // unified broker is not bound so the header never hits a 404.
+      if (request.method === "GET" && pathname === "/api/auth/config") {
+        return new Response(JSON.stringify({ sign_in_ready: false, unified_broker: true }), { status: 200, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+      }
+      if (request.method === "GET" && pathname === "/api/auth/me") {
+        return new Response(JSON.stringify({ signedIn: false }), { status: 401, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+      }
+      if (pathname === "/api/auth/logout" && (request.method === "POST" || request.method === "GET")) {
+        return new Response(JSON.stringify({ ok: true }), { status: 200, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+      }
       try {
         const { handleApi } = await import("./backend/api.mjs");
         const api = await handleApi(request, env);

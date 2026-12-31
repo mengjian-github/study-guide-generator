@@ -1,5 +1,7 @@
 /* Page-level composition for Study Guide Generator (the look is the site's own:
    yellow ledger field, white sheets, ink rules, crimson accent). */
+@import "./fixes.css";
+
 .sgp-wrap {
   width: 100%;
   max-width: 1120px;
@@ -47,17 +49,18 @@
 .sgp-section p {
   margin: 0 0 10px;
   line-height: 1.6;
+  max-width: 80ch;
 }
 .sgp-section p:last-child {
   margin-bottom: 0;
 }
 .sgp-lead {
-  max-width: 72ch;
+  max-width: 78ch;
   font-size: 1.03rem;
   color: var(--sg-muted, #4a452c);
 }
 .sgp-section a {
-  color: var(--sg-accent, #b8162c);
+  color: var(--sg-accent-deep, #8e1020);
   text-decoration: underline;
   text-underline-offset: 2px;
 }
@@ -206,7 +209,7 @@
   color: var(--sg-muted, #4a452c);
 }
 .sgp-faq-list details p a {
-  color: var(--sg-accent, #b8162c);
+  color: var(--sg-accent-deep, #8e1020);
   text-decoration: underline;
 }
 

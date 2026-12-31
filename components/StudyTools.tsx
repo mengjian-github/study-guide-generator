@@ -251,7 +251,6 @@ export default function StudyTools({
   return (
     <section
       className="sg-tool"
-      id="tool"
       data-tool-root
       data-tool={variant === "sheet" ? "cheat-sheet" : startWithPdf ? "pdf-to-study-guide" : "study-guide"}
       data-state={state}
@@ -282,6 +281,7 @@ export default function StudyTools({
             ref={fileRef}
             id="sg-pdf"
             type="file"
+            aria-label={text("choosePdf", t, "Choose a PDF to turn into a study guide")}
             accept="application/pdf,.pdf"
             data-tool-input="pdf"
             className="sg-file-input"
