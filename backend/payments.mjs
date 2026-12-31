@@ -73,11 +73,13 @@ export async function resolvePriceId(env, tierId) {
   if (env[varKey]) return { priceId: String(env[varKey]) };
   const project = projectId(env);
   if (!project) return { error: "payment_not_connected" };
-  const q = `metadata['shipsite_project_id']:'${project.replace(/'/g, "")}' AND metadata['shipsite_tier_id']:'${tierId.replace(/'/g, "")}'`;
+  const safeProject = project.replace(/["'\\]/g, "");
+  const safeTier = tierId.replace(/["'\\]/g, "");
+  const q = `metadata["shipsite_project_id"]:"${safeProject}" AND metadata["shipsite_tier_id"]:"${safeTier}"`;
   const found = await stripeFetch(env, "/products/search", { query: q, limit: 10 });
   if (!found.ok) return { error: found.error || "lookup_failed" };
   const products = (found.data?.data || []).filter((p) => p.active !== false);
-  const match = products.find((p) => p.metadata?.shipsite_project_id === project && p.metadata?.shipsite_tier_id === tierId) || products[0];
+  const match = products.find((p) => p.metadata?.shipsite_project_id === project && p.metadata?.shipsite_tier_id === tierId);
   if (!match) return { error: "price_not_found" };
   const prices = await stripeFetch(env, "/prices", { product: match.id, active: "true", limit: 100 });
   if (!prices.ok) return { error: "lookup_failed" };

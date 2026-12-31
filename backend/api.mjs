@@ -146,6 +146,14 @@ async function handleStatus(request, env) {
   });
 }
 
+// A browser opening the link or page (or the kit's inline handoff) follows a 302 to
+// sign-in; a script calling the route gets a JSON 401 instead, never a raw redirect.
+function isNavigation(request) {
+  if (request.headers.get("X-Shipsite-Checkout") === "inline-v1") return true;
+  if ((request.headers.get("sec-fetch-mode") || "").toLowerCase() === "navigate") return true;
+  return (request.headers.get("accept") || "").includes("text/html");
+}
+
 // ---- /api/pay/checkout --------------------------------------------------
 async function handleCheckout(request, env) {
   const url = new URL(request.url);
@@ -155,7 +163,10 @@ async function handleCheckout(request, env) {
   if (!cfg.secret) return json({ error: "payment_not_connected" }, 503);
   const user = await readSession(request, env);
   if (!user) {
-    return redirect(`${url.origin}/api/auth/google/start?next=${encodeURIComponent(`/api/pay/checkout?plan=${plan}`)}`);
+    if (isNavigation(request)) {
+      return redirect(`${url.origin}/api/auth/google/start?next=${encodeURIComponent(`/api/pay/checkout?plan=${plan}`)}`);
+    }
+    return json({ error: "unauthorized" }, 401);
   }
   const resolved = await resolvePriceId(env, plan);
   if (!resolved.priceId) return json({ error: resolved.error || "price_not_found" }, 503);
@@ -347,7 +358,10 @@ async function handleReturn(request, env) {
 async function handlePortal(request, env) {
   const url = new URL(request.url);
   const user = await readSession(request, env);
-  if (!user) return redirect(`${url.origin}/api/auth/google/start?next=${encodeURIComponent("/api/pay/portal")}`);
+  if (!user) {
+    if (isNavigation(request)) return redirect(`${url.origin}/api/auth/google/start?next=${encodeURIComponent("/api/pay/portal")}`);
+    return json({ error: "unauthorized" }, 401);
+  }
   if (!payConfig(env).secret) return json({ error: "payment_not_connected" }, 503);
   const sub = await activeSubscription(env, user);
   const customerId = sub?.stripe_customer_id;

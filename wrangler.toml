@@ -39,6 +39,11 @@ enabled = true
 [env.preview.version_metadata]
 binding = "CF_VERSION_METADATA"
 
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "studyguidegenerator-org-db-preview"
+database_id = "ea1ed11a-72e7-497c-a75d-58edc24196cd"
+
 [env.preview.vars]
 SHIPSITE_PROJECT_ID = "prj_95ddae79-68e"
 NEXT_PUBLIC_SITE_URL = "https://prj-95ddae79-68e-study-guide-gen.shipsite-preview.dev"
@@ -59,6 +64,11 @@ enabled = true
 
 [env.production.version_metadata]
 binding = "CF_VERSION_METADATA"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "studyguidegenerator-org-db"
+database_id = "bd6beb86-b983-489e-833f-b2bfb019691b"
 
 [env.production.vars]
 SHIPSITE_PROJECT_ID = "prj_95ddae79-68e"
