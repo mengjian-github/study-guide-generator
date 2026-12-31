@@ -105,6 +105,7 @@ export default function StudyTools({
   const [fileName, setFileName] = useState("");
   const [pages, setPages] = useState<{ page: number; text: string }[] | null>(null);
   const [state, setState] = useState<"idle" | "working" | "done" | "error">("idle");
+  const [isSample, setIsSample] = useState(false);
   const [progress, setProgress] = useState(0);
   const [stage, setStage] = useState("");
   const [error, setError] = useState("");
@@ -126,6 +127,7 @@ export default function StudyTools({
   const handleFile = async (file: File | null | undefined) => {
     if (!file) return;
     resetResult();
+    setIsSample(false);
     setError("");
     setState("idle");
     if (!/\.pdf$/i.test(file.name) && file.type !== "application/pdf") {
@@ -165,8 +167,12 @@ export default function StudyTools({
     }
   };
 
-  const run = () => {
-    if (!hasInput) {
+  const run = (override?: { text?: string; pages?: { page: number; text: string }[] | null; sample?: boolean }) => {
+    const inputText = override?.text ?? textValue;
+    const inputPages = override && override.pages !== undefined ? override.pages : pages;
+    const sample = !!override?.sample;
+    setIsSample(sample);
+    if (inputPages === null && inputText.trim().length === 0) {
       setState("error");
       setError(text("needInput", t, "Paste your notes or choose a text-based PDF first."));
       return;
@@ -178,9 +184,9 @@ export default function StudyTools({
     setStage(text("building", t, "Grouping your material into sections…"));
     window.setTimeout(() => {
       try {
-        const input = pages
-          ? { pages: pages.map((p) => ({ page: p.page, text: p.text })), sourceLabel: fileName || "PDF" }
-          : { text: textValue, sourceLabel: "Notes" };
+        const input = inputPages
+          ? { pages: inputPages.map((p) => ({ page: p.page, text: p.text })), sourceLabel: fileName || "PDF" }
+          : { text: inputText, sourceLabel: sample ? text("sampleLectureLabel", t, "Sample lecture (not your notes)") : "Notes" };
         setProgress(70);
         if (variant === "sheet") {
           const out = buildCheatSheet(input);
@@ -221,18 +227,20 @@ export default function StudyTools({
   };
 
   const loadSample = () => {
+    const sample = sampleText || SAMPLE_LECTURE;
     resetResult();
     setPages(null);
     setFileName("");
     setError("");
     setState("idle");
-    setTextValue(sampleText || SAMPLE_LECTURE);
+    run({ text: sample, pages: null, sample: true });
   };
 
   const clearAll = () => {
     setTextValue("");
     setPages(null);
     setFileName("");
+    setIsSample(false);
     resetResult();
     setError("");
     setState("idle");
@@ -259,9 +267,6 @@ export default function StudyTools({
     >
       <div className="sg-tool-head">
         <h2>{variant === "sheet" ? text("toolSheetTitle", t, "Make a one-page cheat sheet") : text("toolTitle", t, "Build your study guide")}</h2>
-        <button type="button" className="sg-btn sg-btn-quiet" data-tool-sample="true" onClick={loadSample}>
-          {sampleLabel || text("trySample", t, "Try a sample lecture")}
-        </button>
       </div>
 
       <div className="sg-tool-inputs">
@@ -313,6 +318,7 @@ export default function StudyTools({
             value={textValue}
             onChange={(e) => {
               setTextValue(e.target.value);
+              setIsSample(false);
               if (pages) setPages(null);
               if (state === "error") {
                 setError("");
@@ -331,7 +337,7 @@ export default function StudyTools({
           data-jtbd-action
           aria-disabled={hasInput ? undefined : "true"}
           aria-busy={state === "working" ? "true" : undefined}
-          onClick={run}
+          onClick={() => run()}
         >
           {state === "working"
             ? text("working", t, "Building…")
@@ -344,6 +350,13 @@ export default function StudyTools({
             {text("startOver", t, "Start over")}
           </button>
         ) : null}
+      </div>
+
+      <div className="sg-sample-row">
+        <button type="button" className="sg-btn sg-btn-quiet" data-tool-sample="true" onClick={loadSample}>
+          {sampleLabel || text("trySample", t, "Try a sample lecture")}
+        </button>
+        <small>{text("sampleLectureLabel", t, "Sample lecture (not your notes)")}</small>
       </div>
 
       {state === "error" && error ? (
@@ -361,7 +374,12 @@ export default function StudyTools({
         </div>
       ) : null}
 
-      <div className="sg-result" data-tool-output data-state={state} ref={resultRef}>
+      <div className="sg-result" data-tool-output data-state={state} data-sample={isSample ? "true" : undefined} ref={resultRef}>
+        {state === "done" && isSample ? (
+          <p className="sg-sample-note" data-tool-sample-note>
+            {text("sampleDataNote", t, "Sample data — not your work")}
+          </p>
+        ) : null}
         {state === "done" && guide ? (
           <>
             <div className="sg-result-head">

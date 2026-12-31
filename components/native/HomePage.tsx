@@ -13,17 +13,19 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
         <div className="sgp-wrap">
           <div className="sg-hero-head">
             <h1>{content.h1}</h1>
-            {content.heroText ? (
-              <p className="sg-hero-lede">
-                <InlineText text={content.heroText} />
-              </p>
-            ) : null}
           </div>
           <StudyTools t={t} variant="guide" />
+          {content.heroText ? (
+            <p className="sg-hero-lede">
+              <InlineText text={content.heroText} />
+            </p>
+          ) : null}
         </div>
       </section>
 
       <Sections sections={content.sections as never} />
+
+      <FaqList faq={content.faq} />
 
       <div className="sgp-wrap">
         <section className="sgp-closing" id="tool-bottom">
@@ -33,13 +35,11 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
               <p>Paste notes or drop a text-based PDF and the guide builds in your browser.</p>
             </div>
             <a className="sg-btn sg-btn-primary" href="#tool">
-              Build a study guide
+              Make my study guide
             </a>
           </div>
         </section>
       </div>
-
-      <FaqList faq={content.faq} />
     </SiteChrome>
   );
 }

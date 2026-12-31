@@ -13,17 +13,19 @@ export default function CheatSheetMakerPage({ route, content, config }: NativeRo
         <div className="sgp-wrap">
           <div className="sg-hero-head">
             <h1>{content.h1}</h1>
-            {content.heroText ? (
-              <p className="sg-hero-lede">
-                <InlineText text={content.heroText} />
-              </p>
-            ) : null}
           </div>
           <StudyTools t={t} variant="sheet" />
+          {content.heroText ? (
+            <p className="sg-hero-lede">
+              <InlineText text={content.heroText} />
+            </p>
+          ) : null}
         </div>
       </section>
 
       <Sections sections={content.sections as never} />
+
+      <FaqList faq={content.faq} />
 
       <div className="sgp-wrap">
         <section className="sgp-closing" id="tool-bottom">
@@ -33,13 +35,11 @@ export default function CheatSheetMakerPage({ route, content, config }: NativeRo
               <p>Paste your notes and get the terms and formulas on a single page.</p>
             </div>
             <a className="sg-btn sg-btn-primary" href="#tool">
-              Build a cheat sheet
+              Make my cheat sheet
             </a>
           </div>
         </section>
       </div>
-
-      <FaqList faq={content.faq} />
     </SiteChrome>
   );
 }

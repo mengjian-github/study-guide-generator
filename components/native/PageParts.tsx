@@ -33,20 +33,16 @@ type SectionData = {
   steps?: Entry[];
   table?: TableData;
   image?: { src?: string; url?: string; alt?: string; caption?: string };
+  fold?: boolean;
 };
 
 export function Sections({ sections }: { sections?: SectionData[] }) {
   const list = sections ?? [];
   return (
     <>
-      {list.map((s, i) => (
-        <section
-          key={s.id || s.title || i}
-          id={s.id === "tool" ? "guide-tool" : s.id}
-          className="sgp-section"
-        >
-          <div className="sgp-wrap">
-            <h2>{s.title}</h2>
+      {list.map((s, i) => {
+        const body = (
+          <>
             {s.body ? (
               <p className="sgp-lead">
                 <InlineText text={s.body} />
@@ -117,9 +113,32 @@ export function Sections({ sections }: { sections?: SectionData[] }) {
                 {s.image.caption ? <figcaption>{s.image.caption}</figcaption> : null}
               </figure>
             ) : null}
-          </div>
-        </section>
-      ))}
+          </>
+        );
+        return (
+          <section
+            key={s.id || s.title || i}
+            id={s.id === "tool" ? "guide-tool" : s.id}
+            className="sgp-section"
+          >
+            <div className="sgp-wrap">
+              {s.fold ? (
+                <details className="sgp-fold">
+                  <summary>
+                    <h2>{s.title}</h2>
+                  </summary>
+                  {body}
+                </details>
+              ) : (
+                <>
+                  <h2>{s.title}</h2>
+                  {body}
+                </>
+              )}
+            </div>
+          </section>
+        );
+      })}
     </>
   );
 }

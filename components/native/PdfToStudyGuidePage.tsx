@@ -13,17 +13,19 @@ export default function PdfToStudyGuidePage({ route, content, config }: NativeRo
         <div className="sgp-wrap">
           <div className="sg-hero-head">
             <h1>{content.h1}</h1>
-            {content.heroText ? (
-              <p className="sg-hero-lede">
-                <InlineText text={content.heroText} />
-              </p>
-            ) : null}
           </div>
           <StudyTools t={t} variant="guide" startWithPdf />
+          {content.heroText ? (
+            <p className="sg-hero-lede">
+              <InlineText text={content.heroText} />
+            </p>
+          ) : null}
         </div>
       </section>
 
       <Sections sections={content.sections as never} />
+
+      <FaqList faq={content.faq} />
 
       <div className="sgp-wrap">
         <section className="sgp-closing" id="tool-bottom">
@@ -33,13 +35,11 @@ export default function PdfToStudyGuidePage({ route, content, config }: NativeRo
               <p>Drop a text-based PDF and keep its page numbers in the guide.</p>
             </div>
             <a className="sg-btn sg-btn-primary" href="#tool">
-              Make a guide from a PDF
+              Make my study guide
             </a>
           </div>
         </section>
       </div>
-
-      <FaqList faq={content.faq} />
     </SiteChrome>
   );
 }

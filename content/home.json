@@ -53,7 +53,8 @@
           "title": "What the guide leaves out",
           "body": "It writes nothing your material does not say: no outside examples, no invented dates, no claims between the lines, and no tidy summary of a sentence that never appeared. If a heading covers a term the notes only mention once, that term is dropped rather than guessed at. Every line that comes back can be traced to a sentence in the file or the paste, and a line that cannot is not written. Nothing is stored after the page closes either, so a guide you want next week is a guide you save or print today."
         }
-      ]
+      ],
+      "fold": true
     },
     {
       "id": "worked-example",
@@ -96,7 +97,8 @@
           "title": "The same notes as a one-page sheet",
           "body": "The identical material, dropped into the [cheat sheet maker](/cheat-sheet-maker/), returns a single page of terms, the ATP line and the page numbers they sit on, with no questions. The two outputs suit different weeks: the full guide for the first pass through a unit, the sheet for the walk to the exam room, and both can be printed from the same browser."
         }
-      ]
+      ],
+      "fold": true
     },
     {
       "id": "guide-anatomy",
@@ -139,7 +141,8 @@
           "title": "Honest about its own uncertainty",
           "body": "Where the source is vague — “see the handout”, “as shown in class”, “we did this earlier” — the guide keeps the pointer and says the answer is not in the material. A useful guide tells you when your notes are incomplete; the same gaps are what an exam asks you to have covered twice."
         }
-      ]
+      ],
+      "fold": true
     },
     {
       "id": "recovery",
@@ -166,7 +169,8 @@
           "title": "A PDF that is only partially text",
           "body": "Some handouts mix scanned pages with typed ones, and a study guide generator can only see the typed half. The guide says which pages returned nothing, so you know to reread those from the original slides instead of trusting a missing section."
         }
-      ]
+      ],
+      "fold": true
     },
     {
       "id": "free-vs-pro",

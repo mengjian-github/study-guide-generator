@@ -240,6 +240,55 @@
   line-height: 1.55;
 }
 
+.sgp-fold > summary {
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+  padding-right: 32px;
+}
+.sgp-fold > summary::-webkit-details-marker {
+  display: none;
+}
+.sgp-fold > summary h2 {
+  display: inline;
+}
+.sgp-fold > summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  top: 0.35em;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--sg-accent, #b8162c);
+}
+.sgp-fold[open] > summary::after {
+  content: "\2212";
+}
+.sgp-fold[open] > summary {
+  margin-bottom: 10px;
+}
+
+.sg-sample-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+.sg-sample-row small {
+  color: var(--sg-muted, #4a452c);
+}
+.sg-sample-note {
+  margin: 0 0 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--sg-accent, #b8162c);
+}
+.sg-tool + .sg-hero-lede {
+  margin-top: 16px;
+}
+
 @media (max-width: 640px) {
   .sgp-pagehead {
     padding: 24px 0 16px;
