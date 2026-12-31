@@ -44,13 +44,13 @@ export default function PricingPlans({
   };
   const annual: Offer = {
     id: "pro-annual",
-    product: "pro_yearly",
+    product: "pro-annual",
     name: t.proPlan,
     price: "$7.50",
     period: t.monthly,
     note: "$90 billed once a year · save 17%",
     cta: "Get Pro yearly",
-    href: "/api/pay/checkout?plan=pro_yearly",
+    href: "/api/pay/checkout?plan=pro-annual",
     featured: true,
   };
   const active = period === "monthly" ? monthly : annual;
@@ -138,9 +138,9 @@ export default function PricingPlans({
                 </a>
                 <a
                   className="sg-btn sg-btn-primary"
-                  href="/api/pay/checkout?plan=pro_yearly"
+                  href="/api/pay/checkout?plan=pro-annual"
                   data-shipsite-checkout
-                  data-product="pro_yearly"
+                  data-product="pro-annual"
                   data-shipsite-cta
                   data-shipsite-moment="page"
                   data-shipsite-offer="pro-annual"

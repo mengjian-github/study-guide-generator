@@ -22,7 +22,7 @@
       "href": "/pricing/",
       "primary": false,
       "action": "checkout",
-      "product": "pro_yearly",
+      "product": "pro-annual",
       "provider": "stripe"
     }
   ],
