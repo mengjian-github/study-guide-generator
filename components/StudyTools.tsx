@@ -254,7 +254,8 @@ export default function StudyTools({
       data-tool-root
       data-capability={variant === "sheet" ? "cheat-sheet" : startWithPdf ? "pdf-to-study-guide" : "study-guide"}
       data-tool={variant === "sheet" ? "cheat-sheet" : startWithPdf ? "pdf-to-study-guide" : "study-guide"}
-      data-state={state}
+      data-operation="tool-spec"
+      data-state={state === "done" ? "success" : state}
     >
       <div className="sg-tool-head">
         <h2>{variant === "sheet" ? text("toolSheetTitle", t, "Make a one-page cheat sheet") : text("toolTitle", t, "Build your study guide")}</h2>
@@ -327,6 +328,7 @@ export default function StudyTools({
           type="button"
           className="sg-btn sg-btn-primary"
           data-tool-run="true"
+          data-jtbd-action
           aria-disabled={hasInput ? undefined : "true"}
           aria-busy={state === "working" ? "true" : undefined}
           onClick={run}
