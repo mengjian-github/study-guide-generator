@@ -83,6 +83,43 @@ body a.sg-btn {
   }
 }
 
+/* Footer brand sits on the dark footer ground: keep the name-light ink legible. */
+.sg-footer .sg-brand,
+.sg-footer .sg-brand-name {
+  color: #f2efe2;
+}
+
+/* Very narrow phones: shrink the brand and let the row wrap rather than overlap. */
+@media (max-width: 430px) {
+  .sg-header-inner {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px 16px;
+  }
+  .sg-brand {
+    font-size: 16px;
+    gap: 8px;
+    flex: 1 1 140px;
+    min-width: 0;
+  }
+  .sg-brand-mark {
+    width: 30px;
+    height: 30px;
+    flex-basis: 30px;
+    font-size: 14px;
+  }
+  .sg-brand-name {
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+  .sg-header-end {
+    flex: 0 0 auto;
+  }
+  .sg-menu-phone > summary {
+    padding: 0 10px;
+  }
+}
+
 /* The tool headline keeps display size wherever the kit's reset lands. */
 main#main .sg-hero-head h1,
 .sg-main .sg-hero-head h1,
