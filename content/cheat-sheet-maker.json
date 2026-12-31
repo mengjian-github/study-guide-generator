@@ -18,7 +18,7 @@
       "items": [
         {
           "title": "Read the page, then the fix",
-          "body": "After a run the page names what happened: the sheet, or the page your text was missing from. A cheat sheet maker that quietly skips a page is worse than none, so the empty page is named in plain words."
+          "body": "After a run the page names what happened: the sheet, or the page your text was missing from. A cheat sheet maker that quietly skips a page is worse than none, so the empty page is named in plain words. That is the standard this cheat sheet maker holds itself to on every run."
         },
         {
           "title": "The sample is a separate action",
@@ -184,7 +184,7 @@
     {
       "id": "compression-rules",
       "title": "What the sheet keeps",
-      "body": "A cheat sheet maker is mostly a set of decisions about what to throw away, and this one applies four rules on every run. The list is short enough to check by eye before you print.",
+      "body": "A cheat sheet maker is mostly a set of decisions about what to throw away, and this one applies four rules on every run. The page states all four before you drop a file in. The list is short enough to check by eye before you print.",
       "items": [
         {
           "title": "Cues, not sentences",
@@ -482,7 +482,7 @@
         },
         {
           "title": "Add your own shorthand",
-          "body": "Type your own reminder beside what you keep, in the shorthand you actually think in. A cheat sheet maker gives you the skeleton; the arrows, stars and one-word prompts are yours and are what makes the page yours."
+          "body": "Type your own reminder beside what you keep, in the shorthand you actually think in. A cheat sheet maker gives you the skeleton; the arrows, stars and one-word prompts are yours and are what makes the page yours. Nothing a cheat sheet maker produces replaces that last pass."
         },
         {
           "title": "Print once, read twice",
@@ -516,7 +516,7 @@
     {
       "id": "what-it-leaves-out",
       "title": "What the sheet leaves out",
-      "body": "A cheat sheet maker earns its value by leaving things out, and these are the omissions you should expect rather than fight.",
+      "body": "A cheat sheet maker earns its value by leaving things out, and these are the omissions you should expect rather than fight. Knowing the list up front is what makes a cheat sheet maker predictable.",
       "items": [
         {
           "title": "No worked examples",

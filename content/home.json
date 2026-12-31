@@ -14,7 +14,7 @@
     {
       "id": "tool",
       "title": "Build the guide",
-      "body": "Drop a text-based PDF or paste your class notes below. A sample lecture is one click away if you want to see the finished shape first. This study guide generator adds nothing you did not bring: no sign-up, no account and no sample standing in for your own file."
+      "body": "Drop a text-based PDF or paste your class notes below. A sample lecture is one click away if you want to see the finished shape first. The tool adds nothing you did not bring: no sign-up, no account and no sample standing in for your own file."
     },
     {
       "id": "how-it-works",
@@ -27,7 +27,7 @@
         },
         {
           "title": "Find the structure that an exam uses",
-          "body": "Headings, numbered lists and lectured cues split the file or the paste into sections in the order they appear. Text with no headings is cut at topic shifts rather than at a fixed length, which is the decision that separates a useful study guide generator from a text splitter."
+          "body": "Headings, numbered lists and lectured cues split the file or the paste into sections in the order they appear. Text with no headings is cut at topic shifts rather than at a fixed length, which is the decision that separates a useful generator from a text splitter."
         },
         {
           "title": "Pull the key terms and explain each one",
@@ -87,7 +87,7 @@
         },
         {
           "title": "Step 4: set an exam-prep order",
-          "body": "The student dragged the transport terms to the top and left the cholesterol line last, because the exam sheet from last year asked three transport questions and none about cholesterol. A study guide generator gives the material in source order; deciding what comes first in the final week is the edit screen's job."
+          "body": "The student dragged the transport terms to the top and left the cholesterol line last, because the exam sheet from last year asked three transport questions and none about cholesterol. The generator gives the material in source order; deciding what comes first in the final week is the edit screen's job."
         },
         {
           "title": "The check before printing",
@@ -115,7 +115,7 @@
         },
         {
           "title": "Key terms with a plain definition",
-          "body": "Every term is defined from the words around it in the source, not from a dictionary. Terms carry the page they came from beside the definition. A study guide generator that invents a definition from general knowledge gives you a line your exam will not accept."
+          "body": "Every term is defined from the words around it in the source, not from a dictionary. Terms carry the page they came from beside the definition. A tool that invents a definition from general knowledge gives you a line your exam will not accept."
         },
         {
           "title": "The page number it came from",
@@ -131,7 +131,7 @@
         },
         {
           "title": "Editable, copyable, printable",
-          "body": "Edit any line, copy the whole guide into a document, or print it as a clean sheet. There is no account to keep and no credit counter. Prints straight from the browser, so a study guide generator that never asks you to sign in still gives you something to carry."
+          "body": "Edit any line, copy the whole guide into a document, or print it as a clean sheet. There is no account to keep and no credit counter. Prints straight from the browser, so a tool that never asks you to sign in still gives you something to carry."
         },
         {
           "title": "Kept beside the source page",
@@ -167,7 +167,7 @@
         },
         {
           "title": "A PDF that is only partially text",
-          "body": "Some handouts mix scanned pages with typed ones, and a study guide generator can only see the typed half. The guide says which pages returned nothing, so you know to reread those from the original slides instead of trusting a missing section."
+          "body": "Some handouts mix scanned pages with typed ones, and the generator can only see the typed half. The guide says which pages returned nothing, so you know to reread those from the original slides instead of trusting a missing section."
         }
       ],
       "fold": true
