@@ -1,3 +1,5 @@
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
 //                            enforced header still carries base-uri,
@@ -196,22 +198,32 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
-// Kit modules (read-only, mounted before the site's own API): sign-in and the
-// relay. Loaded defensively so a missing export never breaks static pages.
-async function kitRoute(request, env, ctx) {
-  for (const specifier of ["./lib/shipsite-auth.mjs", "./lib/shipsite-relay.mjs"]) {
-    let mod;
-    try { mod = await import(specifier); } catch { continue; }
-    const handlers = Object.entries(mod || {})
-      .filter(([name, value]) => typeof value === "function" && /^(handle|route)/i.test(name))
-      .map(([, value]) => value);
-    for (const handler of handlers) {
-      try {
-        const out = await handler(request, env, ctx);
-        if (out instanceof Response) return out;
-      } catch { /* this module does not serve this path */ }
-    }
+// Platform kit modules (read-only, mounted before the site's own API): sign-in
+// and the relay. Both return null when they do not serve the request. A broker
+// error is answered here and never falls through to the site's direct handlers.
+async function mountPlatform(request, env) {
+  let authResponse = null;
+  try {
+    authResponse = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
+  } catch (error) {
+    try { console.warn("auth_broker_error", String((error && error.message) || error).slice(0, 200)); } catch { /* noop */ }
+    return new Response(JSON.stringify({ error: "auth_broker_error" }), { status: 503, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
   }
+  if (authResponse) return authResponse;
+  let relayResponse = null;
+  try {
+    relayResponse = await handleShipsiteRelay(request, env, {
+      projectId: env.SHIPSITE_PROJECT_ID,
+      fulfill: async (event, e) => {
+        const { fulfillStripeEvent } = await import("./backend/api.mjs");
+        return fulfillStripeEvent(event, e);
+      },
+    });
+  } catch (error) {
+    try { console.warn("relay_error", String((error && error.message) || error).slice(0, 200)); } catch { /* noop */ }
+    return new Response(JSON.stringify({ error: "relay_error" }), { status: 503, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
+  }
+  if (relayResponse) return relayResponse;
   return null;
 }
 
@@ -223,19 +235,8 @@ export default {
     if (canonical) return Response.redirect(canonical, 308);
     const { pathname } = new URL(request.url);
     if (pathname.startsWith("/api/") || pathname.startsWith("/auth/") || pathname.startsWith("/oauth") || pathname.startsWith("/callback")) {
-      const kit = await kitRoute(request, env, ctx);
+      const kit = await mountPlatform(request, env);
       if (kit) return kit;
-      // Account area probes these on every page load; answer them honestly when the
-      // unified broker is not bound so the header never hits a 404.
-      if (request.method === "GET" && pathname === "/api/auth/config") {
-        return new Response(JSON.stringify({ sign_in_ready: false, unified_broker: true }), { status: 200, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
-      }
-      if (request.method === "GET" && pathname === "/api/auth/me") {
-        return new Response(JSON.stringify({ signedIn: false }), { status: 401, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
-      }
-      if (pathname === "/api/auth/logout" && (request.method === "POST" || request.method === "GET")) {
-        return new Response(JSON.stringify({ ok: true }), { status: 200, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
-      }
       try {
         const { handleApi } = await import("./backend/api.mjs");
         const api = await handleApi(request, env);

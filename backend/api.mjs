@@ -186,15 +186,20 @@ async function handleCheckout(request, env) {
   } catch (e) {
     return json({ error: "order_store_failed" }, 500);
   }
+  const tierMeta = { order_id: orderId, shipsite_project_id: projectId(env), shipsite_tier_id: plan };
   const sessionParams = {
     mode: "subscription",
     line_items: [{ price: resolved.priceId, quantity: 1 }],
     success_url: `${url.origin}/api/pay/return?session_id={CHECKOUT_SESSION_ID}`,
     cancel_url: `${url.origin}/api/pay/return?canceled=1`,
     client_reference_id: orderId,
-    metadata: { order_id: orderId, shipsite_project_id: projectId(env), shipsite_tier_id: plan, user_id: user.userId || "" },
-    subscription_data: { metadata: { order_id: orderId, shipsite_project_id: projectId(env), shipsite_tier_id: plan } },
+    metadata: { ...tierMeta, user_id: user.userId || "" },
+    subscription_data: { metadata: { ...tierMeta } },
   };
+  if (def.period !== "month" && def.period !== "year") {
+    sessionParams.mode = "payment";
+    sessionParams.payment_intent_data = { metadata: { ...tierMeta } };
+  }
   if (user.email) sessionParams.customer_email = user.email;
   if (couponId) sessionParams.discounts = [{ coupon: couponId }];
   const created = await stripeFetch(env, "/checkout/sessions", sessionParams, "POST");
@@ -235,8 +240,16 @@ async function grantFromCheckoutSession(env, session) {
 }
 
 async function finalizeOrder(env, order, session, checkAmount) {
-  const paid = session?.payment_status === "paid" || session?.payment_status === "no_payment_required" || session?.status === "complete";
+  // Only a settled payment proves payment; an unpaid/async-pending session stays pending.
+  const paid = session?.payment_status === "paid";
   if (!paid) return { ok: false, reason: "not_paid" };
+  const piValue = typeof session?.payment_intent === "string" ? session.payment_intent : session?.payment_intent?.id || null;
+  if (order.status === "refunded") return { ok: false, reason: "already_refunded" };
+  if (order.status === "active" && piValue && order.stripe_payment_intent === piValue
+    && (!session?.id || !order.stripe_session_id || order.stripe_session_id === session.id)) {
+    // Same business effect already applied (duplicate delivery across webhook and relay).
+    return { ok: true, duplicate: true, order, amount: order.amount_cents, tier: order.tier };
+  }
   let amount = order.amount_cents;
   if (checkAmount && Number.isFinite(session?.amount_total)) {
     // Accept the order amount or the regular price (intro applied or not).
@@ -258,43 +271,52 @@ async function finalizeOrder(env, order, session, checkAmount) {
   return { ok: true, order, amount, tier: order.tier };
 }
 
-// ---- /api/pay/webhook ---------------------------------------------------
-async function handleWebhook(request, env) {
+// ---- shared Stripe fulfillment ------------------------------------------
+// Takes an ALREADY VERIFIED Stripe event (signature / relay checks happen in the caller).
+export async function fulfillStripeEvent(event, env) {
+  if (!event || !event.type) return { received: false, error: "invalid_event" };
+  if (!env.DB) return { received: false, error: "storage_unavailable" };
+  try {
+    await ensureSiteTables(env);
+  } catch {
+    return { received: false, error: "storage_unavailable" };
+  }
   const cfg = payConfig(env);
-  const raw = await request.text();
-  const sig = request.headers.get("stripe-signature");
-  // Direct Stripe delivery is disabled on an unregistered preview. Never use a live secret there.
-  const preview = env.SHIPSITE_ENVIRONMENT === "preview";
-  const secret = preview
-    ? env.PAYMENT_TEST_WEBHOOK_SECRET || env.STRIPE_TEST_WEBHOOK_SECRET
-    : env.SHIPSITE_ENVIRONMENT === "production" ? cfg.webhookSecret : undefined;
-  if (!secret) {
-    if (preview) return json({ ok: false, error: "direct_webhook_disabled" }, 403);
-    return json({ ok: false, error: "webhook_not_configured" }, 503);
-  }
-  if (!(await verifyStripeSignature(raw, sig, secret))) return json({ error: "invalid_signature" }, 400);
-  let event;
-  try { event = JSON.parse(raw); } catch { return json({ error: "invalid_json" }, 400); }
-  if (!event || !event.type) return json({ error: "invalid_json" }, 400);
-  await ensureSiteTables(env);
-  if (event.id) {
-    try {
-      const seen = await env.DB.prepare("SELECT id FROM stripe_events WHERE id = ?1").bind(event.id).first();
-      if (seen) return json({ received: true, duplicate: true });
-      await env.DB.prepare("INSERT INTO stripe_events (id, kind) VALUES (?1, ?2)").bind(event.id, String(event.type)).run();
-    } catch { /* continue processing */ }
-  }
   const obj = event.data?.object || {};
+  if (typeof event.livemode === "boolean" && event.livemode !== (cfg.mode === "live")) {
+    return { received: true, ignored: "mode_mismatch" };
+  }
   const project = projectId(env);
   const metaProject = obj?.metadata?.shipsite_project_id;
-  if (metaProject && metaProject !== project) return json({ received: true, ignored: "other_project" });
+  if (metaProject && metaProject !== project) return { received: true, ignored: "other_project" };
+
+  const keys = [];
+  if (event.id) keys.push(String(event.id));
+  if (event.type === "refund.created" && obj?.id) keys.push(`refund:${obj.id}`);
+  if (event.type === "charge.refunded") {
+    const rid = obj?.refunds?.data?.[0]?.id;
+    if (rid) keys.push(`refund:${rid}`);
+  }
+  for (const key of keys) {
+    try {
+      const seen = await env.DB.prepare("SELECT id FROM stripe_events WHERE id = ?1").bind(key).first();
+      if (seen) return { received: true, duplicate: true };
+    } catch {
+      return { received: false, error: "storage_unavailable" };
+    }
+  }
 
   try {
     switch (event.type) {
       case "checkout.session.completed":
       case "checkout.session.async_payment_succeeded": {
         const res = await grantFromCheckoutSession(env, obj);
-        if (!res.ok && res.reason === "project_mismatch") return json({ error: "project_mismatch" }, 403);
+        if (!res.ok) {
+          const reason = res.reason || "grant_failed";
+          const rejected = ["project_mismatch", "mode_mismatch", "tier_mismatch", "amount_mismatch", "store_failed"];
+          if (rejected.includes(reason)) return { received: false, error: reason };
+          try { console.warn("checkout_not_granted", reason, String(obj?.id || "").slice(0, 80)); } catch { /* noop */ }
+        }
         break;
       }
       case "customer.subscription.updated":
@@ -304,7 +326,7 @@ async function handleWebhook(request, env) {
         const row = await env.DB.prepare("SELECT * FROM orders WHERE stripe_subscription_id = ?1 OR id = ?2").bind(subId, obj?.metadata?.order_id || "").first();
         if (row) {
           const statusMap = { active: "active", trialing: "active", past_due: "past_due", unpaid: "past_due", canceled: "canceled", incomplete_expired: "canceled", incomplete: "pending" };
-          let status = event.type === "customer.subscription.deleted" ? "canceled" : (statusMap[obj.status] || row.status);
+          const status = event.type === "customer.subscription.deleted" ? "canceled" : (statusMap[obj.status] || row.status);
           const periodEnd = obj.current_period_end ? new Date(obj.current_period_end * 1000).toISOString().replace("T", " ").slice(0, 19) : row.current_period_end;
           await env.DB.prepare("UPDATE orders SET status = ?1, stripe_customer_id = COALESCE(?2, stripe_customer_id), current_period_end = COALESCE(?3, current_period_end), updated_at = ?4 WHERE id = ?5")
             .bind(status, typeof obj.customer === "string" ? obj.customer : obj.customer?.id || null, periodEnd, nowIso(), row.id).run();
@@ -325,18 +347,70 @@ async function handleWebhook(request, env) {
       case "charge.refunded":
       case "refund.created": {
         const pi = obj.payment_intent || obj.charge || null;
+        const chargeId = event.type === "charge.refunded" ? obj.id || null : null;
+        let changed = 0;
         if (pi) {
-          await env.DB.prepare("UPDATE orders SET status = 'refunded', updated_at = ?1 WHERE stripe_payment_intent = ?2 OR stripe_charge_id = ?2").bind(nowIso(), pi).run();
+          const r = await env.DB.prepare("UPDATE orders SET status = 'refunded', updated_at = ?1 WHERE stripe_payment_intent = ?2 OR stripe_charge_id = ?3")
+            .bind(nowIso(), pi, chargeId || pi).run();
+          changed += Number(r?.meta?.changes ?? r?.changes ?? 0);
+        }
+        if (!changed && chargeId) {
+          const r = await env.DB.prepare("UPDATE orders SET status = 'refunded', updated_at = ?1 WHERE stripe_charge_id = ?2")
+            .bind(nowIso(), chargeId).run();
+          changed += Number(r?.meta?.changes ?? r?.changes ?? 0);
+        }
+        if (!changed) {
+          try { console.warn("refund_unmatched", event.type, String(pi || chargeId || "").slice(0, 120)); } catch { /* noop */ }
         }
         break;
       }
       default:
         break;
     }
-  } catch {
-    return json({ received: true, error: "processing_failed" }, 200);
+  } catch (error) {
+    try { console.warn("fulfill_failed", event.type, String((error && error.message) || error).slice(0, 200)); } catch { /* noop */ }
+    return { received: false, error: "processing_failed" };
   }
-  return json({ received: true });
+
+  for (const key of keys) {
+    try {
+      await env.DB.prepare("INSERT OR IGNORE INTO stripe_events (id, kind) VALUES (?1, ?2)").bind(key, String(event.type)).run();
+    } catch {
+      return { received: false, error: "event_log_failed" };
+    }
+  }
+  return { received: true };
+}
+
+// ---- /api/pay/webhook ---------------------------------------------------
+async function handleWebhook(request, env) {
+  const cfg = payConfig(env);
+  const raw = await request.text();
+  const sig = request.headers.get("stripe-signature");
+  // Direct Stripe delivery is disabled on an unregistered preview. Never use a live secret there.
+  const preview = env.SHIPSITE_ENVIRONMENT === "preview";
+  const secret = preview
+    ? env.PAYMENT_TEST_WEBHOOK_SECRET || env.STRIPE_TEST_WEBHOOK_SECRET
+    : env.SHIPSITE_ENVIRONMENT === "production" ? cfg.webhookSecret : undefined;
+  if (!secret) {
+    if (preview) return json({ ok: false, error: "direct_webhook_disabled" }, 403);
+    return json({ ok: false, error: "webhook_not_configured" }, 503);
+  }
+  if (!(await verifyStripeSignature(raw, sig, secret))) return json({ error: "invalid_signature" }, 400);
+  let event;
+  try { event = JSON.parse(raw); } catch { return json({ error: "invalid_json" }, 400); }
+  if (!event || !event.type) return json({ error: "invalid_json" }, 400);
+  let result;
+  try {
+    result = await fulfillStripeEvent(event, env);
+  } catch {
+    return json({ error: "processing_failed" }, 503);
+  }
+  if (!result || result.received !== true || result.error) {
+    const status = result?.error === "project_mismatch" ? 403 : 503;
+    return json({ error: result?.error || "processing_failed" }, status);
+  }
+  return json(result, 200);
 }
 
 // ---- /api/pay/return ----------------------------------------------------
@@ -536,15 +610,47 @@ export async function handleApi(request, env) {
     if (path === "/api/_site/events" && method === "OPTIONS") return new Response(null, { status: 204 });
     if (path === "/api/auth/me" && method === "GET") {
       const user = await readSession(request, env);
-      if (!user) return json({ signedIn: false }, 200);
+      if (!user) return json({ signedIn: false }, 401);
       const paid = await activeSubscription(env, user);
-      return json({ signedIn: true, email: user.email, userId: user.userId, tier: paid ? paid.tier : "free", plan: paid ? "pro" : "free" });
+      const plan = paid ? paid.tier : "free";
+      return json({
+        signedIn: true,
+        user: { email: user.email || null, name: user.name || null, picture: user.picture || null },
+        plan,
+        subscription: Boolean(paid),
+        tier: plan,
+        email: user.email || null,
+        userId: user.userId || null,
+      });
     }
     if (path === "/api/auth/logout" && (method === "GET" || method === "POST")) {
-      return new Response(JSON.stringify({ ok: true }), {
-        status: 200,
-        headers: { "Content-Type": "application/json", "Cache-Control": "no-store", "Set-Cookie": "shipsite_session=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax" },
-      });
+      const cookie = request.headers.get("cookie") || "";
+      let token = "";
+      for (const part of cookie.split(";")) {
+        const idx = part.indexOf("=");
+        if (idx < 0) continue;
+        if (part.slice(0, idx).trim() === "shipsite_session") {
+          try { token = decodeURIComponent(part.slice(idx + 1).trim()); } catch { token = part.slice(idx + 1).trim(); }
+        }
+      }
+      if (token && env.DB) {
+        try {
+          const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(token));
+          const hash = [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("");
+          await env.DB.prepare("DELETE FROM shipsite_sessions WHERE token_hash = ?1").bind(hash).run();
+        } catch { /* best-effort revoke */ }
+      }
+      const headers = new Headers({ "Cache-Control": "no-store" });
+      headers.append("Set-Cookie", "shipsite_session=; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=0");
+      headers.append("Set-Cookie", "shipsite_session_hint=; Path=/; Max-Age=0; SameSite=Lax");
+      const wantsJson = (request.headers.get("x-requested-with") || "").toLowerCase().includes("fetch")
+        || (request.headers.get("accept") || "").includes("application/json");
+      if (wantsJson) {
+        headers.set("Content-Type", "application/json; charset=utf-8");
+        return new Response(JSON.stringify({ ok: true, signedIn: false }), { status: 200, headers });
+      }
+      headers.set("Location", "/");
+      return new Response(null, { status: 303, headers });
     }
     return json({ error: "not_found" }, 404);
   } catch (error) {
