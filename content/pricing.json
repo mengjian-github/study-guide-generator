@@ -1,0 +1,133 @@
+{
+  "title": "Study Guide Generator Pricing — Free Tier and Pro Plans",
+  "description": "Try it free with one document, no sign-up. Pro is $9 a month for merging several documents, study plans counted back from your exam date, and a custom PDF export.",
+  "h1": "Study Guide Generator pricing",
+  "heroText": "The free tier turns one lecture note or text-based PDF into a full study guide, with no account needed. Pro is for the week a hard exam turns into several chapters at once, when you want your documents merged into one guide, a study plan counted back from the exam date, and the guide exported as a PDF.",
+  "ctas": [
+    {
+      "label": "Use the free tool",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Get Pro monthly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Pro yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro_yearly",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "The free tool builds the first guide; Pro covers the exam week after it. Pick the plan that matches how many chapters you are juggling.",
+      "items": [
+        {
+          "title": "Free — $0",
+          "body": "One document at a time, with no sign-up: a sectioned guide with key terms, practice questions and a review checklist, plus the one-page cheat sheet. Edit, copy and print it. Try it with the [study guide generator](/) on the home page."
+        },
+        {
+          "title": "Pro — $9 a month",
+          "body": "$2 first month, then $9 a month for new customers. Pro merges up to 10 documents into one guide of up to 300 pages each, with 60 merged guides a month and 20 study plans a month, and exports a custom PDF."
+        },
+        {
+          "title": "Pro — $90 a year",
+          "body": "$7.50 a month, billed $90 yearly, saving 17% against the monthly price. Same limits as the monthly plan, paid once for a year."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "The free tier does one document well. Pro covers the rest of exam prep week.",
+      "table": {
+        "caption": "Free and Pro side by side",
+        "columns": [
+          "Feature",
+          "Free",
+          "Pro"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Documents per guide",
+              "One",
+              "Up to 10, merged into a single guide"
+            ]
+          },
+          {
+            "cells": [
+              "Pages per document",
+              "—",
+              "Up to 300"
+            ]
+          },
+          {
+            "cells": [
+              "Merged guides per month",
+              "—",
+              "60"
+            ]
+          },
+          {
+            "cells": [
+              "Study plans counted back from the exam date",
+              "—",
+              "20 a month"
+            ]
+          },
+          {
+            "cells": [
+              "Custom PDF export",
+              "Print the page",
+              "Yes"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Billing, cancelling and refund answers, as these plans are sold."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I cancel Pro?",
+      "answer": "Cancel from your account billing settings at any time. You keep Pro access until the end of the paid period and you are not charged again."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "If Pro did not do what you needed, write through the form on the [contact page](/contact/) with the date you paid and we look at the charge. The full terms are on the [refund and cancellation policy](/refund/)."
+    },
+    {
+      "question": "What does Pro cost after the first month?",
+      "answer": "$9 a month. New customers pay $2 for the first month, then $9 a month unless cancelled. The yearly plan is $90 billed once a year."
+    },
+    {
+      "question": "Does the free tier expire?",
+      "answer": "No. Free keeps working while you use one document, with no account needed."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Study Guide Generator pricing",
+    "url": "https://studyguidegenerator.org/pricing/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Study Guide Generator"
+    }
+  }
+}

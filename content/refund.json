@@ -1,0 +1,77 @@
+{
+  "title": "Refund and Cancellation Policy — Study Guide Generator",
+  "description": "How to cancel a Study Guide Generator Pro plan, what you keep after cancelling, and when a refund is given.",
+  "h1": "Refund and cancellation",
+  "heroText": "Cancel whenever you like. Access runs to the end of the period you paid for, and a charge that was wrong is refunded.",
+  "ctas": [
+    {
+      "label": "Read the refund policy",
+      "href": "/refund/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling Pro",
+      "body": "Cancelling stops the next charge and keeps your access to the end of the paid period.",
+      "steps": [
+        {
+          "title": "Open your account",
+          "body": "Sign in with the email you paid with."
+        },
+        {
+          "title": "Cancel the plan",
+          "body": "Open billing and choose cancel. The plan stays active until the period ends."
+        },
+        {
+          "title": "Keep your access",
+          "body": "Your merged guides and study plans stay usable until that date. After it, the account falls back to the free tier."
+        }
+      ]
+    },
+    {
+      "id": "refunds",
+      "title": "When we refund",
+      "body": "A refund is given when the charge was not what you agreed to, or the plan never worked for you.",
+      "items": [
+        {
+          "title": "Duplicate or unexpected charge",
+          "body": "Send the payment date and amount through the [contact page](/contact/) and we refund it."
+        },
+        {
+          "title": "First month offer",
+          "body": "The $2 first month is charged once as an introductory price. If you cancel before the next charge, nothing more is taken."
+        },
+        {
+          "title": "Yearly plan",
+          "body": "A yearly plan can be cancelled at any time. A request in the first 30 days of the year is refunded, and after that the plan runs to the end of the year."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I get a partial refund if I cancel mid-month?",
+      "answer": "No. Cancelling stops the next charge and you keep Pro until the end of the period you already paid for."
+    },
+    {
+      "question": "What happens to my guides after cancelling?",
+      "answer": "Your saved guides stay in your account. The account returns to the free tier, and you can still build one guide at a time."
+    },
+    {
+      "question": "How long does a refund take?",
+      "answer": "The card is refunded through the same payment provider, and the time to show depends on your bank. Ask through the [contact page](/contact/) if it has not arrived."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund and Cancellation Policy — Study Guide Generator",
+    "url": "https://studyguidegenerator.org/refund/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Study Guide Generator"
+    }
+  }
+}

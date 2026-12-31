@@ -1,0 +1,63 @@
+{
+  "title": "Contact — Study Guide Generator",
+  "description": "Write to Study Guide Generator about a wrong result, a missing feature, a Pro billing question or a privacy request. Use the form on this page.",
+  "h1": "Contact us",
+  "heroText": "Use the message form on this page to reach the person who runs Study Guide Generator. Tell us what you were doing and we will read it.",
+  "ctas": [
+    {
+      "label": "Write through the form",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write-about",
+      "title": "What to write about",
+      "body": "Four kinds of message reach us most often.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Send the material you used, or a screenshot, and say what you expected the guide to say. A section with the wrong page number is the most useful kind of report."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Say the job you were trying to finish and what stopped you, and name the tool you were in: the [study guide generator](/), the [PDF upload](/pdf-to-study-guide/) or the [cheat sheet maker](/cheat-sheet-maker/)."
+        },
+        {
+          "title": "A Pro plan or billing question",
+          "body": "Include the date you paid, the plan name and the amount. Never send a full card number. What each plan includes is on the [pricing page](/pricing/)."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Give the email address you signed up with, and say whether you want your account closed or your data deleted. The policy is on the [privacy page](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What we cannot help with",
+      "body": "We can talk about this site only.",
+      "items": [
+        {
+          "title": "Homework, answers or grading",
+          "body": "This tool builds a study guide from your own material. It does not answer questions, check essays or give grades."
+        },
+        {
+          "title": "Your exam, class or school account",
+          "body": "We cannot change a grade, reach a lecturer or log into a school portal."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact — Study Guide Generator",
+    "url": "https://studyguidegenerator.org/contact/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Study Guide Generator"
+    }
+  }
+}
