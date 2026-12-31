@@ -220,6 +220,7 @@
   background: var(--sg-surface, #fff);
   border-radius: 18px;
   padding: 26px 24px;
+  margin-inline: -24px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;

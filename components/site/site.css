@@ -69,8 +69,10 @@ body {
   gap: 16px;
   min-height: 64px;
   padding: 10px 20px;
+  width: min(var(--sg-content), 100% - 2 * var(--ss-gutter, 32px));
   max-width: var(--sg-content);
   margin: 0 auto;
+  box-sizing: border-box;
 }
 .sg-brand {
   display: inline-flex;
@@ -255,6 +257,13 @@ body {
 }
 .sg-footer a {
   color: #f2efe2;
+}
+.sg-footer .sg-wrap {
+  width: min(var(--sg-content), 100% - 2 * var(--ss-gutter, 32px));
+  max-width: var(--sg-content);
+  margin-inline: auto;
+  padding-inline: 20px;
+  box-sizing: border-box;
 }
 .sg-footer-grid {
   display: grid;
