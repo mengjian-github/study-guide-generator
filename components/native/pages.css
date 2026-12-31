@@ -248,6 +248,13 @@
   .sgp-list {
     grid-template-columns: 1fr;
   }
+  /* On a phone the closing wrapper's box sits on the same content edge as
+     every section's text (gutter 16px + this page's 20px inset), not 20px left. */
+  .sgp-closing > .sgp-wrap {
+    width: auto;
+    margin-inline: 20px;
+    padding-inline: 0;
+  }
   .sgp-closing-inner {
     flex-direction: column;
     align-items: flex-start;
