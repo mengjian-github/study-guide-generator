@@ -559,12 +559,17 @@ async function handleContact(request, env) {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ ok: false, error: "invalid_email" }, 400);
   if (message.length < 2) return json({ ok: false, error: "missing_message" }, 400);
   if (message.length > 8000) return json({ ok: false, error: "message_too_long" }, 400);
-  if (!env.DB) return json({ ok: false, error: "storage_unavailable" }, 503);
+  if (!env.DB) return json({ ok: false, stored: false, error: "storage_unavailable" }, 503);
   await ensureSiteTables(env);
+  let result;
   try {
-    await env.DB.prepare("INSERT INTO shipsite_contact_messages (email, message) VALUES (?1, ?2)").bind(email.slice(0, 320), message).run();
+    result = await env.DB.prepare("INSERT INTO shipsite_contact_messages (email, message) VALUES (?1, ?2)").bind(email.slice(0, 320), message).run();
   } catch {
-    return json({ ok: false, error: "storage_failed" }, 500);
+    return json({ ok: false, stored: false, error: "storage_failed" }, 500);
+  }
+  const changes = Number(result?.meta?.changes ?? result?.changes ?? 0);
+  if (changes !== 1) {
+    return json({ ok: false, stored: false, error: "contact_not_stored" }, 500);
   }
   return json({ ok: true, stored: true });
 }
@@ -605,7 +610,7 @@ export async function handleApi(request, env) {
     if (path === "/api/pro/merge" && method === "POST") return await handleMerge(request, env);
     if (path === "/api/pro/study-plan" && method === "POST") return await handleStudyPlan(request, env);
     if (path === "/api/pro/export-pdf" && method === "POST") return await handleExportPdf(request, env);
-    if (path === "/api/_site/contact" && method === "POST") return await handleContact(request, env);
+    if ((path === "/api/contact" || path === "/api/_site/contact") && method === "POST") return await handleContact(request, env);
     if (path === "/api/_site/events" && method === "POST") return await handleEvents(request, env);
     if (path === "/api/_site/events" && method === "OPTIONS") return new Response(null, { status: 204 });
     if (path === "/api/auth/config" && method === "GET") {
@@ -619,7 +624,7 @@ export async function handleApi(request, env) {
         const headers = new Headers({ "Cache-Control": "no-store", Location: `${url.origin}/?signin=unavailable` });
         return new Response(null, { status: 303, headers });
       }
-      return json({ error: "sign_in_unavailable", message: "Sign-in is not available on this site yet." }, 409);
+      return json({ error: "google_auth_not_configured", message: "Sign-in is not available on this site yet." }, 409);
     }
     if (path === "/api/auth/me" && method === "GET") {
       const user = await readSession(request, env);

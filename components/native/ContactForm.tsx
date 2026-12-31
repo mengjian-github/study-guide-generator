@@ -30,7 +30,11 @@ export default function ContactForm({ t }: { t: UiStrings }) {
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ name: name.trim(), email: email.trim(), message: message.trim() }),
       });
-      if (!res.ok) throw new Error("bad status");
+      let body: { ok?: boolean; stored?: boolean; error?: string } | null = null;
+      try { body = await res.json(); } catch { body = null; }
+      if (!res.ok || !body || body.ok !== true || body.stored !== true) {
+        throw new Error(body && typeof body.error === "string" ? body.error : "contact_not_stored");
+      }
       setStatus("sent");
       setNote(t.contactSent);
       setMessage("");
