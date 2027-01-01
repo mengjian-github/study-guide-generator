@@ -19,7 +19,7 @@
     {
       "id": "how-it-works",
       "title": "How it builds the guide",
-      "body": "Two steps run in your browser: the text layer is read, then the material is sectioned, term by term.",
+      "body": "Two steps run in your browser: the text layer is read, then the material is sectioned, term by term. What stays the same across every run is the order, so the study guide generator behaves predictably once you know which step follows which.",
       "steps": [
         {
           "title": "Read the text layer, page by page",
@@ -59,7 +59,7 @@
     {
       "id": "worked-example",
       "title": "A worked example, end to end",
-      "body": "Below is one lecture page, the section it becomes, and the edit a student made before printing. A study guide generator earns its keep in the details: what a guide holds is the wording an exam asks for, not the page reread.",
+      "body": "Below is one lecture page, the section it becomes, and the edit a student made before printing. A study guide generator earns its keep in the details: what a guide holds is the wording an exam asks for, not the page reread. Read the left column as the raw lecture and the right as the study guide generator's first pass, then decide what you would change.",
       "steps": [
         {
           "title": "What you paste",
@@ -147,7 +147,7 @@
     {
       "id": "recovery",
       "title": "When the file will not read",
-      "body": "Scans, encrypted files and formats the reader cannot open are the failures that stop a guide from beginning. Each one has its own repair instead of a sample.",
+      "body": "Scans, encrypted files and formats the reader cannot open are the failures that stop a guide from beginning. Each one has its own repair instead of a sample. None of these repairs touches your original file, so a study guide generator can be tried again on the same document once the text layer is fixed.",
       "items": [
         {
           "title": "A scan with no text layer",
@@ -175,7 +175,7 @@
     {
       "id": "free-vs-pro",
       "title": "Free, and what Pro adds",
-      "body": "Free finishes one document completely: a sectioned, editable guide and its checklist, at no cost and no account. Pro is for the week the unit has five files and an exam date.",
+      "body": "Free finishes one document completely: a sectioned, editable guide and its checklist, at no cost and no account. Pro is for the week the unit has five files and an exam date. Both tiers run the same study guide generator; the paid tier only raises how many documents one session can carry.",
       "items": [
         {
           "title": "Free covers one document, in full",

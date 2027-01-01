@@ -605,7 +605,7 @@ export async function handleApi(request, env) {
     if (path === "/api/pro/merge" && method === "POST") return await handleMerge(request, env);
     if (path === "/api/pro/study-plan" && method === "POST") return await handleStudyPlan(request, env);
     if (path === "/api/pro/export-pdf" && method === "POST") return await handleExportPdf(request, env);
-    if (path === "/api/_site/contact" && method === "POST") return await handleContact(request, env);
+    if ((path === "/api/contact" || path === "/api/_site/contact") && method === "POST") return await handleContact(request, env);
     if (path === "/api/_site/events" && method === "POST") return await handleEvents(request, env);
     if (path === "/api/_site/events" && method === "OPTIONS") return new Response(null, { status: 204 });
     if (path === "/api/auth/config" && method === "GET") {

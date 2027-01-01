@@ -17,6 +17,8 @@ _(none yet)_
 - 2027-01-01 · 设计方向定为「荧光讲义 Highlighter Handout」：荧光黄绿 #DCEF52 只铺色场、进度条与页码签，橄榄绿 #556F00 才承担可点动作与链接；纸白 #FFFFFF 工作台、浅绿灰 #F5F7F1 阅读底、浅阶块 #EDF1E4、墨 #1A1F0B；Spectral 600 + Be Vietnam Pro；全站唯一反复图形是写着 p. N 的荧光页码签。 — why: 荧光绿对浅底对比不足 3:1 不能当 accent（构建会复检 accent≥3:1 on ground）；配色依据是已测量的 /images/exam-week-desk.png（摊开的教材与荧光笔）。 (from run_9d1364fa-e09-design)
 
 ## Open issues
+- 2027-01-01 · QA keeps finding: content:search-identity:/:"study guide generator" 380/1700 distinct visible words. Check the mounted content and rendered sections. — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_14cba8e9-eff-infra-qa)
+- 2027-01-01 · QA keeps finding: content:search-identity:/cheat-sheet-maker/:"cheat sheet maker" at 0.913% in 2629 visible words. Require 1-3% with no repeated phrase in a sentence. — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_14cba8e9-eff-infra-qa)
 - 2026-12-31 · Live Stripe account has no product/price catalog for this project: 0 active products with metadata shipsite_project_id=prj_95ddae79-68e and 0 archived; live coupon sgg-first-month-200 404 (test mode only). Live /api/pay/ — why: Live Stripe read-only verification 2026-12-31 for prj_95ddae79-68e: 204 active products scanned, 0 tagged for project; 12 live subscriptions scanned, 0 for project; Worker production version c5ed9400 live on domain; exact enabled unified-gateway endpoint prese (from run_5c8808a5-7b1)
 
 ## Lessons
