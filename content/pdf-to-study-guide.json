@@ -168,7 +168,7 @@
     {
       "id": "pdf-vs-pasted-notes",
       "title": "PDF or pasted notes",
-      "body": "Both entry points produce the same kind of guide; they differ only in what they can cite. A PDF has its own page numbers, so the guide can print the page each point came from. Pasted text has no pages, so it gets numbered by line or heading instead.",
+      "body": "Both entry points produce the same kind of guide; they differ only in what they can cite. A PDF has its own page numbers, so the guide can print the page each point came from. Pasted text has no pages, so it gets numbered by line or heading instead. To build that structure by hand on paper, the [study guide template](/study-guide-template/) gives you the same section headings with a source-page slot beside each point.",
       "items": [
         {
           "title": "Choose the PDF route",

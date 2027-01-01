@@ -13,6 +13,7 @@ import PdfToStudyGuidePage from "./PdfToStudyGuidePage";
 import PricingPage from "./PricingPage";
 import PrivacyPage from "./PrivacyPage";
 import RefundPage from "./RefundPage";
+import StudyGuideTemplatePage from "./StudyGuideTemplatePage";
 import TermsPage from "./TermsPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
@@ -35,6 +36,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/pricing/": PricingPage,
   "/privacy/": PrivacyPage,
   "/refund/": RefundPage,
+  "/study-guide-template/": StudyGuideTemplatePage,
   "/terms/": TermsPage,
 };
 

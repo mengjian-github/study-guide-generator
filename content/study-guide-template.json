@@ -1,0 +1,116 @@
+{
+  "title": "Study Guide Template — Free, Printable, With Page Slots",
+  "description": "A free, printable study guide template with section heading slots, key terms, source-page slots, practice questions and a review checklist to copy by hand.",
+  "h1": "Study Guide Template: Free, Printable, With Page Slots",
+  "heroText": "A study guide template is a blank structure, and this page adds nothing beyond that structure: no sample content, no worked material, no completed guide to read instead of your own. What you get is the shape — section headings, key concepts, key terms with a short explanation, a source-page slot beside every point, practice questions with answer spaces, an answer key, and a review checklist — laid out so you can copy it by hand and fill it from your own class notes or a text-based PDF. If you want the same structure filled automatically from the material you already have, the study guide generator on the home page does that in your browser, free and without a sign-up.",
+  "ctas": [
+    {
+      "label": "Open the study guide generator",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "How the generator sections your material",
+      "href": "/how-study-guide-generators-work/"
+    },
+    {
+      "label": "Page mapping from a text-based PDF",
+      "href": "/pdf-to-study-guide/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-this-page-is",
+      "title": "A structure to copy, not a finished guide",
+      "body": "This page is deliberately empty of content. A study guide template is only useful when the words inside it are yours, so the material below is a set of labelled boxes and lines, nothing else. Every heading, term and question line is a placeholder waiting for something you write. That makes it different from a sample guide or a filled example: there is nothing here you could revise from, because nothing here is about a subject.\n\nThe source-page slot is the part that does the work. Copy a blank study guide template onto paper, and each point you write gets a small box beside it for the notebook page or PDF page the point came from. That single habit is what turns a summary into something you can check. If a claim cannot be traced, the box stays empty, and an empty box tells you to go back to the source rather than guess."
+    },
+    {
+      "id": "the-structure",
+      "title": "The full structure, in section order",
+      "body": "The template runs in one fixed order, repeated for every section of a course unit. Read it once before you copy it, so you know how many lines to rule on the page and how much room each part needs. A study guide template that leaves no space for the page slot and no answer space under the questions is just a list of headings.",
+      "items": [
+        {
+          "title": "Section headings",
+          "body": "One ruled line at the top of each block. Write the heading exactly as your handout or lecture used it, not in your own paraphrase. The heading is how you find the same topic again in the original, so it should match the words in the source."
+        },
+        {
+          "title": "Key concepts",
+          "body": "A short list under the heading of the ideas the section is about, each one named in a phrase you can read at a glance. This is the part you scan in the last hour before an exam."
+        },
+        {
+          "title": "Key terms with a short explanation",
+          "body": "The vocabulary of the section, each term paired with a brief explanation in the words the course uses. Two lines: the term, then what it means here. Keep the explanation short enough to cover with your hand, then test yourself on it."
+        },
+        {
+          "title": "A source-page slot beside every point",
+          "body": "A small box to the right of each concept and each term. It holds the notebook page, the section number, or the PDF page where you found the point. Every point gets its own slot; do not share one box between two terms."
+        },
+        {
+          "title": "Practice questions with answer spaces",
+          "body": "Question lines written from the section itself, with ruled space beneath each one for your attempt. Leave the space blank until you actually try the question, then write the answer or note where you got stuck."
+        },
+        {
+          "title": "An answer key",
+          "body": "A separate block at the back of your copied page for the correct answers, kept apart from the questions so you cannot read them by accident. Write it once and check your attempts against it."
+        },
+        {
+          "title": "A review checklist",
+          "body": "A row of small boxes for each section, ticked when you have read it, tested it and answered its questions. The checklist closes the loop on the template: it is the record of which blocks you have actually worked through."
+        }
+      ]
+    },
+    {
+      "id": "filling-from-notes",
+      "title": "Filling the slots from class notes",
+      "body": "The most common way to use a study guide template is with a notebook open beside you. Notes are already in narrative order, so the job is selection and citation rather than transcription. Go through the notes in the order they were written, pull out the points that belong in the section you are building, and write each one beside the wording it came from — the sentence on the page in front of you is the check on whether you have kept the course's meaning.\n\nThen fill the slot. If the point came from page 14 of your notebook, write 14 in the box. If your notes are not page-numbered, write the section heading or the date of the lecture instead — anything that lets you turn back to the exact place. Here the study guide template does its most practical work, because a point with no slot beside it is a point you cannot verify later.\n\nLeaving the slot blank is the correct answer when you do not know where a point came from. Do not invent a page number to make the page look complete. A blank box is an honest gap you can fill by re-reading; a wrong number is a trap that looks like evidence and sends you to the wrong page on the night before the exam. In the same spirit, the marker keeps notebook sections distinct from recorded minutes: a lecture number is not a page number, and the slot should say which kind of locator it holds."
+    },
+    {
+      "id": "filling-from-pdf",
+      "title": "Filling the slots from a text-based PDF",
+      "body": "With a PDF, the page locator is usually obvious: the page number printed by the PDF reader, which is the number the slot should hold. Read the file in order and work one page at a time, pulling the key concepts and key terms for each section and copying the reader's own page number into the box beside each point. The number you write is the one the reader shows when you are looking at that page — not a number you estimate from the position in the file.\n\nBefore you print, check a few entries against their cited pages: pick entries at random, open the page number in the slot, and confirm the point is actually there. Correct any box that points to the wrong page. The check takes a minute and catches the common slip of working from a remembered page rather than the one on screen. It's one of the clearest signs a study guide template has been filled honestly rather than hastily.\n\nWhen the citations need to survive into an automated version, the mapping step is covered in detail on the page about page mapping from a text-based PDF. That page explains how a source page number is carried through to the finished guide. For the wider mechanics of how a section is built, see how study guide generators work, which describes the read–extract–organize path."
+    },
+    {
+      "id": "blank-printable",
+      "title": "The blank printable version",
+      "body": "The structure above is the blank printable version. Nothing on this page is a file you have to download, and there is no form to fill in: to use it, you copy the shape by hand onto paper or into your notes app, then write your own material inside it. That keeps the study guide template free and usable without an account, and it means the blank page you print is exactly the one you ruled yourself.\n\nCopy it in this pattern: a heading line, a short space for key concepts, a small table of term and explanation pairs, each pair with a box to its right for the source page, a block of question lines with ruled space underneath, a separate answer-key block, and a row of checklist boxes along the bottom. Leave about a thumb's width down the right-hand side for the source-page column; that column is what makes the page worth keeping. Rule it with a ruler on paper, or draw a single table in any notes app — either way, copy the same order every time, so your eye finds the page slot without looking for it.\n\nIf the printed page starts to feel crowded, add a second page rather than squeezing two points into one source-page box. A study guide template that runs to three pages is still faster to read than a cramped one."
+    },
+    {
+      "id": "what-it-cannot-do",
+      "title": "What the template cannot do",
+      "body": "A template is a shape, and a shape cannot read your material for you. Two limits are worth knowing before you start. First, a scan with no text layer — a page that is only an image — must be turned into text first, by your PDF reader's OCR or by typing the passage, before you can use it as a source. The template has no way to see words that are pictures.\n\nSecond, the page never stands in for your own material. It cannot supply the explanation a term needs, and it cannot tell you what your lecturer emphasised. If a box stays empty because the source does not support it, that is the template doing its job: it is showing you where you have not yet read. The blank page asks questions; only your notes and your course material answer them."
+    },
+    {
+      "id": "fill-it-automatically",
+      "title": "Fill the same structure automatically",
+      "body": "When you would rather not copy the shape by hand, the study guide generator on the home page fills the same structure from your own notes or a text-based PDF. It reads the material, builds the section headings, key concepts, key terms and explanations, keeps a source page number beside each point, writes practice questions with answers held back, and adds the review checklist — then leaves the result editable so you can correct and adjust it. It runs in your browser, is free, and does not ask you to sign up.\n\nThe structure it produces is the one described on this page, so if you have been using a study guide template by hand, the output will look familiar: the same order of blocks, the same slot beside every point. The difference is that the slots are already filled from what you brought, and you can print the page once you have checked a few entries against the source."
+    },
+    {
+      "id": "worked-example-one-section",
+      "title": "A worked case: one section start to finish",
+      "body": "Here is a study guide template filled for a single section, so you can see what goes in each slot. The unit is on the cell cycle, from a lecture handout of three PDF pages and one seminar notebook page.\n\n- Section heading slot: Interphase and the cell cycle.\n- Key concept: Interphase is the growth and copying stage that occupies most of the cycle. Source-page slot: handout pp. 1–2.\n- Key term: G1 phase, the stage where the cell grows and copies its organelles. Source-page slot: handout p. 2.\n- Key term: S phase, the stage where DNA is copied. Source-page slot: handout p. 2.\n- Key term: G2 phase, the stage where the cell prepares to divide. Source-page slot: handout p. 3.\n- Practical point: checkpoints pause the cycle when something is wrong. Source-page slot: notebook p. 6.\n- Practice question: name the three phases of interphase and one event in each. Answer space left ruled. Answer key: G1 growth, S DNA copy, G2 preparation.\n- Review checklist box: ticked once the term rows are memorised.\n\nNotice that no slot is guessed. Where the handout gives two pages for one concept, both numbers are written. A study guide template is only as reliable as those slots, so a blank or approximate slot is better flagged than filled loosely. When you would rather the structure be filled from the same handout automatically, the generator on the home page does that with the handout as its source."
+    },
+    {
+      "id": "when-the-slot-cannot-be-filled",
+      "title": "When a slot has no reliable page to hold",
+      "body": "Some material defeats the page slot, and the template needs a clear fallback for each case rather than an invented answer.\n\n- A scan with no text layer cannot be read for page wording at all, so turn it into text with your scanner's text-recognition setting before you copy anything into the slots. A study guide template does not repair the scan; it only holds what you can read.\n- A PDF whose reader numbering differs from the printed page number: write the PDF reader's number, the one you can jump to, and note the printed number beside it once at the top of the section.\n- A notebook with no page numbers: leave the slot blank and write the date of the lecture instead, or the heading of the notebook section. Do not fill the gap with a page number you cannot show.\n- A point you wrote down from memory in class: keep it but mark it as unverified beside the slot, so you check it against a handout before the exam.\n- A missing answer key line: leave the space ruled and empty. An empty box on the review checklist is a task still to do, not a failure.\n\nThe one thing the template never does is stand in for your own material: no example text, no stock answers, and nothing copied from a sample."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need to download a file or sign up to use this study guide template?",
+      "answer": "No. The blank structure is written out on this page so you can copy it by hand onto paper or into your own notes, and print or use it as you like. There is no file to download, no form, and no account. The only thing that asks for your material is the generator on the home page, which is also free and does not require a sign-up."
+    },
+    {
+      "question": "Should the source-page slot hold the PDF reader's page number or the number printed on the page?",
+      "answer": "Use the page number the reader shows while you are looking at the page you took the point from. That is the number you will use to jump back to it, and it stays consistent from entry to entry even when a file's printed numbers and its reader numbering differ. Write the same kind of locator in every box."
+    },
+    {
+      "question": "What do I put in the slot when my notes are not page-numbered?",
+      "answer": "Write whatever points back to the exact place: the notebook section heading, the lecture date, or a numbered section of a handout. Keep to one locator type per page so the column reads consistently. If you cannot say where a point came from, leave the box blank and go back to the source rather than guess."
+    },
+    {
+      "question": "Is the printable version the same as what the generator produces?",
+      "answer": "The order of the blocks is the same: section headings, key concepts, key terms with short explanations, a source-page slot beside each point, practice questions with answer spaces, an answer key and a review checklist. The hand-written version is a blank shape you fill yourself; the generator fills that shape from notes or a text-based PDF and leaves it editable."
+    }
+  ]
+}

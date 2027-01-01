@@ -184,7 +184,7 @@
     {
       "id": "next-steps",
       "title": "Try it with your own material",
-      "body": "You have seen how study guide generators work from input to output, and what to check before you trust a guide. To run the process on your own material, open [Study Guide Generator](/) and bring the PDF or notes you already have for the exam. If your input is a PDF, [PDF to Study Guide](/pdf-to-study-guide/) covers page labels, text layers and the PDF-specific recovery steps. If you are checking paid-plan terms, the [refund and cancellation policy](/refund/) sets out refunds and cancellation; using the single-document path does not depend on those terms."
+      "body": "You have seen how study guide generators work from input to output, and what to check before you trust a guide. To run the process on your own material, open [Study Guide Generator](/) and bring the PDF or notes you already have for the exam. If your input is a PDF, [PDF to Study Guide](/pdf-to-study-guide/) covers page labels, text layers and the PDF-specific recovery steps. If you are checking paid-plan terms, the [refund and cancellation policy](/refund/) sets out refunds and cancellation; using the single-document path does not depend on those terms. If you would rather build the guide on paper, the [study guide template](/study-guide-template/) lays out the same sections with a source-page slot beside every point."
     }
   ]
 }
