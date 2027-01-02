@@ -19,7 +19,7 @@
     {
       "id": "how-it-works",
       "title": "How it builds the guide",
-      "body": "Two steps run in your browser: the text layer is read, then the material is sectioned, term by term.",
+      "body": "Two steps run in your browser: the text layer is read, then the material is sectioned, term by term. For a longer walk through the same pipeline, including what a finished guide should contain and how to study from it, see [how study guide generators work](/how-study-guide-generators-work/).",
       "steps": [
         {
           "title": "Read the text layer, page by page",
@@ -55,6 +55,25 @@
         }
       ],
       "fold": true
+    },
+    {
+      "id": "who-it-is-for",
+      "title": "Who this study guide generator is for",
+      "body": "This study guide generator is built for students who already have the material and need it in a shape they can revise from. If you are preparing for a midterm or a final and your notes live in a lecture PDF, a slide handout or a pages-long paste from your own typing, the job here is to turn what you already have into a study guide with sections, key terms, practice questions and a checklist — not to sell you a course, a template library or an account. Undergraduates working through a dense textbook chapter use it to pull the tested terms out of pages of prose. Graduate students use it to compress a week of assigned readings into one printable guide before a seminar. Night-class and exam-cram students use it the evening before, when rereading feels productive and answering questions actually is. Teachers and tutors use it too: drop in the handout you are about to assign and the guide that comes back is a ready-made revision sheet with the page numbers your class can check. Whatever the course, the rule is the same — the guide is made from your material, in your material's order, in your material's words, and nothing is added that your source does not say. If your source is a text-based PDF or plain pasted notes, it will work; if the file will not read, the recovery section below says what to fix instead of handing you someone else's sample.",
+      "items": [
+        {
+          "title": "Exam prep from lecture notes",
+          "body": "The typical use is a unit's worth of notes a few days before the exam. The guide sections them in lecture order, keeps the page each term came from, and writes one practice question per key concept so the last week is self-testing rather than rereading."
+        },
+        {
+          "title": "Turning a textbook chapter into a guide",
+          "body": "A chapter with clear headings becomes a guide with the same headings, so the guide and the book line up page for page. A chapter with no headings is cut at topic shifts instead, and every line still traces back to the sentence it came from."
+        },
+        {
+          "title": "Sharing a guide with a study group",
+          "body": "The finished guide copies and prints cleanly, so one person can generate it and hand the printed copy to the rest of the group. Because the answers stay hidden until Reveal is tapped, the printed sheet works as a quiz as well as a summary."
+        }
+      ]
     },
     {
       "id": "worked-example",
