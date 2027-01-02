@@ -14,7 +14,7 @@
     {
       "id": "tool",
       "title": "Build the sheet",
-      "body": "Your notes and the sheet share one panel, so a first pass takes a single paste. Every line keeps the source page number it came from, which means any term on the finished sheet can be traced back to the slide that taught it.",
+      "body": "Your notes and the sheet share one panel, so a first pass takes a single paste. Every line keeps the source page number it came from, which means any term on the finished sheet can be traced back to the slide that taught it. This cheat sheet maker works the same way on pasted notes as on a PDF, so a mixed source is no reason to change approach.",
       "items": [
         {
           "title": "Read the page, then the fix",
@@ -516,7 +516,7 @@
     {
       "id": "what-it-leaves-out",
       "title": "What the sheet leaves out",
-      "body": "A cheat sheet maker earns its value by leaving things out, and these are the omissions you should expect rather than fight.",
+      "body": "A cheat sheet maker earns its value by leaving things out, and these are the omissions you should expect rather than fight. Each one has a plain reason, so you can decide whether it matters for the exam in front of you.",
       "items": [
         {
           "title": "No worked examples",
